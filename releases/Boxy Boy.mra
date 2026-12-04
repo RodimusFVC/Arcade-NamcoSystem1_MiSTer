@@ -1,0 +1,118 @@
+<misterromdescription>
+    <name>Boxy Boy</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Boxy Boy</series>
+    <year>1990</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>boxyboy</setname>
+    <parent>boxyboy</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="1" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="boxyboy.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">37</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="5692b297" name="sb1_chr8.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="bf46a106" name="sb1_snd0.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="63d9cedf" name="sb1_voi0.bin"/>
+        <part repeat="0x170000">00</part>
+        <part crc="267f1331" name="sb1_chr0.bin"/>
+        <part crc="e5ff61ad" name="sb1_chr1.bin"/>
+        <part crc="099b746b" name="sb1_chr2.bin"/>
+        <part crc="1551bb7c" name="sb1_chr3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="ed810da4" name="sb1_obj0.bin"/>
+        <part repeat="0xF0000">00</part>
+        <part crc="8af8cb73" name="sb1_prg0.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="5d1fdd94" name="sb1_prg1.bin"/>
+        <part repeat="0x2E0000">00</part>
+        <part crc="f570301b" name="sb2_prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            0C 22 20 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 02 2D 00 03 00 00
+            00 30 02 55 00 2C 09 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2095"></nvram>
+
+    <remark>Boxy Boy (World, SB2) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

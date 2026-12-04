@@ -1,0 +1,120 @@
+<misterromdescription>
+    <name>Pac-Mania (Japan)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Pac-Mania</series>
+    <year>1987</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>pacmaniaj</setname>
+    <parent>pacmania</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="1" ids="Off,On" values="1,0"/>
+        <dip name="Kick Watchdog in IRQ" bits="2" ids="No,Yes" values="1,0"/>
+        <dip name="Auto Data Sampling" bits="4" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="pacmaniaj.zip|pacmania.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.m4"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">12</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="f3afd65d" name="pn1_c8.t8"/>
+        <part repeat="0x10000">00</part>
+        <part crc="d5ef5eee" name="pn1_s0.a10"/>
+        <part crc="411bc134" name="pn1_s1.b10"/>
+        <part repeat="0x20000">00</part>
+        <part crc="e2689f79" name="pn1_v0.a4"/>
+        <part repeat="0x170000">00</part>
+        <part crc="7c57644c" name="pn1_c0.a8"/>
+        <part crc="7eaa67ed" name="pn1_c1.b8"/>
+        <part crc="27e739ac" name="pn1_c2.e8"/>
+        <part crc="1dfda293" name="pn1_c3.f8"/>
+        <part repeat="0x80000">00</part>
+        <part crc="fda57e8b" name="pn1_o0.a9"/>
+        <part crc="27bdf440" name="pnx_o1.b9"/>
+        <part repeat="0x3C0000">00</part>
+        <part crc="fe94900c" name="pn1_p6.s10"/>
+        <part repeat="0x60000">00</part>
+        <part crc="2aa99e2b" name="pn1_p7.t10"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            06 F6 00 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 2F C6 1C 00 04 00 00
+            00 2F C6 1E 00 01 50 50
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2053"></nvram>
+
+    <remark>Pac-Mania (Japan) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

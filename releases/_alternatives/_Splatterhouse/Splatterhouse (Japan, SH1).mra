@@ -1,0 +1,141 @@
+<misterromdescription>
+    <name>Splatterhouse (Japan, SH1)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Splatterhouse</series>
+    <year>1988</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>splatterj</setname>
+    <parent>splatter</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="CPU #0 Kick Watchdog in IRQ (step1of2)" bits="3" ids="No,Yes" values="1,0"/>
+        <dip name="CPU #0 Kick Watchdog in IRQ (step2of2)" bits="7" ids="No,Yes" values="1,0"/>
+        <dip name="CPU #0&1 Kick Watchdog in IRQ (step1of2)" bits="5" ids="No,Yes" values="1,0"/>
+        <dip name="CPU #0&1 Kick Watchdog in IRQ (step2of2)" bits="6" ids="No,Yes" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="splatterj.zip|splatter.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">B5</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="321f483b" name="sh_chr-8.bin"/>
+        <part crc="90abd4ad" name="sh1_snd0.bin"/>
+        <part crc="8ece9e0a" name="sh1_snd1.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="2199cb66" name="sh_voi-0.bin"/>
+        <part crc="9b6472af" name="sh_voi-1.bin"/>
+        <part crc="25ea75b6" name="sh_voi-2.bin"/>
+        <part crc="5eebcdb4" name="sh_voi-3.bin"/>
+        <part repeat="0x100000">00</part>
+        <part crc="4dd2ef05" name="sh_chr-0.bin"/>
+        <part crc="7a764999" name="sh_chr-1.bin"/>
+        <part crc="6e6526ee" name="sh_chr-2.bin"/>
+        <part crc="8d05abdb" name="sh_chr-3.bin"/>
+        <part crc="1e1f8488" name="sh_chr-4.bin"/>
+        <part crc="684cf554" name="sh_chr-5.bin"/>
+        <part repeat="0x40000">00</part>
+        <part crc="1cedbbae" name="sh_obj-0.bin"/>
+        <part crc="e56e91ee" name="sh_obj-1.bin"/>
+        <part crc="3dfb0230" name="sh_obj-2.bin"/>
+        <part crc="e4e5a581" name="sh_obj-3.bin"/>
+        <part crc="b2422182" name="sh_obj-4.bin"/>
+        <part crc="24d0266f" name="sh_obj-5.bin"/>
+        <part crc="80830b0e" name="sh_obj-6.bin"/>
+        <part crc="08b1953a" name="sh_obj-7.bin"/>
+        <part crc="4e07e6d9" name="sh1_prg0.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="7a3efe09" name="sh1_prg1.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="434dbe7d" name="sh1_prg2.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="955ce93f" name="sh1_prg3.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="350dee5b" name="sh1_prg4.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="0187de9a" name="sh1_prg5.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="97a3e664" name="sh1_prg6.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="24c8cbd7" name="sh1_prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 01 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            06 DD 40 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 14 30 00 3F 00 2E
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2111"></nvram>
+
+    <remark>Splatterhouse (Japan, SH1) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

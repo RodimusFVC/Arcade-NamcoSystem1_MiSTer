@@ -1,0 +1,121 @@
+<misterromdescription>
+    <name>Pistol Daimyo No Bouken</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Pistol Daimyo No Bouken</series>
+    <year>1990</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>pistoldm</setname>
+    <parent>pistoldm</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="pistoldm.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">35</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">04</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="a5f516db" name="pd_chr-8.bin"/>
+        <part crc="026da54e" name="pd1_snd0.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="ad1b8128" name="pd_voi-0.bin"/>
+        <part crc="2871c494" name="pd_voi-1.bin"/>
+        <part crc="e783f0c4" name="pd_voi-2.bin"/>
+        <part repeat="0x120000">00</part>
+        <part crc="adbbaf5c" name="pd_chr-0.bin"/>
+        <part crc="b4e4f554" name="pd_chr-1.bin"/>
+        <part crc="84592540" name="pd_chr-2.bin"/>
+        <part crc="450bdaa9" name="pd_chr-3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="7269821d" name="pd_obj-0.bin"/>
+        <part crc="4f9738e5" name="pd_obj-1.bin"/>
+        <part crc="33208776" name="pd_obj-2.bin"/>
+        <part crc="0dbd54ef" name="pd_obj-3.bin"/>
+        <part crc="58e838e2" name="pd_obj-4.bin"/>
+        <part crc="414f9a9d" name="pd_obj-5.bin"/>
+        <part crc="91b4e6e0" name="pd_obj-6.bin"/>
+        <part crc="00d4a8f0" name="pd_obj-7.bin"/>
+        <part crc="9db9b89c" name="pd1_prg0.bin"/>
+        <part repeat="0x360000">00</part>
+        <part crc="7189b797" name="pd1prg7b.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            22 CE 00 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 2F C1 F7 00 23 05 33
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2083"></nvram>
+
+    <remark>Pistol Daimyo No Bouken (Japan) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

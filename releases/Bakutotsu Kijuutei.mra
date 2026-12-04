@@ -1,0 +1,136 @@
+<misterromdescription>
+    <name>Bakutotsu Kijuutei</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Bakutotsu Kijuutei</series>
+    <year>1988</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>bakutotu</setname>
+    <parent>bakutotu</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Invincibility (Cheat)" bits="1" ids="Off,On" values="1,0"/>
+        <dip name="Show Coordinates" bits="2" ids="Off,On" values="1,0"/>
+        <dip name="Level Selection" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Sprite Viewer" bits="4" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="7" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="bakutotu.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">22</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="6c8d4029" name="bk_chr-8.bin"/>
+        <part crc="c35d7df6" name="bk1_s0.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="008e290e" name="bk1_v0.bin"/>
+        <part repeat="0x170000">00</part>
+        <part crc="4e011058" name="bk_chr-0.bin"/>
+        <part crc="496fcb9b" name="bk_chr-1.bin"/>
+        <part crc="dc812e28" name="bk_chr-2.bin"/>
+        <part crc="2b6120f4" name="bk_chr-3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="88c627c1" name="bk_obj-0.bin"/>
+        <part crc="f7d1909a" name="bk_obj-3.bin" offset="0x0" length="0x20000"/>
+        <part crc="27ed1441" name="bk_obj-4.bin" offset="0x0" length="0x20000"/>
+        <part crc="f7d1909a" name="bk_obj-3.bin" offset="0x0" length="0x20000"/>
+        <part crc="27ed1441" name="bk_obj-4.bin" offset="0x0" length="0x20000"/>
+        <part crc="790560c0" name="bk_obj-5.bin"/>
+        <part crc="2cd4d2ea" name="bk_obj-6.bin"/>
+        <part crc="809aa0e6" name="bk_obj-7.bin"/>
+        <part crc="4529c362" name="bk_prg-0.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="d389d6d4" name="bk1_p1.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="7a686daa" name="bk1_p2.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="e608234f" name="bk1_p3.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="96446d48" name="bk1_p4.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="dceed7cb" name="bk1_p5.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="57a3ce42" name="bk1_p6.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="fac1c1bf" name="bk1_prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 01 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            09 60 C0 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 1E 00 00 60 42 50
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2144"></nvram>
+
+    <remark>Bakutotsu Kijuutei (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

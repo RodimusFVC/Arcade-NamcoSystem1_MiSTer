@@ -1,0 +1,141 @@
+<misterromdescription>
+    <name>Rolling Thunder (Rev 1)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Rolling Thunder</series>
+    <year>1986</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>rthunder1</setname>
+    <parent>rthunder</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>4-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FF,F8">
+        <dip name="Service Mode" bits="7" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="5,6" ids="3C/1C,2C/1C,1C/1C,1C/2C" values="0,1,3,2"/>
+        <dip name="Demo Sounds" bits="4" ids="Off,On"/>
+        <dip name="Invulnerability" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="2" ids="Off,On" values="1,0"/>
+        <dip name="Coin B" bits="0,1" ids="3C/1C,2C/1C,1C/1C,1C/2C" values="0,1,3,2"/>
+        <dip name="Lives" bits="14,15" ids="1,2,3,5" values="2,1,3,0"/>
+        <dip name="Level Select (Cheat)" bits="11" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="9,10" ids="Upright 1 Player,Upright 2 Players,Cocktail,Cocktail" values="0,2,3,1"/>
+        <dip name="Flip Screen" bits="8" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="rthunder1.zip|rthunder.zip">
+        <part crc="076ea82a" name="cus60-60a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x7E0">00</part>
+        <part crc="8ef3bb9d" name="rt1-1.3r"/>
+        <part crc="6510a8f2" name="rt1-2.3s"/>
+        <part crc="95c7d944" name="rt1-3.4v"/>
+        <part crc="1391fec9" name="rt1-4.5v"/>
+        <part crc="e4130804" name="rt1-5.6u"/>
+        <part repeat="0x44BE0">00</part>
+        <part crc="6f8c1252" name="rt1_1b.9c"/>
+        <part crc="aaa82885" name="rt1_3.12d"/>
+        <part crc="f22a03d8" name="rt1_2b.12c"/>
+        <part crc="0387464f" name="rt2_4.6b"/>
+        <part repeat="0x18000">00</part>
+        <part crc="a85efa39" name="rt1_7.7r"/>
+        <part crc="f7a95820" name="rt1_8.7s"/>
+        <part repeat="0x8000">00</part>
+        <part crc="d0fc470b" name="rt1_5.4r"/>
+        <part crc="6b57edb2" name="rt1_6.4s"/>
+        <part repeat="0x14000">00</part>
+        <part crc="766af455" name="rt1_17.f1"/>
+        <part crc="3f9f2f5d" name="rt1_18.h1"/>
+        <part crc="fe9343b0" name="r19"/>
+        <part crc="f8518d4f" name="rt1_20.m1"/>
+        <part crc="454968f3" name="rt1_21.f3"/>
+        <part repeat="0x10000">00</part>
+        <part crc="fe963e72" name="rt2_22.h3"/>
+        <part repeat="0x1D0000">00</part>
+        <part crc="8e070561" name="rt1_9.12h"/>
+        <part crc="cb8fb607" name="rt1_10.12k"/>
+        <part crc="2bdf5ed9" name="rt1_11.12l"/>
+        <part crc="e6c6c7dc" name="rt1_12.12m"/>
+        <part crc="489686d7" name="rt1_13.12p"/>
+        <part crc="689e56a8" name="rt1_14.12r"/>
+        <part crc="1d8bf2ca" name="rt1_15.12t"/>
+        <part crc="1bbcf37b" name="rt1_16.12u"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 01 00 00 FF FF FF FF F8 FF FF FF 80 80 80 00
+            01 80 80 80 00 06 02 0A 0C 11 13 32 00 0E 01 09
+            33 12 14 00 00 00 00 05 03 04 0D 0B 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            06 AB C0 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 00 54 00 00 23 00 12
+            00 00 54 50 00 03 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="38"></nvram>
+
+    <remark>Rolling Thunder (Rev 1) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

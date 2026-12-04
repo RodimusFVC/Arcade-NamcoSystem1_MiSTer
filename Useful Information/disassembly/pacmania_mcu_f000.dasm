@@ -1,0 +1,1819 @@
+F000: 43       coma 
+F001: 4F       clra 
+F002: 50       negb 
+F003: 59       rolb 
+F004: 52       illegal
+F005: 49       rola 
+F006: 47       asra 
+F007: 48       asla 
+F008: 54       lsrb 
+F009: 20 31    bra  $F03C
+F00B: 39       rts  
+F00C: 38       pulx 
+F00D: 37       pshb 
+F00E: 20 4E    bra  $F05E
+F010: 41       illegal
+F011: 4D       tsta 
+F012: 43       coma 
+F013: 4F       clra 
+F014: 20 4C    bra  $F062
+F016: 54       lsrb 
+F017: 44       lsra 
+F018: 2E 20    bgt  $F03A
+F01A: 41       illegal
+F01B: 4C       inca 
+F01C: 4C       inca 
+F01D: 20 52    bra  $F071
+F01F: 49       rola 
+F020: 47       asra 
+F021: 48       asla 
+F022: 54       lsrb 
+F023: 53       comb 
+F024: 20 52    bra  $F078
+F026: 45       illegal
+F027: 53       comb 
+F028: 45       illegal
+F029: 52       illegal
+F02A: 56       rorb 
+F02B: 45       illegal
+F02C: 44       lsra 
+F02D: 20 4F    bra  $F07E
+F02F: 5F       clrb 
+F030: 97 8E    sta  $8E
+F032: FD C0 01 std  $C001
+F035: FD C0 03 std  $C003
+F038: FD C0 05 std  $C005
+F03B: FD C0 07 std  $C007
+F03E: FD C0 09 std  $C009
+F041: 7F C0 00 clr  $C000
+F044: 86 87    lda  #$87
+F046: 97 00    sta  $00
+F048: 86 1D    lda  #$1D
+F04A: 97 01    sta  $01
+F04C: CE C0 0B ldx  #$C00B
+F04F: 4F       clra 
+F050: A7 00    sta  $00,x
+F052: 08       inx  
+F053: 8C C8 00 cmpx #$C800
+F056: 26 F8    bne  $F050
+F058: 8E 00 DF lds  #$00DF
+F05B: CE 00 E0 ldx  #$00E0
+F05E: 4F       clra 
+F05F: C6 20    ldb  #$20
+F061: A7 00    sta  $00,x
+F063: 08       inx  
+F064: 5A       decb 
+F065: 26 FA    bne  $F061
+F067: 8E 00 FF lds  #$00FF
+F06A: CE 00 80 ldx  #$0080
+F06D: C6 60    ldb  #$60
+F06F: 96 14    lda  $14
+F071: 84 80    anda #$80
+F073: B7 C0 0B sta  $C00B
+F076: 27 05    beq  $F07D
+F078: CE 00 A9 ldx  #$00A9
+F07B: C6 32    ldb  #$32
+F07D: 4F       clra 
+F07E: A7 00    sta  $00,x
+F080: 08       inx  
+F081: 5A       decb 
+F082: 26 FA    bne  $F07E
+F084: 86 07    lda  #$07
+F086: 97 B4    sta  $B4
+F088: 97 02    sta  $02
+F08A: 72 80 14 oim  #$80,$14
+F08D: CE F1 DA ldx  #$F1DA
+F090: CC 00 80 ldd  #$0080
+F093: DD C9    std  $C9
+F095: C6 0E    ldb  #$0E
+F097: BD F3 3F jsr  $F33F
+F09A: 86 80    lda  #$80
+F09C: 97 D7    sta  $D7
+F09E: 97 E0    sta  $E0
+F0A0: CC 3C 00 ldd  #$3C00
+F0A3: DD D3    std  $D3
+F0A5: CC 01 00 ldd  #$0100
+F0A8: DD D1    std  $D1
+F0AA: 96 08    lda  $08
+F0AC: 4F       clra 
+F0AD: 5F       clrb 
+F0AE: DD 09    std  $09
+F0B0: 4C       inca 
+F0B1: DD 0B    std  $0B
+F0B3: FE CF FE ldx  $CFFE
+F0B6: 8C A6 A6 cmpx #$A6A6
+F0B9: 27 56    beq  $F111
+F0BB: CE C8 00 ldx  #$C800
+F0BE: 4F       clra 
+F0BF: 97 C9    sta  $C9
+F0C1: 96 C9    lda  $C9
+F0C3: A7 00    sta  $00,x
+F0C5: DC 09    ldd  $09
+F0C7: DD BF    std  $BF
+F0C9: A6 00    lda  $00,x
+F0CB: 91 C9    cmpa $C9
+F0CD: 27 11    beq  $F0E0
+F0CF: DC 09    ldd  $09
+F0D1: 93 BF    subd $BF
+F0D3: 18       xgdx 
+F0D4: 9C D3    cmpx $D3
+F0D6: 18       xgdx 
+F0D7: 25 F0    bcs  $F0C9
+F0D9: 86 10    lda  #$10
+F0DB: B7 C0 03 sta  $C003
+F0DE: 20 31    bra  $F111
+F0E0: 7C 00 C9 inc  $00C9
+F0E3: 08       inx  
+F0E4: 8C C8 50 cmpx #$C850
+F0E7: 26 D8    bne  $F0C1
+F0E9: CE CF FE ldx  #$CFFE
+F0EC: 86 A6    lda  #$A6
+F0EE: A7 00    sta  $00,x
+F0F0: DC 09    ldd  $09
+F0F2: DD BF    std  $BF
+F0F4: A6 00    lda  $00,x
+F0F6: 81 A6    cmpa #$A6
+F0F8: 27 11    beq  $F10B
+F0FA: DC 09    ldd  $09
+F0FC: 93 BF    subd $BF
+F0FE: 18       xgdx 
+F0FF: 9C D3    cmpx $D3
+F101: 18       xgdx 
+F102: 25 F0    bcs  $F0F4
+F104: 86 10    lda  #$10
+F106: B7 C0 03 sta  $C003
+F109: 20 06    bra  $F111
+F10B: 08       inx  
+F10C: 8C D0 00 cmpx #$D000
+F10F: 26 DB    bne  $F0EC
+F111: 86 08    lda  #$08
+F113: 97 08    sta  $08
+F115: B7 F0 00 sta  $F000
+F118: 86 A6    lda  #$A6
+F11A: B7 C0 00 sta  $C000
+F11D: 0E       cli  
+F11E: 86 01    lda  #$01
+F120: 97 B9    sta  $B9
+F122: B6 C0 00 lda  $C000
+F125: 81 A6    cmpa #$A6
+F127: 26 F5    bne  $F11E
+F129: 96 B9    lda  $B9
+F12B: 26 0B    bne  $F138
+F12D: BD F1 E8 jsr  $F1E8
+F130: BD F1 F5 jsr  $F1F5
+F133: BD F2 80 jsr  $F280
+F136: 20 E6    bra  $F11E
+F138: BD F4 69 jsr  $F469
+F13B: BD F5 E2 jsr  $F5E2
+F13E: BD F7 6C jsr  $F76C
+F141: BD F8 E4 jsr  $F8E4
+F144: 20 DC    bra  $F122
+F146: 33       pulb 
+F147: 34       des  
+F148: 36       psha 
+F149: 4F       clra 
+F14A: 97 B9    sta  $B9
+F14C: B7 F0 00 sta  $F000
+F14F: 33       pulb 
+F150: 3B       rti  
+F151: 86 FF    lda  #$FF
+F153: 97 05    sta  $05
+F155: 86 FB    lda  #$FB
+F157: B7 D8 00 sta  $D800
+F15A: B6 BF FE lda  $BFFE
+F15D: 81 A6    cmpa #$A6
+F15F: 26 05    bne  $F166
+F161: FE BF F8 ldx  $BFF8
+F164: 6E 00    jmp  $00,x
+F166: 86 A6    lda  #$A6
+F168: B7 C0 02 sta  $C002
+F16B: 30       tsx  
+F16C: EE 05    ldx  $05,x
+F16E: FF C0 09 stx  $C009
+F171: C6 80    ldb  #$80
+F173: F7 C0 03 stb  $C003
+F176: DE 8C    ldx  $8C
+F178: 20 02    bra  $F17C
+F17A: DE 80    ldx  $80
+F17C: 8C F0 00 cmpx #$F000
+F17F: 24 05    bcc  $F186
+F181: 86 FB    lda  #$FB
+F183: B7 D8 00 sta  $D800
+F186: 6E 00    jmp  $00,x
+F188: DE 82    ldx  $82
+F18A: 20 F0    bra  $F17C
+F18C: DE 84    ldx  $84
+F18E: 20 EC    bra  $F17C
+F190: DE 86    ldx  $86
+F192: 20 E8    bra  $F17C
+F194: DE 88    ldx  $88
+F196: 20 E4    bra  $F17C
+F198: DE 8A    ldx  $8A
+F19A: 20 E0    bra  $F17C
+F19C: 86 FB    lda  #$FB
+F19E: B7 D8 00 sta  $D800
+F1A1: B6 BF FE lda  $BFFE
+F1A4: 81 A6    cmpa #$A6
+F1A6: 26 05    bne  $F1AD
+F1A8: FE BF FA ldx  $BFFA
+F1AB: 6E 00    jmp  $00,x
+F1AD: 86 A6    lda  #$A6
+F1AF: B7 C0 02 sta  $C002
+F1B2: C6 40    ldb  #$40
+F1B4: F7 C0 03 stb  $C003
+F1B7: DE 8C    ldx  $8C
+F1B9: 20 C1    bra  $F17C
+F1BB: 0F       sei  
+F1BC: 8E 00 FF lds  #$00FF
+F1BF: 72 40 14 oim  #$40,$14
+F1C2: 86 FF    lda  #$FF
+F1C4: 97 05    sta  $05
+F1C6: 86 FB    lda  #$FB
+F1C8: B7 D8 00 sta  $D800
+F1CB: B6 BF FE lda  $BFFE
+F1CE: 81 A6    cmpa #$A6
+F1D0: 26 05    bne  $F1D7
+F1D2: FE BF FC ldx  $BFFC
+F1D5: 6E 00    jmp  $00,x
+F1D7: 7E F0 2E jmp  $F02E
+F1DA: 00       illegal
+F1DB: 00       illegal
+F1DC: 00       illegal
+F1DD: 02       illegal
+F1DE: F3 69 00 addd $6900
+F1E1: 01       nop  
+F1E2: F1 46 00 cmpb $4600
+F1E5: 03       illegal
+F1E6: F0 41 CE subb $41CE
+F1E9: 00       illegal
+F1EA: 8F CC C0 sts  #$CCC0
+F1ED: 0C       clc  
+F1EE: DD C9    std  $C9
+F1F0: C6 1F    ldb  #$1F
+F1F2: 7E F3 3F jmp  $F33F
+F1F5: F6 14 00 ldb  $1400
+F1F8: 53       comb 
+F1F9: D7 A9    stb  $A9
+F1FB: F6 14 01 ldb  $1401
+F1FE: 53       comb 
+F1FF: D7 AA    stb  $AA
+F201: F6 10 00 ldb  $1000
+F204: 53       comb 
+F205: D7 AB    stb  $AB
+F207: F6 10 02 ldb  $1002
+F20A: 53       comb 
+F20B: D7 AC    stb  $AC
+F20D: D6 02    ldb  $02
+F20F: 53       comb 
+F210: C4 78    andb #$78
+F212: D7 AD    stb  $AD
+F214: D6 B4    ldb  $B4
+F216: D7 02    stb  $02
+F218: 96 B5    lda  $B5
+F21A: 27 05    beq  $F221
+F21C: 7A 00 B5 dec  $00B5
+F21F: 20 26    bra  $F247
+F221: 96 B7    lda  $B7
+F223: 27 0B    beq  $F230
+F225: 7F 00 B7 clr  $00B7
+F228: 86 08    lda  #$08
+F22A: 97 B5    sta  $B5
+F22C: CA 02    orb  #$02
+F22E: 20 17    bra  $F247
+F230: B6 C0 39 lda  $C039
+F233: 27 12    beq  $F247
+F235: 7A C0 39 dec  $C039
+F238: 86 01    lda  #$01
+F23A: 97 B7    sta  $B7
+F23C: 86 08    lda  #$08
+F23E: 97 B5    sta  $B5
+F240: C4 FD    andb #$FD
+F242: DE A5    ldx  $A5
+F244: 08       inx  
+F245: DF A5    stx  $A5
+F247: 96 B6    lda  $B6
+F249: 27 05    beq  $F250
+F24B: 7A 00 B6 dec  $00B6
+F24E: 20 26    bra  $F276
+F250: 96 B8    lda  $B8
+F252: 27 0B    beq  $F25F
+F254: 7F 00 B8 clr  $00B8
+F257: 86 08    lda  #$08
+F259: 97 B6    sta  $B6
+F25B: CA 04    orb  #$04
+F25D: 20 17    bra  $F276
+F25F: B6 C0 3A lda  $C03A
+F262: 27 12    beq  $F276
+F264: 7A C0 3A dec  $C03A
+F267: 86 01    lda  #$01
+F269: 97 B8    sta  $B8
+F26B: 86 08    lda  #$08
+F26D: 97 B6    sta  $B6
+F26F: C4 FB    andb #$FB
+F271: DE A7    ldx  $A7
+F273: 08       inx  
+F274: DF A7    stx  $A7
+F276: B6 C0 3B lda  $C03B
+F279: 27 02    beq  $F27D
+F27B: C4 FE    andb #$FE
+F27D: D7 B4    stb  $B4
+F27F: 39       rts  
+F280: 96 B2    lda  $B2
+F282: F6 C0 38 ldb  $C038
+F285: D7 B2    stb  $B2
+F287: 43       coma 
+F288: 94 B2    anda $B2
+F28A: 44       lsra 
+F28B: 24 05    bcc  $F292
+F28D: DE 9F    ldx  $9F
+F28F: 08       inx  
+F290: DF 9F    stx  $9F
+F292: 44       lsra 
+F293: 24 05    bcc  $F29A
+F295: DE A1    ldx  $A1
+F297: 08       inx  
+F298: DF A1    stx  $A1
+F29A: 44       lsra 
+F29B: 24 05    bcc  $F2A2
+F29D: DE A3    ldx  $A3
+F29F: 08       inx  
+F2A0: DF A3    stx  $A3
+F2A2: 5F       clrb 
+F2A3: 8D 4D    bsr  $F2F2
+F2A5: CE F2 B3 ldx  #$F2B3
+F2A8: F6 C0 38 ldb  $C038
+F2AB: C4 07    andb #$07
+F2AD: 58       aslb 
+F2AE: 3A       abx  
+F2AF: EE 00    ldx  $00,x
+F2B1: 6E 00    jmp  $00,x
+F2B3: F2 C3 F2 sbcb $C3F2
+F2B6: C4 F2    andb #$F2
+F2B8: C8 F2    eorb #$F2
+F2BA: CC F2 D4 ldd  #$F2D4
+F2BD: F2 D8 F2 sbcb $D8F2
+F2C0: E0 F2    subb $F2,x
+F2C2: E8 39    eorb $39,x
+F2C4: C6 01    ldb  #$01
+F2C6: 20 2A    bra  $F2F2
+F2C8: C6 02    ldb  #$02
+F2CA: 20 26    bra  $F2F2
+F2CC: C6 01    ldb  #$01
+F2CE: 8D 22    bsr  $F2F2
+F2D0: C6 02    ldb  #$02
+F2D2: 20 1E    bra  $F2F2
+F2D4: C6 03    ldb  #$03
+F2D6: 20 1A    bra  $F2F2
+F2D8: C6 01    ldb  #$01
+F2DA: 8D 16    bsr  $F2F2
+F2DC: C6 03    ldb  #$03
+F2DE: 20 12    bra  $F2F2
+F2E0: C6 02    ldb  #$02
+F2E2: 8D 0E    bsr  $F2F2
+F2E4: C6 03    ldb  #$03
+F2E6: 20 0A    bra  $F2F2
+F2E8: C6 01    ldb  #$01
+F2EA: 8D 06    bsr  $F2F2
+F2EC: C6 02    ldb  #$02
+F2EE: 8D 02    bsr  $F2F2
+F2F0: C6 03    ldb  #$03
+F2F2: CE 00 00 ldx  #$0000
+F2F5: 3A       abx  
+F2F6: A6 AE    lda  $AE,x
+F2F8: 4C       inca 
+F2F9: 81 3C    cmpa #$3C
+F2FB: 25 01    bcs  $F2FE
+F2FD: 4F       clra 
+F2FE: A7 AE    sta  $AE,x
+F300: 26 2C    bne  $F32E
+F302: 3A       abx  
+F303: 3A       abx  
+F304: 3A       abx  
+F305: A6 92    lda  $92,x
+F307: 8B 01    adda #$01
+F309: 19       daa  
+F30A: 81 60    cmpa #$60
+F30C: 25 01    bcs  $F30F
+F30E: 4F       clra 
+F30F: A7 92    sta  $92,x
+F311: 26 1B    bne  $F32E
+F313: A6 91    lda  $91,x
+F315: 8B 01    adda #$01
+F317: 19       daa  
+F318: 81 60    cmpa #$60
+F31A: 25 01    bcs  $F31D
+F31C: 4F       clra 
+F31D: A7 91    sta  $91,x
+F31F: 26 0D    bne  $F32E
+F321: A6 90    lda  $90,x
+F323: 8B 01    adda #$01
+F325: 19       daa  
+F326: 16       tab  
+F327: A6 8F    lda  $8F,x
+F329: 89 00    adca #$00
+F32B: 19       daa  
+F32C: ED 8F    std  $8F,x
+F32E: 39       rts  
+F32F: A7 00    sta  $00,x
+F331: 08       inx  
+F332: 5A       decb 
+F333: 26 FA    bne  $F32F
+F335: 39       rts  
+F336: ED 00    std  $00,x
+F338: 08       inx  
+F339: 08       inx  
+F33A: 9C C9    cmpx $C9
+F33C: 23 F8    bls  $F336
+F33E: 39       rts  
+F33F: A6 00    lda  $00,x
+F341: 08       inx  
+F342: 3C       pshx 
+F343: DE C9    ldx  $C9
+F345: A7 00    sta  $00,x
+F347: 08       inx  
+F348: DF C9    stx  $C9
+F34A: 38       pulx 
+F34B: 5A       decb 
+F34C: 26 F1    bne  $F33F
+F34E: 39       rts  
+F34F: F7 D8 00 stb  $D800
+F352: A6 00    lda  $00,x
+F354: 37       pshb 
+F355: C6 FB    ldb  #$FB
+F357: F7 D8 00 stb  $D800
+F35A: 33       pulb 
+F35B: 39       rts  
+F35C: F7 D8 00 stb  $D800
+F35F: EC 00    ldd  $00,x
+F361: 37       pshb 
+F362: 86 FB    lda  #$FB
+F364: B7 D8 00 sta  $D800
+F367: 33       pulb 
+F368: 39       rts  
+F369: 33       pulb 
+F36A: 34       des  
+F36B: 36       psha 
+F36C: 96 08    lda  $08
+F36E: DC 0B    ldd  $0B
+F370: D3 D1    addd $D1
+F372: DD 0B    std  $0B
+F374: B6 C0 00 lda  $C000
+F377: 81 A6    cmpa #$A6
+F379: 27 02    beq  $F37D
+F37B: 33       pulb 
+F37C: 3B       rti  
+F37D: 96 D7    lda  $D7
+F37F: B7 D0 00 sta  $D000
+F382: 96 E0    lda  $E0
+F384: B7 D4 00 sta  $D400
+F387: 96 D6    lda  $D6
+F389: 27 63    beq  $F3EE
+F38B: 96 D8    lda  $D8
+F38D: 27 05    beq  $F394
+F38F: 4A       deca 
+F390: 97 D8    sta  $D8
+F392: 20 5A    bra  $F3EE
+F394: D6 DB    ldb  $DB
+F396: F7 D8 00 stb  $D800
+F399: DE D9    ldx  $D9
+F39B: A6 00    lda  $00,x
+F39D: 27 2A    beq  $F3C9
+F39F: 08       inx  
+F3A0: 8C C0 00 cmpx #$C000
+F3A3: 25 06    bcs  $F3AB
+F3A5: CE 40 00 ldx  #$4000
+F3A8: 7C 00 DB inc  $00DB
+F3AB: DF D9    stx  $D9
+F3AD: 81 FF    cmpa #$FF
+F3AF: 27 04    beq  $F3B5
+F3B1: 97 D7    sta  $D7
+F3B3: 20 39    bra  $F3EE
+F3B5: 86 80    lda  #$80
+F3B7: 97 D7    sta  $D7
+F3B9: 4F       clra 
+F3BA: 97 D6    sta  $D6
+F3BC: 97 DC    sta  $DC
+F3BE: CE C0 2C ldx  #$C02C
+F3C1: 61 7F 00 aim  #$7F,$00,x
+F3C4: 71 F8 D5 aim  #$F8,$D5
+F3C7: 20 25    bra  $F3EE
+F3C9: 08       inx  
+F3CA: 8C C0 00 cmpx #$C000
+F3CD: 25 0D    bcs  $F3DC
+F3CF: CE 40 00 ldx  #$4000
+F3D2: 96 DB    lda  $DB
+F3D4: 4C       inca 
+F3D5: 97 DB    sta  $DB
+F3D7: 97 BA    sta  $BA
+F3D9: B7 D8 00 sta  $D800
+F3DC: A6 00    lda  $00,x
+F3DE: 97 D8    sta  $D8
+F3E0: 08       inx  
+F3E1: 8C C0 00 cmpx #$C000
+F3E4: 25 06    bcs  $F3EC
+F3E6: CE 40 00 ldx  #$4000
+F3E9: 7C 00 DB inc  $00DB
+F3EC: DF D9    stx  $D9
+F3EE: 96 DF    lda  $DF
+F3F0: 27 63    beq  $F455
+F3F2: 96 E1    lda  $E1
+F3F4: 27 05    beq  $F3FB
+F3F6: 4A       deca 
+F3F7: 97 E1    sta  $E1
+F3F9: 20 5A    bra  $F455
+F3FB: D6 E4    ldb  $E4
+F3FD: F7 D8 00 stb  $D800
+F400: DE E2    ldx  $E2
+F402: A6 00    lda  $00,x
+F404: 27 2A    beq  $F430
+F406: 08       inx  
+F407: 8C C0 00 cmpx #$C000
+F40A: 25 06    bcs  $F412
+F40C: CE 40 00 ldx  #$4000
+F40F: 7C 00 E4 inc  $00E4
+F412: DF E2    stx  $E2
+F414: 81 FF    cmpa #$FF
+F416: 27 04    beq  $F41C
+F418: 97 E0    sta  $E0
+F41A: 20 39    bra  $F455
+F41C: 86 80    lda  #$80
+F41E: 97 E0    sta  $E0
+F420: 4F       clra 
+F421: 97 DF    sta  $DF
+F423: 97 E5    sta  $E5
+F425: CE C0 2E ldx  #$C02E
+F428: 61 7F 00 aim  #$7F,$00,x
+F42B: 71 E7 D5 aim  #$E7,$D5
+F42E: 20 25    bra  $F455
+F430: 08       inx  
+F431: 8C C0 00 cmpx #$C000
+F434: 25 0D    bcs  $F443
+F436: CE 40 00 ldx  #$4000
+F439: 96 E4    lda  $E4
+F43B: 4C       inca 
+F43C: 97 E4    sta  $E4
+F43E: 97 BA    sta  $BA
+F440: B7 D8 00 sta  $D800
+F443: A6 00    lda  $00,x
+F445: 97 E1    sta  $E1
+F447: 08       inx  
+F448: 8C C0 00 cmpx #$C000
+F44B: 25 06    bcs  $F453
+F44D: CE 40 00 ldx  #$4000
+F450: 7C 00 E4 inc  $00E4
+F453: DF E2    stx  $E2
+F455: 96 D5    lda  $D5
+F457: 97 03    sta  $03
+F459: 86 FB    lda  #$FB
+F45B: 30       tsx  
+F45C: E6 06    ldb  $06,x
+F45E: C1 F0    cmpb #$F0
+F460: 25 02    bcs  $F464
+F462: 96 BA    lda  $BA
+F464: B7 D8 00 sta  $D800
+F467: 33       pulb 
+F468: 3B       rti  
+F469: B6 C0 00 lda  $C000
+F46C: 81 A6    cmpa #$A6
+F46E: 27 01    beq  $F471
+F470: 39       rts  
+F471: F6 C0 2C ldb  $C02C
+F474: C5 40    bitb #$40
+F476: 26 03    bne  $F47B
+F478: 7E F5 21 jmp  $F521
+F47B: C4 BF    andb #$BF
+F47D: F7 C0 2C stb  $C02C
+F480: C4 0F    andb #$0F
+F482: CE F5 D6 ldx  #$F5D6
+F485: 3A       abx  
+F486: A6 00    lda  $00,x
+F488: 97 C9    sta  $C9
+F48A: 97 BA    sta  $BA
+F48C: B7 D8 00 sta  $D800
+F48F: 4F       clra 
+F490: F6 C0 2B ldb  $C02B
+F493: 26 08    bne  $F49D
+F495: 4F       clra 
+F496: 97 DC    sta  $DC
+F498: 97 D6    sta  $D6
+F49A: 7E F5 21 jmp  $F521
+F49D: 5A       decb 
+F49E: 58       aslb 
+F49F: 49       rola 
+F4A0: 8B 40    adda #$40
+F4A2: 18       xgdx 
+F4A3: EC 00    ldd  $00,x
+F4A5: 2A 0E    bpl  $F4B5
+F4A7: 36       psha 
+F4A8: 96 C9    lda  $C9
+F4AA: 4C       inca 
+F4AB: 97 C9    sta  $C9
+F4AD: 97 BA    sta  $BA
+F4AF: B7 D8 00 sta  $D800
+F4B2: 32       pula 
+F4B3: 84 7F    anda #$7F
+F4B5: 8B 40    adda #$40
+F4B7: 18       xgdx 
+F4B8: A6 00    lda  $00,x
+F4BA: 16       tab  
+F4BB: 97 CD    sta  $CD
+F4BD: 84 7C    anda #$7C
+F4BF: 97 CB    sta  $CB
+F4C1: C4 03    andb #$03
+F4C3: D7 CC    stb  $CC
+F4C5: 96 D6    lda  $D6
+F4C7: 27 19    beq  $F4E2
+F4C9: FC C0 2B ldd  $C02B
+F4CC: 91 DD    cmpa $DD
+F4CE: 26 0A    bne  $F4DA
+F4D0: D1 DE    cmpb $DE
+F4D2: 26 06    bne  $F4DA
+F4D4: 96 DC    lda  $DC
+F4D6: 2B 49    bmi  $F521
+F4D8: 20 08    bra  $F4E2
+F4DA: 96 DC    lda  $DC
+F4DC: 84 7C    anda #$7C
+F4DE: 91 CB    cmpa $CB
+F4E0: 25 3F    bcs  $F521
+F4E2: 4F       clra 
+F4E3: 97 D6    sta  $D6
+F4E5: 97 D8    sta  $D8
+F4E7: 96 C9    lda  $C9
+F4E9: 97 DB    sta  $DB
+F4EB: 96 CD    lda  $CD
+F4ED: 97 DC    sta  $DC
+F4EF: 86 80    lda  #$80
+F4F1: 97 D7    sta  $D7
+F4F3: FC C0 2B ldd  $C02B
+F4F6: DD DD    std  $DD
+F4F8: 96 CC    lda  $CC
+F4FA: 16       tab  
+F4FB: 54       lsrb 
+F4FC: 49       rola 
+F4FD: 97 CC    sta  $CC
+F4FF: 96 D5    lda  $D5
+F501: 84 F8    anda #$F8
+F503: 9A CC    ora  $CC
+F505: 97 D5    sta  $D5
+F507: 08       inx  
+F508: 8C C0 00 cmpx #$C000
+F50B: 25 06    bcs  $F513
+F50D: CE 40 00 ldx  #$4000
+F510: 7C 00 DB inc  $00DB
+F513: 18       xgdx 
+F514: DD D9    std  $D9
+F516: B6 C0 2C lda  $C02C
+F519: 8A 80    ora  #$80
+F51B: B7 C0 2C sta  $C02C
+F51E: 7C 00 D6 inc  $00D6
+F521: F6 C0 2E ldb  $C02E
+F524: C5 40    bitb #$40
+F526: 27 1F    beq  $F547
+F528: C4 BF    andb #$BF
+F52A: F7 C0 2E stb  $C02E
+F52D: C4 0F    andb #$0F
+F52F: CE F5 D6 ldx  #$F5D6
+F532: 3A       abx  
+F533: A6 00    lda  $00,x
+F535: 97 C9    sta  $C9
+F537: 97 BA    sta  $BA
+F539: B7 D8 00 sta  $D800
+F53C: 4F       clra 
+F53D: F6 C0 2D ldb  $C02D
+F540: 26 08    bne  $F54A
+F542: 4F       clra 
+F543: 97 DF    sta  $DF
+F545: 97 E5    sta  $E5
+F547: 7E F5 CE jmp  $F5CE
+F54A: 5A       decb 
+F54B: 58       aslb 
+F54C: 49       rola 
+F54D: 8B 40    adda #$40
+F54F: 18       xgdx 
+F550: EC 00    ldd  $00,x
+F552: 2A 0E    bpl  $F562
+F554: 36       psha 
+F555: 96 C9    lda  $C9
+F557: 4C       inca 
+F558: 97 C9    sta  $C9
+F55A: 97 BA    sta  $BA
+F55C: B7 D8 00 sta  $D800
+F55F: 32       pula 
+F560: 84 7F    anda #$7F
+F562: 8B 40    adda #$40
+F564: 18       xgdx 
+F565: A6 00    lda  $00,x
+F567: 16       tab  
+F568: 97 CD    sta  $CD
+F56A: 84 7C    anda #$7C
+F56C: 97 CB    sta  $CB
+F56E: C4 03    andb #$03
+F570: D7 CC    stb  $CC
+F572: 96 DF    lda  $DF
+F574: 27 19    beq  $F58F
+F576: FC C0 2D ldd  $C02D
+F579: 91 E6    cmpa $E6
+F57B: 26 0A    bne  $F587
+F57D: D1 E7    cmpb $E7
+F57F: 26 06    bne  $F587
+F581: 96 E5    lda  $E5
+F583: 2B C2    bmi  $F547
+F585: 20 08    bra  $F58F
+F587: 96 E5    lda  $E5
+F589: 84 7C    anda #$7C
+F58B: 91 CB    cmpa $CB
+F58D: 25 B8    bcs  $F547
+F58F: 4F       clra 
+F590: 97 DF    sta  $DF
+F592: 97 E1    sta  $E1
+F594: 96 C9    lda  $C9
+F596: 97 E4    sta  $E4
+F598: 96 CD    lda  $CD
+F59A: 97 E5    sta  $E5
+F59C: 86 80    lda  #$80
+F59E: 97 E0    sta  $E0
+F5A0: FC C0 2D ldd  $C02D
+F5A3: DD E6    std  $E6
+F5A5: 96 CC    lda  $CC
+F5A7: 48       asla 
+F5A8: 48       asla 
+F5A9: 48       asla 
+F5AA: 97 CC    sta  $CC
+F5AC: 96 D5    lda  $D5
+F5AE: 84 E7    anda #$E7
+F5B0: 9A CC    ora  $CC
+F5B2: 97 D5    sta  $D5
+F5B4: 08       inx  
+F5B5: 8C C0 00 cmpx #$C000
+F5B8: 25 06    bcs  $F5C0
+F5BA: CE 40 00 ldx  #$4000
+F5BD: 7C 00 E4 inc  $00E4
+F5C0: 18       xgdx 
+F5C1: DD E2    std  $E2
+F5C3: B6 C0 2E lda  $C02E
+F5C6: 8A 80    ora  #$80
+F5C8: B7 C0 2E sta  $C02E
+F5CB: 7C 00 DF inc  $00DF
+F5CE: 86 FB    lda  #$FB
+F5D0: 97 BA    sta  $BA
+F5D2: B7 D8 00 sta  $D800
+F5D5: 39       rts  
+F5D6: F8 FA F4 eorb $FAF4
+F5D9: F6 EC EE ldb  $ECEE
+F5DC: DC DE    ldd  $DE
+F5DE: BC BE 7C cmpx $BE7C
+F5E1: 7E B6 C0 jmp  $B6C0
+F5E4: 00       illegal
+F5E5: 81 A6    cmpa #$A6
+F5E7: 26 43    bne  $F62C
+F5E9: 37       pshb 
+F5EA: B6 C0 2F lda  $C02F
+F5ED: 84 0F    anda #$0F
+F5EF: 48       asla 
+F5F0: 16       tab  
+F5F1: CE F5 FD ldx  #$F5FD
+F5F4: 3A       abx  
+F5F5: EE 00    ldx  $00,x
+F5F7: 33       pulb 
+F5F8: B7 C0 00 sta  $C000
+F5FB: 6E 00    jmp  $00,x
+F5FD: F6 2C F6 ldb  $2CF6
+F600: 1D       illegal
+F601: F6 3E F6 ldb  $3EF6
+F604: 2D F6    blt  $F5FC
+F606: 4E       illegal
+F607: F6 5F F6 ldb  $5FF6
+F60A: 7E F6 BC jmp  $F6BC
+F60D: F7 07 F7 stb  $07F7
+F610: 20 F7    bra  $F609
+F612: 33       pulb 
+F613: F7 4B F7 stb  $4BF7
+F616: 4E       illegal
+F617: F7 51 F6 stb  $51F6
+F61A: 29 F6    bvs  $F612
+F61C: 29 FE    bvs  $F61C
+F61E: C0 32    subb #$32
+F620: A6 00    lda  $00,x
+F622: B7 C0 31 sta  $C031
+F625: 08       inx  
+F626: FF C0 32 stx  $C032
+F629: 7F C0 2F clr  $C02F
+F62C: 39       rts  
+F62D: FE C0 32 ldx  $C032
+F630: EC 00    ldd  $00,x
+F632: FD C0 30 std  $C030
+F635: 08       inx  
+F636: 08       inx  
+F637: FF C0 32 stx  $C032
+F63A: 7F C0 2F clr  $C02F
+F63D: 39       rts  
+F63E: FE C0 32 ldx  $C032
+F641: B6 C0 31 lda  $C031
+F644: A7 00    sta  $00,x
+F646: 08       inx  
+F647: FF C0 32 stx  $C032
+F64A: 7F C0 2F clr  $C02F
+F64D: 39       rts  
+F64E: FE C0 32 ldx  $C032
+F651: FC C0 30 ldd  $C030
+F654: ED 00    std  $00,x
+F656: 08       inx  
+F657: 08       inx  
+F658: FF C0 32 stx  $C032
+F65B: 7F C0 2F clr  $C02F
+F65E: 39       rts  
+F65F: FE C0 32 ldx  $C032
+F662: A6 00    lda  $00,x
+F664: 08       inx  
+F665: FF C0 32 stx  $C032
+F668: FE C0 34 ldx  $C034
+F66B: A7 00    sta  $00,x
+F66D: 08       inx  
+F66E: FF C0 34 stx  $C034
+F671: FE C0 36 ldx  $C036
+F674: 09       dex  
+F675: FF C0 36 stx  $C036
+F678: 26 E5    bne  $F65F
+F67A: 7F C0 2F clr  $C02F
+F67D: 39       rts  
+F67E: 96 BE    lda  $BE
+F680: 26 17    bne  $F699
+F682: 7F C0 30 clr  $C030
+F685: 7C 00 BE inc  $00BE
+F688: FE C0 32 ldx  $C032
+F68B: B6 C0 31 lda  $C031
+F68E: DF BB    stx  $BB
+F690: 97 BD    sta  $BD
+F692: A7 00    sta  $00,x
+F694: DC 09    ldd  $09
+F696: DD BF    std  $BF
+F698: 39       rts  
+F699: DE BB    ldx  $BB
+F69B: A6 00    lda  $00,x
+F69D: 91 BD    cmpa $BD
+F69F: 27 10    beq  $F6B1
+F6A1: DC 09    ldd  $09
+F6A3: 93 BF    subd $BF
+F6A5: 18       xgdx 
+F6A6: 9C D3    cmpx $D3
+F6A8: 18       xgdx 
+F6A9: 25 10    bcs  $F6BB
+F6AB: 86 80    lda  #$80
+F6AD: B7 C0 30 sta  $C030
+F6B0: 09       dex  
+F6B1: 08       inx  
+F6B2: FF C0 32 stx  $C032
+F6B5: 7F 00 BE clr  $00BE
+F6B8: 7F C0 2F clr  $C02F
+F6BB: 39       rts  
+F6BC: 96 BE    lda  $BE
+F6BE: 26 10    bne  $F6D0
+F6C0: 7F C0 30 clr  $C030
+F6C3: 7C 00 BE inc  $00BE
+F6C6: FE C0 32 ldx  $C032
+F6C9: A6 00    lda  $00,x
+F6CB: FE C0 34 ldx  $C034
+F6CE: 20 BE    bra  $F68E
+F6D0: DE BB    ldx  $BB
+F6D2: A6 00    lda  $00,x
+F6D4: 91 BD    cmpa $BD
+F6D6: 27 14    beq  $F6EC
+F6D8: DC 09    ldd  $09
+F6DA: 93 BF    subd $BF
+F6DC: 18       xgdx 
+F6DD: 9C D3    cmpx $D3
+F6DF: 18       xgdx 
+F6E0: 25 24    bcs  $F706
+F6E2: 86 80    lda  #$80
+F6E4: B7 C0 30 sta  $C030
+F6E7: FF C0 34 stx  $C034
+F6EA: 20 14    bra  $F700
+F6EC: 08       inx  
+F6ED: FF C0 34 stx  $C034
+F6F0: FE C0 32 ldx  $C032
+F6F3: 08       inx  
+F6F4: FF C0 32 stx  $C032
+F6F7: FE C0 36 ldx  $C036
+F6FA: 09       dex  
+F6FB: FF C0 36 stx  $C036
+F6FE: 26 C6    bne  $F6C6
+F700: 7F 00 BE clr  $00BE
+F703: 7F C0 2F clr  $C02F
+F706: 39       rts  
+F707: F6 C0 31 ldb  $C031
+F70A: C4 03    andb #$03
+F70C: 58       aslb 
+F70D: 58       aslb 
+F70E: CE 00 00 ldx  #$0000
+F711: 3A       abx  
+F712: FC C0 32 ldd  $C032
+F715: ED 8F    std  $8F,x
+F717: FC C0 34 ldd  $C034
+F71A: ED 91    std  $91,x
+F71C: 7F C0 2F clr  $C02F
+F71F: 39       rts  
+F720: F6 C0 31 ldb  $C031
+F723: C4 01    andb #$01
+F725: 58       aslb 
+F726: CE 00 00 ldx  #$0000
+F729: 3A       abx  
+F72A: FC C0 32 ldd  $C032
+F72D: ED A5    std  $A5,x
+F72F: 7F C0 2F clr  $C02F
+F732: 39       rts  
+F733: F6 C0 31 ldb  $C031
+F736: C4 03    andb #$03
+F738: C1 03    cmpb #$03
+F73A: 26 01    bne  $F73D
+F73C: 5F       clrb 
+F73D: 58       aslb 
+F73E: CE 00 00 ldx  #$0000
+F741: 3A       abx  
+F742: FC C0 32 ldd  $C032
+F745: ED 9F    std  $9F,x
+F747: 7F C0 2F clr  $C02F
+F74A: 39       rts  
+F74B: 71 7F 14 aim  #$7F,$14
+F74E: 7E F1 BB jmp  $F1BB
+F751: B6 C0 31 lda  $C031
+F754: 16       tab  
+F755: 84 03    anda #$03
+F757: 54       lsrb 
+F758: 54       lsrb 
+F759: C1 06    cmpb #$06
+F75B: 25 01    bcs  $F75E
+F75D: 5F       clrb 
+F75E: 58       aslb 
+F75F: CE F5 D6 ldx  #$F5D6
+F762: 3A       abx  
+F763: AA 00    ora  $00,x
+F765: B7 D8 00 sta  $D800
+F768: 7F C0 2F clr  $C02F
+F76B: 39       rts  
+F76C: B6 C0 00 lda  $C000
+F76F: 81 A6    cmpa #$A6
+F771: 26 48    bne  $F7BB
+F773: F6 C0 01 ldb  $C001
+F776: 96 8E    lda  $8E
+F778: 26 39    bne  $F7B3
+F77A: 5D       tstb 
+F77B: 27 3E    beq  $F7BB
+F77D: 0F       sei  
+F77E: 4F       clra 
+F77F: 5F       clrb 
+F780: B7 C0 00 sta  $C000
+F783: FD C0 03 std  $C003
+F786: FD C0 05 std  $C005
+F789: FD C0 07 std  $C007
+F78C: 8E 00 DF lds  #$00DF
+F78F: BD F7 F7 jsr  $F7F7
+F792: 8E 00 FF lds  #$00FF
+F795: BD F8 3E jsr  $F83E
+F798: BD F8 8E jsr  $F88E
+F79B: BD F7 BC jsr  $F7BC
+F79E: BD F7 D2 jsr  $F7D2
+F7A1: 86 A6    lda  #$A6
+F7A3: B7 C0 02 sta  $C002
+F7A6: 86 01    lda  #$01
+F7A8: B7 C0 01 sta  $C001
+F7AB: 97 8E    sta  $8E
+F7AD: 0F       sei  
+F7AE: DE 8C    ldx  $8C
+F7B0: 7E F1 7C jmp  $F17C
+F7B3: 5D       tstb 
+F7B4: 26 05    bne  $F7BB
+F7B6: D7 8E    stb  $8E
+F7B8: F7 C0 02 stb  $C002
+F7BB: 39       rts  
+F7BC: CE F0 00 ldx  #$F000
+F7BF: 5F       clrb 
+F7C0: EB 00    addb $00,x
+F7C2: 08       inx  
+F7C3: 26 FB    bne  $F7C0
+F7C5: C1 01    cmpb #$01
+F7C7: 26 01    bne  $F7CA
+F7C9: 39       rts  
+F7CA: F7 C0 07 stb  $C007
+F7CD: C6 04    ldb  #$04
+F7CF: 7E F8 DD jmp  $F8DD
+F7D2: 86 FB    lda  #$FB
+F7D4: B7 D8 00 sta  $D800
+F7D7: B6 BF FE lda  $BFFE
+F7DA: 81 A6    cmpa #$A6
+F7DC: 26 10    bne  $F7EE
+F7DE: CE 40 00 ldx  #$4000
+F7E1: 5F       clrb 
+F7E2: EB 00    addb $00,x
+F7E4: 08       inx  
+F7E5: 8C C0 00 cmpx #$C000
+F7E8: 26 F8    bne  $F7E2
+F7EA: C1 01    cmpb #$01
+F7EC: 26 01    bne  $F7EF
+F7EE: 39       rts  
+F7EF: F7 C0 08 stb  $C008
+F7F2: C6 08    ldb  #$08
+F7F4: 7E F8 DD jmp  $F8DD
+F7F7: CE 00 E0 ldx  #$00E0
+F7FA: 4F       clra 
+F7FB: 4C       inca 
+F7FC: 27 FD    beq  $F7FB
+F7FE: A7 00    sta  $00,x
+F800: 08       inx  
+F801: 8C 00 FF cmpx #$00FF
+F804: 26 F5    bne  $F7FB
+F806: CE 00 E0 ldx  #$00E0
+F809: 4F       clra 
+F80A: 4C       inca 
+F80B: 27 FD    beq  $F80A
+F80D: A1 00    cmpa $00,x
+F80F: 26 74    bne  $F885
+F811: 08       inx  
+F812: 8C 00 FF cmpx #$00FF
+F815: 26 F3    bne  $F80A
+F817: CE 00 E0 ldx  #$00E0
+F81A: 4F       clra 
+F81B: 4C       inca 
+F81C: 27 FD    beq  $F81B
+F81E: 43       coma 
+F81F: A7 00    sta  $00,x
+F821: 43       coma 
+F822: 08       inx  
+F823: 8C 00 FF cmpx #$00FF
+F826: 26 F3    bne  $F81B
+F828: CE 00 E0 ldx  #$00E0
+F82B: 4F       clra 
+F82C: 4C       inca 
+F82D: 27 FD    beq  $F82C
+F82F: 43       coma 
+F830: A1 00    cmpa $00,x
+F832: 26 51    bne  $F885
+F834: 6F 00    clr  $00,x
+F836: 43       coma 
+F837: 08       inx  
+F838: 8C 00 FF cmpx #$00FF
+F83B: 26 EF    bne  $F82C
+F83D: 39       rts  
+F83E: CE 00 A9 ldx  #$00A9
+F841: 4F       clra 
+F842: 4C       inca 
+F843: 27 FD    beq  $F842
+F845: A7 00    sta  $00,x
+F847: 08       inx  
+F848: 8C 00 DF cmpx #$00DF
+F84B: 26 F5    bne  $F842
+F84D: CE 00 A9 ldx  #$00A9
+F850: 4F       clra 
+F851: 4C       inca 
+F852: 27 FD    beq  $F851
+F854: A1 00    cmpa $00,x
+F856: 26 2D    bne  $F885
+F858: 08       inx  
+F859: 8C 00 DF cmpx #$00DF
+F85C: 26 F3    bne  $F851
+F85E: CE 00 A9 ldx  #$00A9
+F861: 4F       clra 
+F862: 4C       inca 
+F863: 27 FD    beq  $F862
+F865: 43       coma 
+F866: A7 00    sta  $00,x
+F868: 43       coma 
+F869: 08       inx  
+F86A: 8C 00 DF cmpx #$00DF
+F86D: 26 F3    bne  $F862
+F86F: CE 00 A9 ldx  #$00A9
+F872: 4F       clra 
+F873: 4C       inca 
+F874: 27 FD    beq  $F873
+F876: 43       coma 
+F877: A1 00    cmpa $00,x
+F879: 26 0A    bne  $F885
+F87B: 6F 00    clr  $00,x
+F87D: 43       coma 
+F87E: 08       inx  
+F87F: 8C 00 DF cmpx #$00DF
+F882: 26 EF    bne  $F873
+F884: 39       rts  
+F885: 18       xgdx 
+F886: F7 C0 04 stb  $C004
+F889: C6 01    ldb  #$01
+F88B: 7E F8 DD jmp  $F8DD
+F88E: CE C0 0B ldx  #$C00B
+F891: 4F       clra 
+F892: 4C       inca 
+F893: 27 FD    beq  $F892
+F895: A7 00    sta  $00,x
+F897: 08       inx  
+F898: 8C C8 00 cmpx #$C800
+F89B: 26 F5    bne  $F892
+F89D: CE C0 0B ldx  #$C00B
+F8A0: 4F       clra 
+F8A1: 4C       inca 
+F8A2: 27 FD    beq  $F8A1
+F8A4: A1 00    cmpa $00,x
+F8A6: 26 2D    bne  $F8D5
+F8A8: 08       inx  
+F8A9: 8C C8 00 cmpx #$C800
+F8AC: 26 F3    bne  $F8A1
+F8AE: CE C0 0B ldx  #$C00B
+F8B1: 4F       clra 
+F8B2: 4C       inca 
+F8B3: 27 FD    beq  $F8B2
+F8B5: 43       coma 
+F8B6: A7 00    sta  $00,x
+F8B8: 43       coma 
+F8B9: 08       inx  
+F8BA: 8C C8 00 cmpx #$C800
+F8BD: 26 F3    bne  $F8B2
+F8BF: CE C0 0B ldx  #$C00B
+F8C2: 4F       clra 
+F8C3: 4C       inca 
+F8C4: 27 FD    beq  $F8C3
+F8C6: 43       coma 
+F8C7: A1 00    cmpa $00,x
+F8C9: 26 0A    bne  $F8D5
+F8CB: 6F 00    clr  $00,x
+F8CD: 43       coma 
+F8CE: 08       inx  
+F8CF: 8C C8 00 cmpx #$C800
+F8D2: 26 EF    bne  $F8C3
+F8D4: 39       rts  
+F8D5: FF C0 05 stx  $C005
+F8D8: C6 02    ldb  #$02
+F8DA: 7E F8 DD jmp  $F8DD
+F8DD: FA C0 03 orb  $C003
+F8E0: F7 C0 03 stb  $C003
+F8E3: 39       rts  
+F8E4: B6 C0 00 lda  $C000
+F8E7: 81 A6    cmpa #$A6
+F8E9: 26 19    bne  $F904
+F8EB: B6 C0 3C lda  $C03C
+F8EE: 27 14    beq  $F904
+F8F0: 7F C0 3E clr  $C03E
+F8F3: 4A       deca 
+F8F4: 26 03    bne  $F8F9
+F8F6: 7E F9 AF jmp  $F9AF
+F8F9: 4A       deca 
+F8FA: 27 2D    beq  $F929
+F8FC: 86 03    lda  #$03
+F8FE: B7 C0 3E sta  $C03E
+F901: 7F C0 3C clr  $C03C
+F904: 39       rts  
+F905: 86 02    lda  #$02
+F907: B7 C0 3E sta  $C03E
+F90A: 7F C0 3C clr  $C03C
+F90D: 39       rts  
+F90E: 86 01    lda  #$01
+F910: B7 C0 3E sta  $C03E
+F913: 7F C0 3C clr  $C03C
+F916: 39       rts  
+F917: 86 04    lda  #$04
+F919: B7 C0 3E sta  $C03E
+F91C: 7F C0 3C clr  $C03C
+F91F: 39       rts  
+F920: 86 05    lda  #$05
+F922: B7 C0 3E sta  $C03E
+F925: 7F C0 3C clr  $C03C
+F928: 39       rts  
+F929: F6 C0 3D ldb  $C03D
+F92C: C1 50    cmpb #$50
+F92E: 24 E7    bcc  $F917
+F930: CE C8 00 ldx  #$C800
+F933: 3A       abx  
+F934: A6 00    lda  $00,x
+F936: 81 74    cmpa #$74
+F938: 24 CB    bcc  $F905
+F93A: C6 11    ldb  #$11
+F93C: 3D       mul  
+F93D: C3 C8 50 addd #$C850
+F940: 18       xgdx 
+F941: 4F       clra 
+F942: E6 00    ldb  $00,x
+F944: 1B       aba  
+F945: F7 C0 3F stb  $C03F
+F948: E6 01    ldb  $01,x
+F94A: 1B       aba  
+F94B: F7 C0 40 stb  $C040
+F94E: E6 02    ldb  $02,x
+F950: 1B       aba  
+F951: F7 C0 41 stb  $C041
+F954: E6 03    ldb  $03,x
+F956: 1B       aba  
+F957: F7 C0 42 stb  $C042
+F95A: E6 04    ldb  $04,x
+F95C: 1B       aba  
+F95D: F7 C0 43 stb  $C043
+F960: E6 05    ldb  $05,x
+F962: 1B       aba  
+F963: F7 C0 44 stb  $C044
+F966: E6 06    ldb  $06,x
+F968: 1B       aba  
+F969: F7 C0 45 stb  $C045
+F96C: E6 07    ldb  $07,x
+F96E: 1B       aba  
+F96F: F7 C0 46 stb  $C046
+F972: E6 08    ldb  $08,x
+F974: 1B       aba  
+F975: F7 C0 47 stb  $C047
+F978: E6 09    ldb  $09,x
+F97A: 1B       aba  
+F97B: F7 C0 48 stb  $C048
+F97E: E6 0A    ldb  $0A,x
+F980: 1B       aba  
+F981: F7 C0 49 stb  $C049
+F984: E6 0B    ldb  $0B,x
+F986: 1B       aba  
+F987: F7 C0 4A stb  $C04A
+F98A: E6 0C    ldb  $0C,x
+F98C: 1B       aba  
+F98D: F7 C0 4B stb  $C04B
+F990: E6 0D    ldb  $0D,x
+F992: 1B       aba  
+F993: F7 C0 4C stb  $C04C
+F996: E6 0E    ldb  $0E,x
+F998: 1B       aba  
+F999: F7 C0 4D stb  $C04D
+F99C: E6 0F    ldb  $0F,x
+F99E: 1B       aba  
+F99F: 40       nega 
+F9A0: F7 C0 4E stb  $C04E
+F9A3: E6 10    ldb  $10,x
+F9A5: 11       cba  
+F9A6: 27 03    beq  $F9AB
+F9A8: 7E F9 20 jmp  $F920
+F9AB: 7F C0 3C clr  $C03C
+F9AE: 39       rts  
+F9AF: D6 C5    ldb  $C5
+F9B1: C1 05    cmpb #$05
+F9B3: 24 09    bcc  $F9BE
+F9B5: 58       aslb 
+F9B6: CE F9 C5 ldx  #$F9C5
+F9B9: 3A       abx  
+F9BA: EE 00    ldx  $00,x
+F9BC: 6E 00    jmp  $00,x
+F9BE: 7F 00 C5 clr  $00C5
+F9C1: 7F C0 3C clr  $C03C
+F9C4: 39       rts  
+F9C5: F9 CF FA adcb $CFFA
+F9C8: 0F       sei  
+F9C9: FA 2E FA orb  $2EFA
+F9CC: 4A       deca 
+F9CD: FA 7A F6 orb  $7AF6
+F9D0: C0 3D    subb #$3D
+F9D2: C1 50    cmpb #$50
+F9D4: 25 03    bcs  $F9D9
+F9D6: 7E F9 17 jmp  $F917
+F9D9: CE C8 00 ldx  #$C800
+F9DC: 3A       abx  
+F9DD: A6 00    lda  $00,x
+F9DF: 81 74    cmpa #$74
+F9E1: 25 03    bcs  $F9E6
+F9E3: 7E F9 0E jmp  $F90E
+F9E6: C6 11    ldb  #$11
+F9E8: 3D       mul  
+F9E9: C3 C8 50 addd #$C850
+F9EC: DD C1    std  $C1
+F9EE: 7F 00 C3 clr  $00C3
+F9F1: 7F 00 C8 clr  $00C8
+F9F4: 86 01    lda  #$01
+F9F6: 97 C5    sta  $C5
+F9F8: CE C0 3F ldx  #$C03F
+F9FB: D6 C3    ldb  $C3
+F9FD: 3A       abx  
+F9FE: A6 00    lda  $00,x
+FA00: DE C1    ldx  $C1
+FA02: 97 C4    sta  $C4
+FA04: A7 00    sta  $00,x
+FA06: 9B C8    adda $C8
+FA08: 97 C8    sta  $C8
+FA0A: DC 09    ldd  $09
+FA0C: DD C6    std  $C6
+FA0E: 39       rts  
+FA0F: DE C1    ldx  $C1
+FA11: A6 00    lda  $00,x
+FA13: 91 C4    cmpa $C4
+FA15: 26 26    bne  $FA3D
+FA17: DE C1    ldx  $C1
+FA19: 08       inx  
+FA1A: DF C1    stx  $C1
+FA1C: 7C 00 C3 inc  $00C3
+FA1F: D6 C3    ldb  $C3
+FA21: C5 0F    bitb #$0F
+FA23: 26 D3    bne  $F9F8
+FA25: 86 02    lda  #$02
+FA27: 97 C5    sta  $C5
+FA29: 96 C8    lda  $C8
+FA2B: 40       nega 
+FA2C: 20 D2    bra  $FA00
+FA2E: DE C1    ldx  $C1
+FA30: A6 00    lda  $00,x
+FA32: 91 C4    cmpa $C4
+FA34: 26 07    bne  $FA3D
+FA36: 7F 00 C5 clr  $00C5
+FA39: 7F C0 3C clr  $C03C
+FA3C: 39       rts  
+FA3D: DC 09    ldd  $09
+FA3F: 93 C6    subd $C6
+FA41: 93 D3    subd $D3
+FA43: 25 04    bcs  $FA49
+FA45: 86 03    lda  #$03
+FA47: 97 C5    sta  $C5
+FA49: 39       rts  
+FA4A: CE C8 00 ldx  #$C800
+FA4D: 86 4F    lda  #$4F
+FA4F: A1 00    cmpa $00,x
+FA51: 24 02    bcc  $FA55
+FA53: A6 00    lda  $00,x
+FA55: 08       inx  
+FA56: 8C C8 50 cmpx #$C850
+FA59: 26 F4    bne  $FA4F
+FA5B: 4C       inca 
+FA5C: 81 74    cmpa #$74
+FA5E: 25 03    bcs  $FA63
+FA60: 7E F9 0E jmp  $F90E
+FA63: F6 C0 3D ldb  $C03D
+FA66: C1 50    cmpb #$50
+FA68: 25 03    bcs  $FA6D
+FA6A: 7E F9 17 jmp  $F917
+FA6D: CE C8 00 ldx  #$C800
+FA70: 3A       abx  
+FA71: DF C1    stx  $C1
+FA73: C6 04    ldb  #$04
+FA75: D7 C5    stb  $C5
+FA77: 7E FA 00 jmp  $FA00
+FA7A: DE C1    ldx  $C1
+FA7C: A6 00    lda  $00,x
+FA7E: 91 C4    cmpa $C4
+FA80: 27 0C    beq  $FA8E
+FA82: DC 09    ldd  $09
+FA84: 93 C6    subd $C6
+FA86: 93 D3    subd $D3
+FA88: 25 03    bcs  $FA8D
+FA8A: 7E F9 0E jmp  $F90E
+FA8D: 39       rts  
+FA8E: 7E F9 CF jmp  $F9CF
+FA91: FF FF FF stx  $FFFF
+FA94: FF FF FF stx  $FFFF
+FA97: FF FF FF stx  $FFFF
+FA9A: FF FF FF stx  $FFFF
+FA9D: FF FF FF stx  $FFFF
+FAA0: FF FF FF stx  $FFFF
+FAA3: FF FF FF stx  $FFFF
+FAA6: FF FF FF stx  $FFFF
+FAA9: FF FF FF stx  $FFFF
+FAAC: FF FF FF stx  $FFFF
+FAAF: FF FF FF stx  $FFFF
+FAB2: FF FF FF stx  $FFFF
+FAB5: FF FF FF stx  $FFFF
+FAB8: FF FF FF stx  $FFFF
+FABB: FF FF FF stx  $FFFF
+FABE: FF FF FF stx  $FFFF
+FAC1: FF FF FF stx  $FFFF
+FAC4: FF FF FF stx  $FFFF
+FAC7: FF FF FF stx  $FFFF
+FACA: FF FF FF stx  $FFFF
+FACD: FF FF FF stx  $FFFF
+FAD0: FF FF FF stx  $FFFF
+FAD3: FF FF FF stx  $FFFF
+FAD6: FF FF FF stx  $FFFF
+FAD9: FF FF FF stx  $FFFF
+FADC: FF FF FF stx  $FFFF
+FADF: FF FF FF stx  $FFFF
+FAE2: FF FF FF stx  $FFFF
+FAE5: FF FF FF stx  $FFFF
+FAE8: FF FF FF stx  $FFFF
+FAEB: FF FF FF stx  $FFFF
+FAEE: FF FF FF stx  $FFFF
+FAF1: FF FF FF stx  $FFFF
+FAF4: FF FF FF stx  $FFFF
+FAF7: FF FF FF stx  $FFFF
+FAFA: FF FF FF stx  $FFFF
+FAFD: FF FF FF stx  $FFFF
+FB00: FF FF FF stx  $FFFF
+FB03: FF FF FF stx  $FFFF
+FB06: FF FF FF stx  $FFFF
+FB09: FF FF FF stx  $FFFF
+FB0C: FF FF FF stx  $FFFF
+FB0F: FF FF FF stx  $FFFF
+FB12: FF FF FF stx  $FFFF
+FB15: FF FF FF stx  $FFFF
+FB18: FF FF FF stx  $FFFF
+FB1B: FF FF FF stx  $FFFF
+FB1E: FF FF FF stx  $FFFF
+FB21: FF FF FF stx  $FFFF
+FB24: FF FF FF stx  $FFFF
+FB27: FF FF FF stx  $FFFF
+FB2A: FF FF FF stx  $FFFF
+FB2D: FF FF FF stx  $FFFF
+FB30: FF FF FF stx  $FFFF
+FB33: FF FF FF stx  $FFFF
+FB36: FF FF FF stx  $FFFF
+FB39: FF FF FF stx  $FFFF
+FB3C: FF FF FF stx  $FFFF
+FB3F: FF FF FF stx  $FFFF
+FB42: FF FF FF stx  $FFFF
+FB45: FF FF FF stx  $FFFF
+FB48: FF FF FF stx  $FFFF
+FB4B: FF FF FF stx  $FFFF
+FB4E: FF FF FF stx  $FFFF
+FB51: FF FF FF stx  $FFFF
+FB54: FF FF FF stx  $FFFF
+FB57: FF FF FF stx  $FFFF
+FB5A: FF FF FF stx  $FFFF
+FB5D: FF FF FF stx  $FFFF
+FB60: FF FF FF stx  $FFFF
+FB63: FF FF FF stx  $FFFF
+FB66: FF FF FF stx  $FFFF
+FB69: FF FF FF stx  $FFFF
+FB6C: FF FF FF stx  $FFFF
+FB6F: FF FF FF stx  $FFFF
+FB72: FF FF FF stx  $FFFF
+FB75: FF FF FF stx  $FFFF
+FB78: FF FF FF stx  $FFFF
+FB7B: FF FF FF stx  $FFFF
+FB7E: FF FF FF stx  $FFFF
+FB81: FF FF FF stx  $FFFF
+FB84: FF FF FF stx  $FFFF
+FB87: FF FF FF stx  $FFFF
+FB8A: FF FF FF stx  $FFFF
+FB8D: FF FF FF stx  $FFFF
+FB90: FF FF FF stx  $FFFF
+FB93: FF FF FF stx  $FFFF
+FB96: FF FF FF stx  $FFFF
+FB99: FF FF FF stx  $FFFF
+FB9C: FF FF FF stx  $FFFF
+FB9F: FF FF FF stx  $FFFF
+FBA2: FF FF FF stx  $FFFF
+FBA5: FF FF FF stx  $FFFF
+FBA8: FF FF FF stx  $FFFF
+FBAB: FF FF FF stx  $FFFF
+FBAE: FF FF FF stx  $FFFF
+FBB1: FF FF FF stx  $FFFF
+FBB4: FF FF FF stx  $FFFF
+FBB7: FF FF FF stx  $FFFF
+FBBA: FF FF FF stx  $FFFF
+FBBD: FF FF FF stx  $FFFF
+FBC0: FF FF FF stx  $FFFF
+FBC3: FF FF FF stx  $FFFF
+FBC6: FF FF FF stx  $FFFF
+FBC9: FF FF FF stx  $FFFF
+FBCC: FF FF FF stx  $FFFF
+FBCF: FF FF FF stx  $FFFF
+FBD2: FF FF FF stx  $FFFF
+FBD5: FF FF FF stx  $FFFF
+FBD8: FF FF FF stx  $FFFF
+FBDB: FF FF FF stx  $FFFF
+FBDE: FF FF FF stx  $FFFF
+FBE1: FF FF FF stx  $FFFF
+FBE4: FF FF FF stx  $FFFF
+FBE7: FF FF FF stx  $FFFF
+FBEA: FF FF FF stx  $FFFF
+FBED: FF FF FF stx  $FFFF
+FBF0: FF FF FF stx  $FFFF
+FBF3: FF FF FF stx  $FFFF
+FBF6: FF FF FF stx  $FFFF
+FBF9: FF FF FF stx  $FFFF
+FBFC: FF FF FF stx  $FFFF
+FBFF: FF FF FF stx  $FFFF
+FC02: FF FF FF stx  $FFFF
+FC05: FF FF FF stx  $FFFF
+FC08: FF FF FF stx  $FFFF
+FC0B: FF FF FF stx  $FFFF
+FC0E: FF FF FF stx  $FFFF
+FC11: FF FF FF stx  $FFFF
+FC14: FF FF FF stx  $FFFF
+FC17: FF FF FF stx  $FFFF
+FC1A: FF FF FF stx  $FFFF
+FC1D: FF FF FF stx  $FFFF
+FC20: FF FF FF stx  $FFFF
+FC23: FF FF FF stx  $FFFF
+FC26: FF FF FF stx  $FFFF
+FC29: FF FF FF stx  $FFFF
+FC2C: FF FF FF stx  $FFFF
+FC2F: FF FF FF stx  $FFFF
+FC32: FF FF FF stx  $FFFF
+FC35: FF FF FF stx  $FFFF
+FC38: FF FF FF stx  $FFFF
+FC3B: FF FF FF stx  $FFFF
+FC3E: FF FF FF stx  $FFFF
+FC41: FF FF FF stx  $FFFF
+FC44: FF FF FF stx  $FFFF
+FC47: FF FF FF stx  $FFFF
+FC4A: FF FF FF stx  $FFFF
+FC4D: FF FF FF stx  $FFFF
+FC50: FF FF FF stx  $FFFF
+FC53: FF FF FF stx  $FFFF
+FC56: FF FF FF stx  $FFFF
+FC59: FF FF FF stx  $FFFF
+FC5C: FF FF FF stx  $FFFF
+FC5F: FF FF FF stx  $FFFF
+FC62: FF FF FF stx  $FFFF
+FC65: FF FF FF stx  $FFFF
+FC68: FF FF FF stx  $FFFF
+FC6B: FF FF FF stx  $FFFF
+FC6E: FF FF FF stx  $FFFF
+FC71: FF FF FF stx  $FFFF
+FC74: FF FF FF stx  $FFFF
+FC77: FF FF FF stx  $FFFF
+FC7A: FF FF FF stx  $FFFF
+FC7D: FF FF FF stx  $FFFF
+FC80: FF FF FF stx  $FFFF
+FC83: FF FF FF stx  $FFFF
+FC86: FF FF FF stx  $FFFF
+FC89: FF FF FF stx  $FFFF
+FC8C: FF FF FF stx  $FFFF
+FC8F: FF FF FF stx  $FFFF
+FC92: FF FF FF stx  $FFFF
+FC95: FF FF FF stx  $FFFF
+FC98: FF FF FF stx  $FFFF
+FC9B: FF FF FF stx  $FFFF
+FC9E: FF FF FF stx  $FFFF
+FCA1: FF FF FF stx  $FFFF
+FCA4: FF FF FF stx  $FFFF
+FCA7: FF FF FF stx  $FFFF
+FCAA: FF FF FF stx  $FFFF
+FCAD: FF FF FF stx  $FFFF
+FCB0: FF FF FF stx  $FFFF
+FCB3: FF FF FF stx  $FFFF
+FCB6: FF FF FF stx  $FFFF
+FCB9: FF FF FF stx  $FFFF
+FCBC: FF FF FF stx  $FFFF
+FCBF: FF FF FF stx  $FFFF
+FCC2: FF FF FF stx  $FFFF
+FCC5: FF FF FF stx  $FFFF
+FCC8: FF FF FF stx  $FFFF
+FCCB: FF FF FF stx  $FFFF
+FCCE: FF FF FF stx  $FFFF
+FCD1: FF FF FF stx  $FFFF
+FCD4: FF FF FF stx  $FFFF
+FCD7: FF FF FF stx  $FFFF
+FCDA: FF FF FF stx  $FFFF
+FCDD: FF FF FF stx  $FFFF
+FCE0: FF FF FF stx  $FFFF
+FCE3: FF FF FF stx  $FFFF
+FCE6: FF FF FF stx  $FFFF
+FCE9: FF FF FF stx  $FFFF
+FCEC: FF FF FF stx  $FFFF
+FCEF: FF FF FF stx  $FFFF
+FCF2: FF FF FF stx  $FFFF
+FCF5: FF FF FF stx  $FFFF
+FCF8: FF FF FF stx  $FFFF
+FCFB: FF FF FF stx  $FFFF
+FCFE: FF FF FF stx  $FFFF
+FD01: FF FF FF stx  $FFFF
+FD04: FF FF FF stx  $FFFF
+FD07: FF FF FF stx  $FFFF
+FD0A: FF FF FF stx  $FFFF
+FD0D: FF FF FF stx  $FFFF
+FD10: FF FF FF stx  $FFFF
+FD13: FF FF FF stx  $FFFF
+FD16: FF FF FF stx  $FFFF
+FD19: FF FF FF stx  $FFFF
+FD1C: FF FF FF stx  $FFFF
+FD1F: FF FF FF stx  $FFFF
+FD22: FF FF FF stx  $FFFF
+FD25: FF FF FF stx  $FFFF
+FD28: FF FF FF stx  $FFFF
+FD2B: FF FF FF stx  $FFFF
+FD2E: FF FF FF stx  $FFFF
+FD31: FF FF FF stx  $FFFF
+FD34: FF FF FF stx  $FFFF
+FD37: FF FF FF stx  $FFFF
+FD3A: FF FF FF stx  $FFFF
+FD3D: FF FF FF stx  $FFFF
+FD40: FF FF FF stx  $FFFF
+FD43: FF FF FF stx  $FFFF
+FD46: FF FF FF stx  $FFFF
+FD49: FF FF FF stx  $FFFF
+FD4C: FF FF FF stx  $FFFF
+FD4F: FF FF FF stx  $FFFF
+FD52: FF FF FF stx  $FFFF
+FD55: FF FF FF stx  $FFFF
+FD58: FF FF FF stx  $FFFF
+FD5B: FF FF FF stx  $FFFF
+FD5E: FF FF FF stx  $FFFF
+FD61: FF FF FF stx  $FFFF
+FD64: FF FF FF stx  $FFFF
+FD67: FF FF FF stx  $FFFF
+FD6A: FF FF FF stx  $FFFF
+FD6D: FF FF FF stx  $FFFF
+FD70: FF FF FF stx  $FFFF
+FD73: FF FF FF stx  $FFFF
+FD76: FF FF FF stx  $FFFF
+FD79: FF FF FF stx  $FFFF
+FD7C: FF FF FF stx  $FFFF
+FD7F: FF FF FF stx  $FFFF
+FD82: FF FF FF stx  $FFFF
+FD85: FF FF FF stx  $FFFF
+FD88: FF FF FF stx  $FFFF
+FD8B: FF FF FF stx  $FFFF
+FD8E: FF FF FF stx  $FFFF
+FD91: FF FF FF stx  $FFFF
+FD94: FF FF FF stx  $FFFF
+FD97: FF FF FF stx  $FFFF
+FD9A: FF FF FF stx  $FFFF
+FD9D: FF FF FF stx  $FFFF
+FDA0: FF FF FF stx  $FFFF
+FDA3: FF FF FF stx  $FFFF
+FDA6: FF FF FF stx  $FFFF
+FDA9: FF FF FF stx  $FFFF
+FDAC: FF FF FF stx  $FFFF
+FDAF: FF FF FF stx  $FFFF
+FDB2: FF FF FF stx  $FFFF
+FDB5: FF FF FF stx  $FFFF
+FDB8: FF FF FF stx  $FFFF
+FDBB: FF FF FF stx  $FFFF
+FDBE: FF FF FF stx  $FFFF
+FDC1: FF FF FF stx  $FFFF
+FDC4: FF FF FF stx  $FFFF
+FDC7: FF FF FF stx  $FFFF
+FDCA: FF FF FF stx  $FFFF
+FDCD: FF FF FF stx  $FFFF
+FDD0: FF FF FF stx  $FFFF
+FDD3: FF FF FF stx  $FFFF
+FDD6: FF FF FF stx  $FFFF
+FDD9: FF FF FF stx  $FFFF
+FDDC: FF FF FF stx  $FFFF
+FDDF: FF FF FF stx  $FFFF
+FDE2: FF FF FF stx  $FFFF
+FDE5: FF FF FF stx  $FFFF
+FDE8: FF FF FF stx  $FFFF
+FDEB: FF FF FF stx  $FFFF
+FDEE: FF FF FF stx  $FFFF
+FDF1: FF FF FF stx  $FFFF
+FDF4: FF FF FF stx  $FFFF
+FDF7: FF FF FF stx  $FFFF
+FDFA: FF FF FF stx  $FFFF
+FDFD: FF FF FF stx  $FFFF
+FE00: FF FF FF stx  $FFFF
+FE03: FF FF FF stx  $FFFF
+FE06: FF FF FF stx  $FFFF
+FE09: FF FF FF stx  $FFFF
+FE0C: FF FF FF stx  $FFFF
+FE0F: FF FF FF stx  $FFFF
+FE12: FF FF FF stx  $FFFF
+FE15: FF FF FF stx  $FFFF
+FE18: FF FF FF stx  $FFFF
+FE1B: FF FF FF stx  $FFFF
+FE1E: FF FF FF stx  $FFFF
+FE21: FF FF FF stx  $FFFF
+FE24: FF FF FF stx  $FFFF
+FE27: FF FF FF stx  $FFFF
+FE2A: FF FF FF stx  $FFFF
+FE2D: FF FF FF stx  $FFFF
+FE30: FF FF FF stx  $FFFF
+FE33: FF FF FF stx  $FFFF
+FE36: FF FF FF stx  $FFFF
+FE39: FF FF FF stx  $FFFF
+FE3C: FF FF FF stx  $FFFF
+FE3F: FF FF FF stx  $FFFF
+FE42: FF FF FF stx  $FFFF
+FE45: FF FF FF stx  $FFFF
+FE48: FF FF FF stx  $FFFF
+FE4B: FF FF FF stx  $FFFF
+FE4E: FF FF FF stx  $FFFF
+FE51: FF FF FF stx  $FFFF
+FE54: FF FF FF stx  $FFFF
+FE57: FF FF FF stx  $FFFF
+FE5A: FF FF FF stx  $FFFF
+FE5D: FF FF FF stx  $FFFF
+FE60: FF FF FF stx  $FFFF
+FE63: FF FF FF stx  $FFFF
+FE66: FF FF FF stx  $FFFF
+FE69: FF FF FF stx  $FFFF
+FE6C: FF FF FF stx  $FFFF
+FE6F: FF FF FF stx  $FFFF
+FE72: FF FF FF stx  $FFFF
+FE75: FF FF FF stx  $FFFF
+FE78: FF FF FF stx  $FFFF
+FE7B: FF FF FF stx  $FFFF
+FE7E: FF FF FF stx  $FFFF
+FE81: FF FF FF stx  $FFFF
+FE84: FF FF FF stx  $FFFF
+FE87: FF FF FF stx  $FFFF
+FE8A: FF FF FF stx  $FFFF
+FE8D: FF FF FF stx  $FFFF
+FE90: FF FF FF stx  $FFFF
+FE93: FF FF FF stx  $FFFF
+FE96: FF FF FF stx  $FFFF
+FE99: FF FF FF stx  $FFFF
+FE9C: FF FF FF stx  $FFFF
+FE9F: FF FF FF stx  $FFFF
+FEA2: FF FF FF stx  $FFFF
+FEA5: FF FF FF stx  $FFFF
+FEA8: FF FF FF stx  $FFFF
+FEAB: FF FF FF stx  $FFFF
+FEAE: FF FF FF stx  $FFFF
+FEB1: FF FF FF stx  $FFFF
+FEB4: FF FF FF stx  $FFFF
+FEB7: FF FF FF stx  $FFFF
+FEBA: FF FF FF stx  $FFFF
+FEBD: FF FF FF stx  $FFFF
+FEC0: FF FF FF stx  $FFFF
+FEC3: FF FF FF stx  $FFFF
+FEC6: FF FF FF stx  $FFFF
+FEC9: FF FF FF stx  $FFFF
+FECC: FF FF FF stx  $FFFF
+FECF: FF FF FF stx  $FFFF
+FED2: FF FF FF stx  $FFFF
+FED5: FF FF FF stx  $FFFF
+FED8: FF FF FF stx  $FFFF
+FEDB: FF FF FF stx  $FFFF
+FEDE: FF FF FF stx  $FFFF
+FEE1: FF FF FF stx  $FFFF
+FEE4: FF FF FF stx  $FFFF
+FEE7: FF FF FF stx  $FFFF
+FEEA: FF FF FF stx  $FFFF
+FEED: FF FF FF stx  $FFFF
+FEF0: FF FF FF stx  $FFFF
+FEF3: FF FF FF stx  $FFFF
+FEF6: FF FF FF stx  $FFFF
+FEF9: FF FF FF stx  $FFFF
+FEFC: FF FF FF stx  $FFFF
+FEFF: FF FF FF stx  $FFFF
+FF02: FF FF FF stx  $FFFF
+FF05: FF FF FF stx  $FFFF
+FF08: FF FF FF stx  $FFFF
+FF0B: FF FF FF stx  $FFFF
+FF0E: FF FF FF stx  $FFFF
+FF11: FF FF FF stx  $FFFF
+FF14: FF FF FF stx  $FFFF
+FF17: FF FF FF stx  $FFFF
+FF1A: FF FF FF stx  $FFFF
+FF1D: FF FF FF stx  $FFFF
+FF20: FF FF FF stx  $FFFF
+FF23: FF FF FF stx  $FFFF
+FF26: FF FF FF stx  $FFFF
+FF29: FF FF FF stx  $FFFF
+FF2C: FF FF FF stx  $FFFF
+FF2F: FF FF FF stx  $FFFF
+FF32: FF FF FF stx  $FFFF
+FF35: FF FF FF stx  $FFFF
+FF38: FF FF FF stx  $FFFF
+FF3B: FF FF FF stx  $FFFF
+FF3E: FF FF FF stx  $FFFF
+FF41: FF FF FF stx  $FFFF
+FF44: FF FF FF stx  $FFFF
+FF47: FF FF FF stx  $FFFF
+FF4A: FF FF FF stx  $FFFF
+FF4D: FF FF FF stx  $FFFF
+FF50: FF FF FF stx  $FFFF
+FF53: FF FF FF stx  $FFFF
+FF56: FF FF FF stx  $FFFF
+FF59: FF FF FF stx  $FFFF
+FF5C: FF FF FF stx  $FFFF
+FF5F: FF FF FF stx  $FFFF
+FF62: FF FF FF stx  $FFFF
+FF65: FF FF FF stx  $FFFF
+FF68: FF FF FF stx  $FFFF
+FF6B: FF FF FF stx  $FFFF
+FF6E: FF FF FF stx  $FFFF
+FF71: FF FF FF stx  $FFFF
+FF74: FF FF FF stx  $FFFF
+FF77: FF FF FF stx  $FFFF
+FF7A: FF FF FF stx  $FFFF
+FF7D: FF FF FF stx  $FFFF
+FF80: FF FF FF stx  $FFFF
+FF83: FF FF FF stx  $FFFF
+FF86: FF FF FF stx  $FFFF
+FF89: FF FF FF stx  $FFFF
+FF8C: FF FF FF stx  $FFFF
+FF8F: FF FF FF stx  $FFFF
+FF92: FF FF FF stx  $FFFF
+FF95: FF FF FF stx  $FFFF
+FF98: FF FF FF stx  $FFFF
+FF9B: FF FF FF stx  $FFFF
+FF9E: FF FF FF stx  $FFFF
+FFA1: FF FF FF stx  $FFFF
+FFA4: FF FF FF stx  $FFFF
+FFA7: FF FF FF stx  $FFFF
+FFAA: FF FF FF stx  $FFFF
+FFAD: FF FF FF stx  $FFFF
+FFB0: FF FF FF stx  $FFFF
+FFB3: FF FF FF stx  $FFFF
+FFB6: FF FF FF stx  $FFFF
+FFB9: FF FF FF stx  $FFFF
+FFBC: FF FF FF stx  $FFFF
+FFBF: FF FF FF stx  $FFFF
+FFC2: FF FF FF stx  $FFFF
+FFC5: FF FF FF stx  $FFFF
+FFC8: FF FF FF stx  $FFFF
+FFCB: FF FF FF stx  $FFFF
+FFCE: FF FF FF stx  $FFFF
+FFD1: FF FF FF stx  $FFFF
+FFD4: FF FF FF stx  $FFFF
+FFD7: FF FF FF stx  $FFFF
+FFDA: FF FF FF stx  $FFFF
+FFDD: FF FF FF stx  $FFFF
+FFE0: C0 FF    subb #$FF
+FFE2: FF FF FF stx  $FFFF
+FFE5: FF FF FF stx  $FFFF
+FFE8: FF FF FF stx  $FFFF
+FFEB: FF FF FF stx  $FFFF
+FFEE: F1 51 F1 cmpb $51F1
+FFF1: 7A F1 88 dec  $F188
+FFF4: F1 8C F1 cmpb $8CF1
+FFF7: 90 F1    suba $F1
+FFF9: 94 F1    anda $F1
+FFFB: 98 F1    eora $F1
+FFFD: 9C F1    cmpx $F1
+FFFF: BB FF FF adda $FFFF

@@ -1,0 +1,3908 @@
+C000: 81 01       CMPA   #$01
+C002: 26 03       BNE    $C007
+C004: 16 19 97    LBRA   $D99E
+C007: 81 02       CMPA   #$02
+C009: 26 03       BNE    $C00E
+C00B: 16 01 12    LBRA   $C120
+C00E: 1A FF       ORCC   #$FF
+C010: 5F          CLRB
+C011: 1F 9B       TFR    B,DP
+C013: 7F F0 00    CLR    $F000
+C016: BE FF EE    LDX    $FFEE
+C019: 30 0D       LEAX   $D,X
+C01B: A6 84       LDA    ,X
+C01D: B7 FC 00    STA    $FC00
+C020: 16 1A 8E    LBRA   $DAB1
+C023: 16 02 8B    LBRA   $C2B1
+C026: 86 01       LDA    #$01
+C028: B7 F0 00    STA    $F000
+C02B: CC 01 7F    LDD    #$017F
+C02E: FD E2 00    STD    $E200
+C031: 86 A6       LDA    #$A6
+C033: 8E 00 00    LDX    #$0000
+C036: B7 F2 00    STA    $F200
+C039: 30 01       LEAX   $1,X
+C03B: 27 2A       BEQ    $C067
+C03D: B7 F2 00    STA    $F200
+C040: B1 30 00    CMPA   $3000
+C043: 26 F1       BNE    $C036
+C045: 7D 30 0F    TST    $300F
+C048: 27 F3       BEQ    $C03D
+C04A: CC 01 73    LDD    #$0173
+C04D: FD E0 00    STD    $E000
+C050: 86 01       LDA    #$01
+C052: 97 14       STA    <$14
+C054: 7D 30 0B    TST    $300B
+C057: 26 55       BNE    $C0AE
+C059: 0F 14       CLR    <$14
+C05B: B6 30 2A    LDA    $302A
+C05E: 84 20       ANDA   #$20
+C060: BA 30 28    ORA    $3028
+C063: 84 28       ANDA   #$28
+C065: 27 47       BEQ    $C0AE
+C067: 7F F0 00    CLR    $F000
+C06A: 7F 30 00    CLR    $3000
+C06D: 16 02 B9    LBRA   $C329
+C070: 16 03 F7    LBRA   $C46A
+C073: 16 05 42    LBRA   $C5B8
+C076: 7F 30 00    CLR    $3000
+C079: 16 1B 06    LBRA   $DB82
+C07C: CC 01 73    LDD    #$0173
+C07F: FD E0 00    STD    $E000
+C082: CC 01 7F    LDD    #$017F
+C085: FD E2 00    STD    $E200
+C088: 8E 00 10    LDX    #$0010
+C08B: 4F          CLRA
+C08C: 5F          CLRB
+C08D: B7 F2 00    STA    $F200
+C090: ED 81       STD    ,X++
+C092: 8C 02 00    CMPX   #$0200
+C095: 26 F6       BNE    $C08D
+C097: 8E 30 00    LDX    #$3000
+C09A: B7 F2 00    STA    $F200
+C09D: ED 81       STD    ,X++
+C09F: 8C 38 00    CMPX   #$3800
+C0A2: 26 F6       BNE    $C09A
+C0A4: 86 A6       LDA    #$A6
+C0A6: B7 30 00    STA    $3000
+C0A9: 0F 14       CLR    <$14
+C0AB: 17 15 D5    LBSR   $D683
+C0AE: 7F F0 00    CLR    $F000
+C0B1: CC 01 73    LDD    #$0173
+C0B4: FD E0 00    STD    $E000
+C0B7: CC 01 7F    LDD    #$017F
+C0BA: FD E2 00    STD    $E200
+C0BD: CC 01 7B    LDD    #$017B
+C0C0: FD E4 00    STD    $E400
+C0C3: CC 01 7E    LDD    #$017E
+C0C6: FD E6 00    STD    $E600
+C0C9: CC 01 71    LDD    #$0171
+C0CC: FD E8 00    STD    $E800
+C0CF: CC 01 60    LDD    #$0160
+C0D2: FD EA 00    STD    $EA00
+C0D5: 10 CE 68 00 LDS    #$6800
+C0D9: 86 02       LDA    #$02
+C0DB: B7 F4 00    STA    $F400
+C0DE: 86 A6       LDA    #$A6
+C0E0: B7 20 00    STA    $2000
+C0E3: 86 01       LDA    #$01
+C0E5: B7 F0 00    STA    $F000
+C0E8: 17 16 30    LBSR   $D71B
+C0EB: B6 08 53    LDA    $0853
+C0EE: 97 46       STA    <$46
+C0F0: 17 10 34    LBSR   $D127
+C0F3: 17 0F 8F    LBSR   $D085
+C0F6: 17 10 3F    LBSR   $D138
+C0F9: 17 12 7E    LBSR   $D37A
+C0FC: 17 10 66    LBSR   $D165
+C0FF: 0F 33       CLR    <$33
+C101: 0F 34       CLR    <$34
+C103: B7 F2 00    STA    $F200
+C106: 17 13 7B    LBSR   $D484
+C109: 96 23       LDA    <$23
+C10B: 84 20       ANDA   #$20
+C10D: 9A 1F       ORA    <$1F
+C10F: 84 28       ANDA   #$28
+C111: 27 05       BEQ    $C118
+C113: 17 01 61    LBSR   $C277
+C116: 20 EB       BRA    $C103
+C118: 17 11 C3    LBSR   $D2DE
+C11B: FC FF EC    LDD    $FFEC
+C11E: 1F 05       TFR    D,PC
+C120: 34 7E       PSHS   U,Y,X,DP,D
+C122: 4F          CLRA
+C123: 1F 8B       TFR    A,DP
+C125: 1F 43       TFR    S,U
+C127: CC 01 73    LDD    #$0173
+C12A: FD E0 00    STD    $E000
+C12D: CC 01 7F    LDD    #$017F
+C130: FD E2 00    STD    $E200
+C133: 10 CE 18 00 LDS    #$1800
+C137: 34 30       PSHS   Y,X
+C139: 17 01 10    LBSR   $C24C
+C13C: B6 30 2A    LDA    $302A
+C13F: 84 20       ANDA   #$20
+C141: BA 30 28    ORA    $3028
+C144: 84 28       ANDA   #$28
+C146: 27 06       BEQ    $C14E
+C148: B7 F6 00    STA    $F600
+C14B: B7 EE 00    STA    $EE00
+C14E: 4F          CLRA
+C14F: 97 18       STA    <$18
+C151: 97 19       STA    <$19
+C153: B6 30 00    LDA    $3000
+C156: 81 A6       CMPA   #$A6
+C158: 10 26 00 E2 LBNE   $C23E
+C15C: 96 15       LDA    <$15
+C15E: 97 58       STA    <$58
+C160: 96 16       LDA    <$16
+C162: 97 59       STA    <$59
+C164: 96 15       LDA    <$15
+C166: 2B 10       BMI    $C178
+C168: 96 06       LDA    <$06
+C16A: 91 08       CMPA   <$08
+C16C: 24 02       BCC    $C170
+C16E: 96 08       LDA    <$08
+C170: 4C          INCA
+C171: 9B 15       ADDA   <$15
+C173: 19          DAA
+C174: 81 10       CMPA   #$10
+C176: 25 05       BCS    $C17D
+C178: 7F 30 3B    CLR    $303B
+C17B: 20 05       BRA    $C182
+C17D: 86 01       LDA    #$01
+C17F: B7 30 3B    STA    $303B
+C182: 8E 00 00    LDX    #$0000
+C185: 10 8E 00 00 LDY    #$0000
+C189: 5F          CLRB
+C18A: 96 24       LDA    <$24
+C18C: 84 10       ANDA   #$10
+C18E: 27 1E       BEQ    $C1AE
+C190: 0C 25       INC    <$25
+C192: 30 01       LEAX   $1,X
+C194: 96 05       LDA    <$05
+C196: 4C          INCA
+C197: 91 25       CMPA   <$25
+C199: 26 13       BNE    $C1AE
+C19B: 0F 25       CLR    <$25
+C19D: 96 06       LDA    <$06
+C19F: 4C          INCA
+C1A0: 9B 15       ADDA   <$15
+C1A2: 19          DAA
+C1A3: 25 09       BCS    $C1AE
+C1A5: 81 A0       CMPA   #$A0
+C1A7: 24 05       BCC    $C1AE
+C1A9: 97 15       STA    <$15
+C1AB: DB 06       ADDB   <$06
+C1AD: 5C          INCB
+C1AE: 96 24       LDA    <$24
+C1B0: 84 08       ANDA   #$08
+C1B2: 27 1E       BEQ    $C1D2
+C1B4: 0C 26       INC    <$26
+C1B6: 31 21       LEAY   $1,Y
+C1B8: 96 07       LDA    <$07
+C1BA: 4C          INCA
+C1BB: 91 26       CMPA   <$26
+C1BD: 26 13       BNE    $C1D2
+C1BF: 0F 26       CLR    <$26
+C1C1: 96 08       LDA    <$08
+C1C3: 4C          INCA
+C1C4: 9B 15       ADDA   <$15
+C1C6: 19          DAA
+C1C7: 25 09       BCS    $C1D2
+C1C9: 81 A0       CMPA   #$A0
+C1CB: 24 05       BCC    $C1D2
+C1CD: 97 15       STA    <$15
+C1CF: DB 08       ADDB   <$08
+C1D1: 5C          INCB
+C1D2: 96 24       LDA    <$24
+C1D4: 84 40       ANDA   #$40
+C1D6: 27 0E       BEQ    $C1E6
+C1D8: 96 15       LDA    <$15
+C1DA: 8B 01       ADDA   #$01
+C1DC: 19          DAA
+C1DD: 25 07       BCS    $C1E6
+C1DF: 81 A0       CMPA   #$A0
+C1E1: 24 03       BCC    $C1E6
+C1E3: 97 15       STA    <$15
+C1E5: 5C          INCB
+C1E6: 8C 00 00    CMPX   #$0000
+C1E9: 27 03       BEQ    $C1EE
+C1EB: 7C 30 39    INC    $3039
+C1EE: 10 8C 00 00 CMPY   #$0000
+C1F2: 27 03       BEQ    $C1F7
+C1F4: 7C 30 3A    INC    $303A
+C1F7: 5D          TSTB
+C1F8: 27 04       BEQ    $C1FE
+C1FA: D7 18       STB    <$18
+C1FC: D7 19       STB    <$19
+C1FE: 0F 1A       CLR    <$1A
+C200: 0D 17       TST    <$17
+C202: 27 26       BEQ    $C22A
+C204: 86 01       LDA    #$01
+C206: 97 1A       STA    <$1A
+C208: 96 15       LDA    <$15
+C20A: 27 1E       BEQ    $C22A
+C20C: D6 17       LDB    <$17
+C20E: C1 01       CMPB   #$01
+C210: 26 07       BNE    $C219
+C212: 8B 99       ADDA   #$99
+C214: 19          DAA
+C215: 97 15       STA    <$15
+C217: 0F 1A       CLR    <$1A
+C219: 96 15       LDA    <$15
+C21B: 81 02       CMPA   #$02
+C21D: 25 0B       BCS    $C22A
+C21F: C1 02       CMPB   #$02
+C221: 26 07       BNE    $C22A
+C223: 8B 98       ADDA   #$98
+C225: 19          DAA
+C226: 97 15       STA    <$15
+C228: 0F 1A       CLR    <$1A
+C22A: 0F 17       CLR    <$17
+C22C: 96 15       LDA    <$15
+C22E: 1F 89       TFR    A,B
+C230: 84 F0       ANDA   #$F0
+C232: 27 08       BEQ    $C23C
+C234: C6 09       LDB    #$09
+C236: 86 09       LDA    #$09
+C238: 90 16       SUBA   <$16
+C23A: 97 19       STA    <$19
+C23C: D7 16       STB    <$16
+C23E: 35 30       PULS   X,Y
+C240: 1F 34       TFR    U,S
+C242: BF E0 00    STX    $E000
+C245: 10 BF E2 00 STY    $E200
+C249: 35 7E       PULS   D,DP,X,Y,U
+C24B: 39          RTS
+C24C: B6 30 2A    LDA    $302A
+C24F: 97 4E       STA    <$4E
+C251: 98 8B       EORA   <$8B
+C253: 97 4F       STA    <$4F
+C255: 9A 4E       ORA    <$4E
+C257: 94 23       ANDA   <$23
+C259: 97 50       STA    <$50
+C25B: 96 4F       LDA    <$4F
+C25D: 88 FF       EORA   #$FF
+C25F: 94 4E       ANDA   <$4E
+C261: 9A 4F       ORA    <$4F
+C263: 34 02       PSHS   A
+C265: 96 4E       LDA    <$4E
+C267: 97 8B       STA    <$8B
+C269: D6 23       LDB    <$23
+C26B: 35 02       PULS   A
+C26D: 97 23       STA    <$23
+C26F: 43          COMA
+C270: 97 52       STA    <$52
+C272: D4 52       ANDB   <$52
+C274: D7 24       STB    <$24
+C276: 39          RTS
+C277: 96 24       LDA    <$24
+C279: 84 40       ANDA   #$40
+C27B: 27 0C       BEQ    $C289
+C27D: 0F 34       CLR    <$34
+C27F: 0C 33       INC    <$33
+C281: 96 33       LDA    <$33
+C283: 81 05       CMPA   #$05
+C285: 26 02       BNE    $C289
+C287: 0F 33       CLR    <$33
+C289: 30 8C 07    LEAX   $C293,PCR
+C28C: 96 33       LDA    <$33
+C28E: 48          ASLA
+C28F: EC 86       LDD    A,X
+C291: 6E 8B       JMP    D,X
+C293: 00 0A       NEG    <$0A
+C295: 00 0E       NEG    <$0E
+C297: 00 12       NEG    <$12
+C299: 00 16       NEG    <$16
+C29B: 00 1A       NEG    <$1A
+C29D: 17 03 74    LBSR   $C614
+C2A0: 39          RTS
+C2A1: 17 04 F9    LBSR   $C79D
+C2A4: 39          RTS
+C2A5: 17 09 44    LBSR   $CBEC
+C2A8: 39          RTS
+C2A9: 17 13 5F    LBSR   $D60B
+C2AC: 39          RTS
+C2AD: 17 16 69    LBSR   $D919
+C2B0: 39          RTS
+C2B1: CC 01 7F    LDD    #$017F
+C2B4: FD E0 00    STD    $E000
+C2B7: CC 01 7E    LDD    #$017E
+C2BA: FD E2 00    STD    $E200
+C2BD: CC 01 80    LDD    #$0180
+C2C0: FD E4 00    STD    $E400
+C2C3: 5C          INCB
+C2C4: FD E6 00    STD    $E600
+C2C7: 5C          INCB
+C2C8: FD E8 00    STD    $E800
+C2CB: 5C          INCB
+C2CC: FD EA 00    STD    $EA00
+C2CF: 8E 00 00    LDX    #$0000
+C2D2: 4F          CLRA
+C2D3: 5F          CLRB
+C2D4: B7 F2 00    STA    $F200
+C2D7: ED 81       STD    ,X++
+C2D9: 8C C0 00    CMPX   #$C000
+C2DC: 26 F6       BNE    $C2D4
+C2DE: CC 01 70    LDD    #$0170
+C2E1: FD E0 00    STD    $E000
+C2E4: 5C          INCB
+C2E5: FD E2 00    STD    $E200
+C2E8: 5C          INCB
+C2E9: FD E4 00    STD    $E400
+C2EC: 5C          INCB
+C2ED: FD E6 00    STD    $E600
+C2F0: 8E 00 00    LDX    #$0000
+C2F3: 4F          CLRA
+C2F4: 5F          CLRB
+C2F5: B7 F2 00    STA    $F200
+C2F8: ED 81       STD    ,X++
+C2FA: 8C 80 00    CMPX   #$8000
+C2FD: 26 F6       BNE    $C2F5
+C2FF: CC 01 78    LDD    #$0178
+C302: FD E0 00    STD    $E000
+C305: 5C          INCB
+C306: FD E2 00    STD    $E200
+C309: 5C          INCB
+C30A: FD E4 00    STD    $E400
+C30D: 5C          INCB
+C30E: FD E6 00    STD    $E600
+C311: CC 01 7E    LDD    #$017E
+C314: FD E8 00    STD    $E800
+C317: 8E 00 00    LDX    #$0000
+C31A: 4F          CLRA
+C31B: 5F          CLRB
+C31C: B7 F2 00    STA    $F200
+C31F: ED 81       STD    ,X++
+C321: 8C A0 00    CMPX   #$A000
+C324: 26 F6       BNE    $C31C
+C326: 16 FC FD    LBRA   $C026
+C329: CC 01 73    LDD    #$0173
+C32C: FD E0 00    STD    $E000
+C32F: CC 01 7F    LDD    #$017F
+C332: FD E2 00    STD    $E200
+C335: 8E 00 00    LDX    #$0000
+C338: 4F          CLRA
+C339: 5F          CLRB
+C33A: B7 F2 00    STA    $F200
+C33D: ED 84       STD    ,X
+C33F: 30 02       LEAX   $2,X
+C341: 8C 38 00    CMPX   #$3800
+C344: 26 F4       BNE    $C33A
+C346: CC 01 73    LDD    #$0173
+C349: FD E0 00    STD    $E000
+C34C: 8E 00 00    LDX    #$0000
+C34F: A6 84       LDA    ,X
+C351: 10 26 00 DA LBNE   $C42F
+C355: C6 FF       LDB    #$FF
+C357: B7 F2 00    STA    $F200
+C35A: 58          ASLB
+C35B: 49          ROLA
+C35C: A7 84       STA    ,X
+C35E: 27 08       BEQ    $C368
+C360: A1 84       CMPA   ,X
+C362: 10 26 00 C9 LBNE   $C42F
+C366: 20 F2       BRA    $C35A
+C368: 6A 84       DEC    ,X
+C36A: 30 01       LEAX   $1,X
+C36C: 8C 18 00    CMPX   #$1800
+C36F: 26 DE       BNE    $C34F
+C371: CC 01 7F    LDD    #$017F
+C374: FD E0 00    STD    $E000
+C377: 8E 00 00    LDX    #$0000
+C37A: A6 84       LDA    ,X
+C37C: 10 26 00 B6 LBNE   $C436
+C380: C6 FF       LDB    #$FF
+C382: B7 F2 00    STA    $F200
+C385: 58          ASLB
+C386: 49          ROLA
+C387: A7 84       STA    ,X
+C389: 27 08       BEQ    $C393
+C38B: A1 84       CMPA   ,X
+C38D: 10 26 00 A5 LBNE   $C436
+C391: 20 F2       BRA    $C385
+C393: 6A 84       DEC    ,X
+C395: 30 01       LEAX   $1,X
+C397: 8C 01 00    CMPX   #$0100
+C39A: 27 02       BEQ    $C39E
+C39C: 20 04       BRA    $C3A2
+C39E: 30 89 00 80 LEAX   $0080,X
+C3A2: 8C 04 00    CMPX   #$0400
+C3A5: 26 D3       BNE    $C37A
+C3A7: 8E 10 00    LDX    #$1000
+C3AA: 10 8E 00 00 LDY    #$0000
+C3AE: A6 84       LDA    ,X
+C3B0: 10 26 00 74 LBNE   $C428
+C3B4: C6 FF       LDB    #$FF
+C3B6: B7 F2 00    STA    $F200
+C3B9: 58          ASLB
+C3BA: 49          ROLA
+C3BB: A7 84       STA    ,X
+C3BD: 27 08       BEQ    $C3C7
+C3BF: A1 84       CMPA   ,X
+C3C1: 10 26 00 63 LBNE   $C428
+C3C5: 20 F2       BRA    $C3B9
+C3C7: 6A 84       DEC    ,X
+C3C9: 30 01       LEAX   $1,X
+C3CB: 31 21       LEAY   $1,Y
+C3CD: 10 8C 08 00 CMPY   #$0800
+C3D1: 26 DB       BNE    $C3AE
+C3D3: CC 01 73    LDD    #$0173
+C3D6: FD E0 00    STD    $E000
+C3D9: 86 90       LDA    #$90
+C3DB: 97 00       STA    <$00
+C3DD: 86 01       LDA    #$01
+C3DF: B7 F0 00    STA    $F000
+C3E2: CC 01 70    LDD    #$0170
+C3E5: FD E0 00    STD    $E000
+C3E8: 5C          INCB
+C3E9: FD E2 00    STD    $E200
+C3EC: 5C          INCB
+C3ED: FD E4 00    STD    $E400
+C3F0: 8E 00 00    LDX    #$0000
+C3F3: 10 8E 18 00 LDY    #$1800
+C3F7: A6 84       LDA    ,X
+C3F9: 10 26 00 32 LBNE   $C42F
+C3FD: C6 FF       LDB    #$FF
+C3FF: B7 F2 00    STA    $F200
+C402: 58          ASLB
+C403: 49          ROLA
+C404: A7 84       STA    ,X
+C406: 27 08       BEQ    $C410
+C408: A1 84       CMPA   ,X
+C40A: 10 26 00 21 LBNE   $C42F
+C40E: 20 F2       BRA    $C402
+C410: 6A 84       DEC    ,X
+C412: 30 01       LEAX   $1,X
+C414: 31 3F       LEAY   -$1,Y
+C416: 26 DF       BNE    $C3F7
+C418: 10 8E 18 00 LDY    #$1800
+C41C: 30 89 08 00 LEAX   $0800,X
+C420: 8C 60 00    CMPX   #$6000
+C423: 26 D2       BNE    $C3F7
+C425: 16 FC 48    LBRA   $C070
+C428: 1F 12       TFR    X,Y
+C42A: 8E C4 5D    LDX    #$C45D
+C42D: 20 0C       BRA    $C43B
+C42F: 1F 12       TFR    X,Y
+C431: 8E C4 50    LDX    #$C450
+C434: 20 05       BRA    $C43B
+C436: 1F 12       TFR    X,Y
+C438: 8E C4 43    LDX    #$C443
+C43B: 7F F0 00    CLR    $F000
+C43E: C6 01       LDB    #$01
+C440: 16 10 B1    LBRA   $D4F4
+C443: 07 08       ASR    <$08
+C445: 52          XNCB
+C446: 41          NEGA
+C447: 4D          TSTA
+C448: 31 20       LEAY   $0,Y
+C44A: 45          LSRA
+C44B: 52          XNCB
+C44C: 52          XNCB
+C44D: 4F          CLRA
+C44E: 52          XNCB
+C44F: FF 07 08    STU    $0708
+C452: 52          XNCB
+C453: 41          NEGA
+C454: 4D          TSTA
+C455: 36 20       PSHU   Y
+C457: 45          LSRA
+C458: 52          XNCB
+C459: 52          XNCB
+C45A: 4F          CLRA
+C45B: 52          XNCB
+C45C: FF 07 08    STU    $0708
+C45F: 52          XNCB
+C460: 41          NEGA
+C461: 4D          TSTA
+C462: 34 20       PSHS   Y
+C464: 45          LSRA
+C465: 52          XNCB
+C466: 52          XNCB
+C467: 4F          CLRA
+C468: 52          XNCB
+C469: FF B7 F2    STU    $B7F2
+C46C: 00 CC       NEG    <$CC
+C46E: 01 73       NEG    <$73
+C470: FD E0 00    STD    $E000
+C473: 10 CE 18 00 LDS    #$1800
+C477: 17 11 38    LBSR   $D5B2
+C47A: 0F 4D       CLR    <$4D
+C47C: 17 11 06    LBSR   $D585
+C47F: 8E C5 92    LDX    #$C592
+C482: C6 02       LDB    #$02
+C484: 17 0E CD    LBSR   $D354
+C487: CE 08 45    LDU    #$0845
+C48A: B6 08 56    LDA    $0856
+C48D: 97 53       STA    <$53
+C48F: 10 8E 02 00 LDY    #$0200
+C493: 10 9F 4F    STY    <$4F
+C496: 0F 66       CLR    <$66
+C498: A6 C0       LDA    ,U+
+C49A: 97 4E       STA    <$4E
+C49C: 27 30       BEQ    $C4CE
+C49E: C6 40       LDB    #$40
+C4A0: D0 4E       SUBB   <$4E
+C4A2: 1F 21       TFR    Y,X
+C4A4: 3A          ABX
+C4A5: 1F 12       TFR    X,Y
+C4A7: 10 9F 54    STY    <$54
+C4AA: 4F          CLRA
+C4AB: 10 BF EA 00 STY    $EA00
+C4AF: 8E A0 00    LDX    #$A000
+C4B2: B7 F2 00    STA    $F200
+C4B5: AB 80       ADDA   ,X+
+C4B7: 8C C0 00    CMPX   #$C000
+C4BA: 26 F6       BNE    $C4B2
+C4BC: 31 21       LEAY   $1,Y
+C4BE: 9E 54       LDX    <$54
+C4C0: D6 4E       LDB    <$4E
+C4C2: 3A          ABX
+C4C3: 9F 51       STX    <$51
+C4C5: 10 9C 51    CMPY   <$51
+C4C8: 26 E1       BNE    $C4AB
+C4CA: 91 53       CMPA   <$53
+C4CC: 26 11       BNE    $C4DF
+C4CE: 9E 4F       LDX    <$4F
+C4D0: C6 40       LDB    #$40
+C4D2: 3A          ABX
+C4D3: 1F 12       TFR    X,Y
+C4D5: 0C 53       INC    <$53
+C4D7: 8C 04 00    CMPX   #$0400
+C4DA: 26 B7       BNE    $C493
+C4DC: 16 FB 94    LBRA   $C073
+C4DF: 97 66       STA    <$66
+C4E1: 7F F0 00    CLR    $F000
+C4E4: 8E C4 FA    LDX    #$C4FA
+C4E7: 96 53       LDA    <$53
+C4E9: 84 0F       ANDA   #$0F
+C4EB: 48          ASLA
+C4EC: 30 86       LEAX   A,X
+C4EE: EC 84       LDD    ,X
+C4F0: 1F 01       TFR    D,X
+C4F2: 10 9E 66    LDY    <$66
+C4F5: C6 01       LDB    #$01
+C4F7: 16 0F FA    LBRA   $D4F4
+C4FA: C5 0A       BITB   #$0A
+C4FC: C5 1B       BITB   #$1B
+C4FE: C5 2C       BITB   #$2C
+C500: C5 3D       BITB   #$3D
+C502: C5 4E       BITB   #$4E
+C504: C5 5F       BITB   #$5F
+C506: C5 70       BITB   #$70
+C508: C5 81       BITB   #$81
+C50A: 07 08       ASR    <$08
+C50C: 52          XNCB
+C50D: 4F          CLRA
+C50E: 4D          TSTA
+C50F: 20 4E       BRA    $C55F
+C511: 4F          CLRA
+C512: 2E 30       BGT    $C544
+C514: 20 45       BRA    $C55B
+C516: 52          XNCB
+C517: 52          XNCB
+C518: 4F          CLRA
+C519: 52          XNCB
+C51A: FF 07 08    STU    $0708
+C51D: 52          XNCB
+C51E: 4F          CLRA
+C51F: 4D          TSTA
+C520: 20 4E       BRA    $C570
+C522: 4F          CLRA
+C523: 2E 31       BGT    $C556
+C525: 20 45       BRA    $C56C
+C527: 52          XNCB
+C528: 52          XNCB
+C529: 4F          CLRA
+C52A: 52          XNCB
+C52B: FF 07 08    STU    $0708
+C52E: 52          XNCB
+C52F: 4F          CLRA
+C530: 4D          TSTA
+C531: 20 4E       BRA    $C581
+C533: 4F          CLRA
+C534: 2E 32       BGT    $C568
+C536: 20 45       BRA    $C57D
+C538: 52          XNCB
+C539: 52          XNCB
+C53A: 4F          CLRA
+C53B: 52          XNCB
+C53C: FF 07 08    STU    $0708
+C53F: 52          XNCB
+C540: 4F          CLRA
+C541: 4D          TSTA
+C542: 20 4E       BRA    $C592
+C544: 4F          CLRA
+C545: 2E 33       BGT    $C57A
+C547: 20 45       BRA    $C58E
+C549: 52          XNCB
+C54A: 52          XNCB
+C54B: 4F          CLRA
+C54C: 52          XNCB
+C54D: FF 07 08    STU    $0708
+C550: 52          XNCB
+C551: 4F          CLRA
+C552: 4D          TSTA
+C553: 20 4E       BRA    $C5A3
+C555: 4F          CLRA
+C556: 2E 34       BGT    $C58C
+C558: 20 45       BRA    $C59F
+C55A: 52          XNCB
+C55B: 52          XNCB
+C55C: 4F          CLRA
+C55D: 52          XNCB
+C55E: FF 07 08    STU    $0708
+C561: 52          XNCB
+C562: 4F          CLRA
+C563: 4D          TSTA
+C564: 20 4E       BRA    $C5B4
+C566: 4F          CLRA
+C567: 2E 35       BGT    $C59E
+C569: 20 45       BRA    $C5B0
+C56B: 52          XNCB
+C56C: 52          XNCB
+C56D: 4F          CLRA
+C56E: 52          XNCB
+C56F: FF 07 08    STU    $0708
+C572: 52          XNCB
+C573: 4F          CLRA
+C574: 4D          TSTA
+C575: 20 4E       BRA    $C5C5
+C577: 4F          CLRA
+C578: 2E 36       BGT    $C5B0
+C57A: 20 45       BRA    $C5C1
+C57C: 52          XNCB
+C57D: 52          XNCB
+C57E: 4F          CLRA
+C57F: 52          XNCB
+C580: FF 07 08    STU    $0708
+C583: 52          XNCB
+C584: 4F          CLRA
+C585: 4D          TSTA
+C586: 20 4E       BRA    $C5D6
+C588: 4F          CLRA
+C589: 2E 37       BGT    $C5C2
+C58B: 20 45       BRA    $C5D2
+C58D: 52          XNCB
+C58E: 52          XNCB
+C58F: 4F          CLRA
+C590: 52          XNCB
+C591: FF 07 04    STU    $0704
+C594: 52          XNCB
+C595: 4F          CLRA
+C596: 4D          TSTA
+C597: 20 54       BRA    $C5ED
+C599: 45          LSRA
+C59A: 53          COMB
+C59B: 54          LSRB
+C59C: 20 53       BRA    $C5F1
+C59E: 54          LSRB
+C59F: 41          NEGA
+C5A0: 52          XNCB
+C5A1: 54          LSRB
+C5A2: 20 21       BRA    $C5C5
+C5A4: 21 FF       BRN    $C5A5
+C5A6: 0B 07       XDEC   <$07
+C5A8: 50          NEGB
+C5A9: 4C          INCA
+C5AA: 45          LSRA
+C5AB: 41          NEGA
+C5AC: 53          COMB
+C5AD: 45          LSRA
+C5AE: 20 57       BRA    $C607
+C5B0: 41          NEGA
+C5B1: 49          ROLA
+C5B2: 54          LSRB
+C5B3: 20 2E       BRA    $C5E3
+C5B5: 2E 2E       BGT    $C5E5
+C5B7: FF CC 01    STU    $CC01
+C5BA: 7F FD E2    CLR    $FDE2
+C5BD: 00 86       NEG    <$86
+C5BF: 01 B7       NEG    <$B7
+C5C1: F0 00 4F    SUBB   >$004F
+C5C4: 4C          INCA
+C5C5: 26 FD       BNE    $C5C4
+C5C7: 86 A6       LDA    #$A6
+C5C9: B7 F2 00    STA    $F200
+C5CC: B1 30 00    CMPA   $3000
+C5CF: 26 F8       BNE    $C5C9
+C5D1: B7 30 01    STA    $3001
+C5D4: B7 F2 00    STA    $F200
+C5D7: B1 30 02    CMPA   $3002
+C5DA: 26 F8       BNE    $C5D4
+C5DC: 7D 30 03    TST    $3003
+C5DF: 26 18       BNE    $C5F9
+C5E1: 7F 30 01    CLR    $3001
+C5E4: B7 F2 00    STA    $F200
+C5E7: B1 30 00    CMPA   $3000
+C5EA: 26 F8       BNE    $C5E4
+C5EC: 86 80       LDA    #$80
+C5EE: B7 F2 00    STA    $F200
+C5F1: B1 30 0B    CMPA   $300B
+C5F4: 26 F8       BNE    $C5EE
+C5F6: 16 FA 7D    LBRA   $C076
+C5F9: FC 30 03    LDD    $3003
+C5FC: 1F 02       TFR    D,Y
+C5FE: 8E C6 06    LDX    #$C606
+C601: C6 01       LDB    #$01
+C603: 16 0E EE    LBRA   $D4F4
+C606: 07 08       ASR    <$08
+C608: 49          ROLA
+C609: 4F          CLRA
+C60A: 20 45       BRA    $C651
+C60C: 52          XNCB
+C60D: 52          XNCB
+C60E: 4F          CLRA
+C60F: 52          XNCB
+C610: 20 36       BRA    $C648
+C612: 34 FF       PSHS   PC,U,Y,X,DP,D,CC
+C614: 0D 34       TST    <$34
+C616: 26 3F       BNE    $C657
+C618: 0C 34       INC    <$34
+C61A: 0F 35       CLR    <$35
+C61C: 0F 36       CLR    <$36
+C61E: 0F 37       CLR    <$37
+C620: 0F 38       CLR    <$38
+C622: 0F 4D       CLR    <$4D
+C624: 17 0A 82    LBSR   $D0A9
+C627: 17 0A EA    LBSR   $D114
+C62A: 17 0F 58    LBSR   $D585
+C62D: 8E C7 8B    LDX    #$C78B
+C630: C6 01       LDB    #$01
+C632: 17 0D 1F    LBSR   $D354
+C635: BE C7 9B    LDX    $C79B
+C638: A6 84       LDA    ,X
+C63A: 97 59       STA    <$59
+C63C: 0C 38       INC    <$38
+C63E: 17 0F 44    LBSR   $D585
+C641: 96 35       LDA    <$35
+C643: 17 00 61    LBSR   $C6A7
+C646: 8D 36       BSR    $C67E
+C648: 0C 35       INC    <$35
+C64A: 96 59       LDA    <$59
+C64C: 91 35       CMPA   <$35
+C64E: 26 EE       BNE    $C63E
+C650: 0F 35       CLR    <$35
+C652: 0F 38       CLR    <$38
+C654: 17 15 EF    LBSR   $DC46
+C657: 17 00 65    LBSR   $C6BF
+C65A: 96 35       LDA    <$35
+C65C: 8D 49       BSR    $C6A7
+C65E: 8D 1E       BSR    $C67E
+C660: 96 36       LDA    <$36
+C662: 91 35       CMPA   <$35
+C664: 27 11       BEQ    $C677
+C666: 0C 37       INC    <$37
+C668: 17 0F 3E    LBSR   $D5A9
+C66B: 8D 11       BSR    $C67E
+C66D: 8D 38       BSR    $C6A7
+C66F: 0F 37       CLR    <$37
+C671: 96 35       LDA    <$35
+C673: 97 36       STA    <$36
+C675: 0F 4D       CLR    <$4D
+C677: 17 15 EA    LBSR   $DC64
+C67A: 17 0F 6A    LBSR   $D5E7
+C67D: 39          RTS
+C67E: 34 02       PSHS   A
+C680: CE C7 53    LDU    #$C753
+C683: 34 02       PSHS   A
+C685: 48          ASLA
+C686: EE C6       LDU    A,U
+C688: EC C4       LDD    ,U
+C68A: 8B 0B       ADDA   #$0B
+C68C: 1F 03       TFR    D,U
+C68E: 10 8E 00 05 LDY    #$0005
+C692: 35 02       PULS   A
+C694: 31 A6       LEAY   A,Y
+C696: BE C7 9B    LDX    $C79B
+C699: AE 03       LDX    $3,X
+C69B: 48          ASLA
+C69C: AE 86       LDX    A,X
+C69E: E6 84       LDB    ,X
+C6A0: AE 02       LDX    $2,X
+C6A2: 8D 52       BSR    $C6F6
+C6A4: 35 02       PULS   A
+C6A6: 39          RTS
+C6A7: 34 02       PSHS   A
+C6A9: 34 02       PSHS   A
+C6AB: BE C7 9B    LDX    $C79B
+C6AE: AE 01       LDX    $1,X
+C6B0: 48          ASLA
+C6B1: CE C7 37    LDU    #$C737
+C6B4: EE C6       LDU    A,U
+C6B6: EE C4       LDU    ,U
+C6B8: 35 02       PULS   A
+C6BA: 8D 2D       BSR    $C6E9
+C6BC: 35 02       PULS   A
+C6BE: 39          RTS
+C6BF: 96 29       LDA    <$29
+C6C1: 9A 2A       ORA    <$2A
+C6C3: 27 23       BEQ    $C6E8
+C6C5: 81 04       CMPA   #$04
+C6C7: 26 0F       BNE    $C6D8
+C6C9: 0C 35       INC    <$35
+C6CB: BE C7 9B    LDX    $C79B
+C6CE: A6 84       LDA    ,X
+C6D0: 91 35       CMPA   <$35
+C6D2: 26 14       BNE    $C6E8
+C6D4: 0F 35       CLR    <$35
+C6D6: 20 10       BRA    $C6E8
+C6D8: 81 08       CMPA   #$08
+C6DA: 26 0C       BNE    $C6E8
+C6DC: 0A 35       DEC    <$35
+C6DE: 2A 08       BPL    $C6E8
+C6E0: BE C7 9B    LDX    $C79B
+C6E3: A6 84       LDA    ,X
+C6E5: 4A          DECA
+C6E6: 97 35       STA    <$35
+C6E8: 39          RTS
+C6E9: 48          ASLA
+C6EA: 30 86       LEAX   A,X
+C6EC: EC 84       LDD    ,X
+C6EE: 1F 01       TFR    D,X
+C6F0: DF 44       STU    <$44
+C6F2: 17 0C 70    LBSR   $D365
+C6F5: 39          RTS
+C6F6: 96 29       LDA    <$29
+C6F8: 9A 2A       ORA    <$2A
+C6FA: 27 21       BEQ    $C71D
+C6FC: 81 02       CMPA   #$02
+C6FE: 26 0D       BNE    $C70D
+C700: 6C A4       INC    ,Y
+C702: A6 A4       LDA    ,Y
+C704: E1 A4       CMPB   ,Y
+C706: 26 15       BNE    $C71D
+C708: 4F          CLRA
+C709: A7 A4       STA    ,Y
+C70B: 20 10       BRA    $C71D
+C70D: 81 01       CMPA   #$01
+C70F: 26 0C       BNE    $C71D
+C711: 6A A4       DEC    ,Y
+C713: A6 A4       LDA    ,Y
+C715: 2A 06       BPL    $C71D
+C717: E7 A4       STB    ,Y
+C719: 6A A4       DEC    ,Y
+C71B: A6 A4       LDA    ,Y
+C71D: 17 0E 65    LBSR   $D585
+C720: A6 A4       LDA    ,Y
+C722: 34 36       PSHS   Y,X,D
+C724: 0D 37       TST    <$37
+C726: 26 02       BNE    $C72A
+C728: 8D BF       BSR    $C6E9
+C72A: 0D 38       TST    <$38
+C72C: 26 03       BNE    $C731
+C72E: 17 0E 66    LBSR   $D597
+C731: 35 36       PULS   D,X,Y
+C733: 17 FF B3    LBSR   $C6E9
+C736: 39          RTS
+C737: C7 6F       XSTB   #$6F
+C739: C7 6F       XSTB   #$6F
+C73B: C7 73       XSTB   #$73
+C73D: C7 73       XSTB   #$73
+C73F: C7 77       XSTB   #$77
+C741: C7 79       XSTB   #$79
+C743: C7 7B       XSTB   #$7B
+C745: C7 7D       XSTB   #$7D
+C747: C7 7F       XSTB   #$7F
+C749: C7 81       XSTB   #$81
+C74B: C7 83       XSTB   #$83
+C74D: C7 85       XSTB   #$85
+C74F: C7 87       XSTB   #$87
+C751: C7 89       XSTB   #$89
+C753: C7 6F       XSTB   #$6F
+C755: C7 71       XSTB   #$71
+C757: C7 73       XSTB   #$73
+C759: C7 75       XSTB   #$75
+C75B: C7 77       XSTB   #$77
+C75D: C7 79       XSTB   #$79
+C75F: C7 7B       XSTB   #$7B
+C761: C7 7D       XSTB   #$7D
+C763: C7 7F       XSTB   #$7F
+C765: C7 81       XSTB   #$81
+C767: C7 83       XSTB   #$83
+C769: C7 85       XSTB   #$85
+C76B: C7 87       XSTB   #$87
+C76D: C7 89       XSTB   #$89
+C76F: 05 04       LSR    <$04
+C771: 05 05       LSR    <$05
+C773: 05 07       LSR    <$07
+C775: 05 08       LSR    <$08
+C777: 05 0A       LSR    <$0A
+C779: 05 0C       LSR    <$0C
+C77B: 05 0E       LSR    <$0E
+C77D: 05 10       LSR    <$10
+C77F: 05 12       LSR    <$12
+C781: 05 14       LSR    <$14
+C783: 05 16       LSR    <$16
+C785: 05 18       LSR    <$18
+C787: 05 1A       LSR    <$1A
+C789: 05 1C       LSR    <$1C
+C78B: 07 01       ASR    <$01
+C78D: 47          ASRA
+C78E: 41          NEGA
+C78F: 4D          TSTA
+C790: 45          LSRA
+C791: 20 20       BRA    $C7B3
+C793: 4F          CLRA
+C794: 50          NEGB
+C795: 54          LSRB
+C796: 49          ROLA
+C797: 4F          CLRA
+C798: 4E          XCLRA
+C799: 53          COMB
+C79A: FF 08 00    STU    $0800
+C79D: 96 34       LDA    <$34
+C79F: 26 04       BNE    $C7A5
+C7A1: 0C 34       INC    <$34
+C7A3: 8D 03       BSR    $C7A8
+C7A5: 8D 16       BSR    $C7BD
+C7A7: 39          RTS
+C7A8: 17 09 69    LBSR   $D114
+C7AB: 0F 4D       CLR    <$4D
+C7AD: 17 0D D5    LBSR   $D585
+C7B0: 30 8D 02 55 LEAX   $CA09,PCR
+C7B4: C6 21       LDB    #$21
+C7B6: 17 0B 9B    LBSR   $D354
+C7B9: 17 0D DB    LBSR   $D597
+C7BC: 39          RTS
+C7BD: 30 8D 01 76 LEAX   $C937,PCR
+C7C1: 34 10       PSHS   X
+C7C3: 8D 1F       BSR    $C7E4
+C7C5: 30 8C 68    LEAX   $C830,PCR
+C7C8: 86 1B       LDA    #$1B
+C7CA: 97 53       STA    <$53
+C7CC: 8D 33       BSR    $C801
+C7CE: 5F          CLRB
+C7CF: 96 23       LDA    <$23
+C7D1: 84 18       ANDA   #$18
+C7D3: 27 02       BEQ    $C7D7
+C7D5: C6 01       LDB    #$01
+C7D7: F7 30 3B    STB    $303B
+C7DA: 0D 2F       TST    <$2F
+C7DC: 27 03       BEQ    $C7E1
+C7DE: 17 01 21    LBSR   $C902
+C7E1: 35 10       PULS   X
+C7E3: 39          RTS
+C7E4: 96 1B       LDA    <$1B
+C7E6: D6 1D       LDB    <$1D
+C7E8: DD 4F       STD    <$4F
+C7EA: 96 1F       LDA    <$1F
+C7EC: 48          ASLA
+C7ED: 48          ASLA
+C7EE: 48          ASLA
+C7EF: 48          ASLA
+C7F0: 97 51       STA    <$51
+C7F2: 96 21       LDA    <$21
+C7F4: 84 0F       ANDA   #$0F
+C7F6: 9B 51       ADDA   <$51
+C7F8: 97 51       STA    <$51
+C7FA: 96 23       LDA    <$23
+C7FC: 48          ASLA
+C7FD: 48          ASLA
+C7FE: 97 52       STA    <$52
+C800: 39          RTS
+C801: 0F 4E       CLR    <$4E
+C803: 08 52       ASL    <$52
+C805: 09 51       ROL    <$51
+C807: 09 50       ROL    <$50
+C809: 09 4F       ROL    <$4F
+C80B: 25 05       BCS    $C812
+C80D: 17 0D 99    LBSR   $D5A9
+C810: 20 02       BRA    $C814
+C812: 0F 4D       CLR    <$4D
+C814: 34 10       PSHS   X
+C816: B7 F2 00    STA    $F200
+C819: 96 4E       LDA    <$4E
+C81B: 48          ASLA
+C81C: EC 86       LDD    A,X
+C81E: 30 8B       LEAX   D,X
+C820: C6 01       LDB    #$01
+C822: 17 0B 2F    LBSR   $D354
+C825: 35 10       PULS   X
+C827: 0C 4E       INC    <$4E
+C829: 96 53       LDA    <$53
+C82B: 91 4E       CMPA   <$4E
+C82D: 26 D4       BNE    $C803
+C82F: 39          RTS
+C830: 02 2D       XNC    <$2D
+C832: 02 40       XNC    <$40
+C834: 02 3B       XNC    <$3B
+C836: 02 36       XNC    <$36
+C838: 02 76       XNC    <$76
+C83A: 02 6F       XNC    <$6F
+C83C: 02 68       XNC    <$68
+C83E: 02 60       XNC    <$60
+C840: 02 15       XNC    <$15
+C842: 02 28       XNC    <$28
+C844: 02 23       XNC    <$23
+C846: 02 1E       XNC    <$1E
+C848: 02 5B       XNC    <$5B
+C84A: 02 54       XNC    <$54
+C84C: 02 4D       XNC    <$4D
+C84E: 02 45       XNC    <$45
+C850: 02 93       XNC    <$93
+C852: 02 97       XNC    <$97
+C854: 02 9B       XNC    <$9B
+C856: 02 9F       XNC    <$9F
+C858: 02 A3       XNC    <$A3
+C85A: 02 A7       XNC    <$A7
+C85C: 02 AB       XNC    <$AB
+C85E: 02 AF       XNC    <$AF
+C860: 02 B3       XNC    <$B3
+C862: 02 7B       XNC    <$7B
+C864: 02 83       XNC    <$83
+C866: 20 4E       BRA    $C8B6
+C868: 41          NEGA
+C869: 55          LSRB
+C86A: 53          COMB
+C86B: 49          ROLA
+C86C: 4B          XDECA
+C86D: 3A          ABX
+C86E: 40          NEGA
+C86F: 00 4F       NEG    <$4F
+C871: 5D          TSTB
+C872: 4C          INCA
+C873: 48          ASLA
+C874: 47          ASRA
+C875: 46          RORA
+C876: 44          LSRA
+C877: 52          XNCB
+C878: 35 04       PULS   B
+C87A: B7 F2 00    STA    $F200
+C87D: 33 8C E6    LEAU   $C866,PCR
+C880: DF 56       STU    <$56
+C882: C1 04       CMPB   #$04
+C884: 27 09       BEQ    $C88F
+C886: 33 8C E6    LEAU   $C86F,PCR
+C889: C1 0F       CMPB   #$0F
+C88B: 27 02       BEQ    $C88F
+C88D: DF 56       STU    <$56
+C88F: DF 58       STU    <$58
+C891: B7 F2 00    STA    $F200
+C894: 86 80       LDA    #$80
+C896: 3D          MUL
+C897: DE 4E       LDU    <$4E
+C899: 33 CB       LEAU   D,U
+C89B: DF 4E       STU    <$4E
+C89D: 9E 50       LDX    <$50
+C89F: 86 08       LDA    #$08
+C8A1: 97 53       STA    <$53
+C8A3: B7 F2 00    STA    $F200
+C8A6: 10 9E 56    LDY    <$56
+C8A9: D6 53       LDB    <$53
+C8AB: E6 A5       LDB    B,Y
+C8AD: 58          ASLB
+C8AE: 58          ASLB
+C8AF: 58          ASLB
+C8B0: 58          ASLB
+C8B1: D7 55       STB    <$55
+C8B3: 86 08       LDA    #$08
+C8B5: 97 54       STA    <$54
+C8B7: 10 9E 58    LDY    <$58
+C8BA: D6 54       LDB    <$54
+C8BC: E6 A5       LDB    B,Y
+C8BE: C4 0F       ANDB   #$0F
+C8C0: DB 55       ADDB   <$55
+C8C2: B7 F2 00    STA    $F200
+C8C5: 4F          CLRA
+C8C6: 31 9B       LEAY   [D,X]
+C8C8: 1F 20       TFR    Y,D
+C8CA: 8D 10       BSR    $C8DC
+C8CC: B7 F2 00    STA    $F200
+C8CF: 0A 54       DEC    <$54
+C8D1: 26 E4       BNE    $C8B7
+C8D3: 0A 53       DEC    <$53
+C8D5: 26 CC       BNE    $C8A3
+C8D7: DF 4E       STU    <$4E
+C8D9: 16 01 29    LBRA   $CA05
+C8DC: C6 08       LDB    #$08
+C8DE: B7 F2 00    STA    $F200
+C8E1: 10 8E 00 20 LDY    #$0020
+C8E5: 81 80       CMPA   #$80
+C8E7: 25 04       BCS    $C8ED
+C8E9: 10 8E 00 51 LDY    #$0051
+C8ED: 34 06       PSHS   D
+C8EF: B6 08 53    LDA    $0853
+C8F2: 5F          CLRB
+C8F3: 31 AB       LEAY   D,Y
+C8F5: 35 06       PULS   D
+C8F7: 10 AF C1    STY    ,U++
+C8FA: 48          ASLA
+C8FB: B7 F2 00    STA    $F200
+C8FE: 5A          DECB
+C8FF: 26 DD       BNE    $C8DE
+C901: 39          RTS
+C902: B7 F2 00    STA    $F200
+C905: 96 05       LDA    <$05
+C907: 9B 07       ADDA   <$07
+C909: 9B 06       ADDA   <$06
+C90B: 9B 08       ADDA   <$08
+C90D: 9B 60       ADDA   <$60
+C90F: 81 14       CMPA   #$14
+C911: 26 1B       BNE    $C92E
+C913: 8B 05       ADDA   #$05
+C915: 8B 05       ADDA   #$05
+C917: 19          DAA
+C918: 8B 0C       ADDA   #$0C
+C91A: 81 30       CMPA   #$30
+C91C: 26 10       BNE    $C92E
+C91E: D6 2B       LDB    <$2B
+C920: 27 0C       BEQ    $C92E
+C922: C6 01       LDB    #$01
+C924: D1 60       CMPB   <$60
+C926: 27 04       BEQ    $C92C
+C928: D7 60       STB    <$60
+C92A: 20 02       BRA    $C92E
+C92C: 35 10       PULS   X
+C92E: D6 60       LDB    <$60
+C930: C1 01       CMPB   #$01
+C932: 27 02       BEQ    $C936
+C934: 0F 60       CLR    <$60
+C936: 39          RTS
+C937: B7 F2 00    STA    $F200
+C93A: 10 CE 18 00 LDS    #$1800
+C93E: CC 01 73    LDD    #$0173
+C941: FD E0 00    STD    $E000
+C944: CC 01 7B    LDD    #$017B
+C947: FD EA 00    STD    $EA00
+C94A: 17 07 C7    LBSR   $D114
+C94D: CC 01 78    LDD    #$0178
+C950: FD EA 00    STD    $EA00
+C953: 17 07 BE    LBSR   $D114
+C956: CC 01 7E    LDD    #$017E
+C959: FD E4 00    STD    $E400
+C95C: CC 01 7F    LDD    #$017F
+C95F: FD E2 00    STD    $E200
+C962: CC 01 71    LDD    #$0171
+C965: FD E8 00    STD    $E800
+C968: 17 00 7D    LBSR   $C9E8
+C96B: CC 00 00    LDD    #$0000
+C96E: DD 4E       STD    <$4E
+C970: DD 50       STD    <$50
+C972: 8E 01 80    LDX    #$0180
+C975: B7 F2 00    STA    $F200
+C978: 30 1F       LEAX   -$1,X
+C97A: 26 F9       BNE    $C975
+C97C: 17 0B 05    LBSR   $D484
+C97F: 96 27       LDA    <$27
+C981: 27 EF       BEQ    $C972
+C983: 47          ASRA
+C984: 25 25       BCS    $C9AB
+C986: 47          ASRA
+C987: 25 0D       BCS    $C996
+C989: 47          ASRA
+C98A: 25 05       BCS    $C991
+C98C: CC 00 FF    LDD    #$00FF
+C98F: 20 2E       BRA    $C9BF
+C991: CC 00 01    LDD    #$0001
+C994: 20 29       BRA    $C9BF
+C996: 47          ASRA
+C997: 25 0D       BCS    $C9A6
+C999: 47          ASRA
+C99A: 25 05       BCS    $C9A1
+C99C: CC FF 00    LDD    #$FF00
+C99F: 20 1E       BRA    $C9BF
+C9A1: CC FF FF    LDD    #$FFFF
+C9A4: 20 19       BRA    $C9BF
+C9A6: CC FF 01    LDD    #$FF01
+C9A9: 20 14       BRA    $C9BF
+C9AB: 47          ASRA
+C9AC: 47          ASRA
+C9AD: 25 0D       BCS    $C9BC
+C9AF: 47          ASRA
+C9B0: 25 05       BCS    $C9B7
+C9B2: CC 01 00    LDD    #$0100
+C9B5: 20 08       BRA    $C9BF
+C9B7: CC 01 FF    LDD    #$01FF
+C9BA: 20 03       BRA    $C9BF
+C9BC: CC 01 01    LDD    #$0101
+C9BF: B7 F2 00    STA    $F200
+C9C2: 9E 4E       LDX    <$4E
+C9C4: 8D 13       BSR    $C9D9
+C9C6: 9F 4E       STX    <$4E
+C9C8: BF 50 02    STX    $5002
+C9CB: 1F 89       TFR    A,B
+C9CD: 9E 50       LDX    <$50
+C9CF: 8D 08       BSR    $C9D9
+C9D1: 9F 50       STX    <$50
+C9D3: BF 50 00    STX    $5000
+C9D6: 16 FF 99    LBRA   $C972
+C9D9: 5D          TSTB
+C9DA: 27 07       BEQ    $C9E3
+C9DC: 2B 03       BMI    $C9E1
+C9DE: 30 01       LEAX   $1,X
+C9E0: 39          RTS
+C9E1: 30 1F       LEAX   -$1,X
+C9E3: 39          RTS
+C9E4: 0F 03       CLR    <$03
+C9E6: 04 00       LSR    <$00
+C9E8: 8E A0 00    LDX    #$A000
+C9EB: 9F 4E       STX    <$4E
+C9ED: 30 8D 00 FB LEAX   $CAEC,PCR
+C9F1: 9F 50       STX    <$50
+C9F3: 33 8C EE    LEAU   $C9E4,PCR
+C9F6: A6 C0       LDA    ,U+
+C9F8: 4D          TSTA
+C9F9: 27 0D       BEQ    $CA08
+C9FB: B7 F2 00    STA    $F200
+C9FE: 34 02       PSHS   A
+CA00: 8D F4       BSR    $C9F6
+CA02: 16 FE 73    LBRA   $C878
+CA05: B7 F2 00    STA    $F200
+CA08: 39          RTS
+CA09: 02 02       XNC    <$02
+CA0B: 53          COMB
+CA0C: 57          ASRB
+CA0D: 49          ROLA
+CA0E: 54          LSRB
+CA0F: 43          COMA
+CA10: 48          ASLA
+CA11: 20 54       BRA    $CA67
+CA13: 45          LSRA
+CA14: 53          COMB
+CA15: 54          LSRB
+CA16: FF 04 14    STU    $0414
+CA19: 3C 53       CWAI   #$53
+CA1B: 54          LSRB
+CA1C: 49          ROLA
+CA1D: 43          COMA
+CA1E: 4B          XDECA
+CA1F: 31 3E       LEAY   -$2,Y
+CA21: FF 11 14    STU    $1114
+CA24: 3C 53       CWAI   #$53
+CA26: 54          LSRB
+CA27: 49          ROLA
+CA28: 43          COMA
+CA29: 4B          XDECA
+CA2A: 32 3E       LEAS   -$2,Y
+CA2C: FF 04 19    STU    $0419
+CA2F: 3C 42       CWAI   #$42
+CA31: 55          LSRB
+CA32: 54          LSRB
+CA33: 54          LSRB
+CA34: 4F          CLRA
+CA35: 4E          XCLRA
+CA36: 53          COMB
+CA37: 3E          XRES
+CA38: FF 11 19    STU    $1119
+CA3B: 3C 42       CWAI   #$42
+CA3D: 55          LSRB
+CA3E: 54          LSRB
+CA3F: 54          LSRB
+CA40: 4F          CLRA
+CA41: 4E          XCLRA
+CA42: 53          COMB
+CA43: 3E          XRES
+CA44: FF 0D 09    STU    $0D09
+CA47: 53          COMB
+CA48: 54          LSRB
+CA49: 41          NEGA
+CA4A: 52          XNCB
+CA4B: 54          LSRB
+CA4C: 32 FF 11 17 LEAS   [$1117]
+CA50: 42          XNCA
+CA51: 31 FF 14 17 LEAY   [$1417]
+CA55: 42          XNCA
+CA56: 32 FF 17 17 LEAS   [$1717]
+CA5A: 42          XNCA
+CA5B: 33 FF 05 09 LEAU   [$0509]
+CA5F: 53          COMB
+CA60: 54          LSRB
+CA61: 41          NEGA
+CA62: 52          XNCB
+CA63: 54          LSRB
+CA64: 31 FF 04 17 LEAY   [$0417]
+CA68: 42          XNCA
+CA69: 31 FF 07 17 LEAY   [$0717]
+CA6D: 42          XNCA
+CA6E: 32 FF 0A 17 LEAS   [$0A17]
+CA72: 42          XNCA
+CA73: 33 FF 16 10 LEAU   [$1610]
+CA77: 52          XNCB
+CA78: 49          ROLA
+CA79: 47          ASRA
+CA7A: 48          ASLA
+CA7B: 54          LSRB
+CA7C: FF 10 10    STU    $1010
+CA7F: 4C          INCA
+CA80: 45          LSRA
+CA81: 46          RORA
+CA82: 54          LSRB
+CA83: FF 13 12    STU    $1312
+CA86: 44          LSRA
+CA87: 4F          CLRA
+CA88: 57          ASRB
+CA89: 4E          XCLRA
+CA8A: FF 14 0E    STU    $140E
+CA8D: 55          LSRB
+CA8E: 50          NEGB
+CA8F: FF 09 10    STU    $0910
+CA92: 52          XNCB
+CA93: 49          ROLA
+CA94: 47          ASRA
+CA95: 48          ASLA
+CA96: 54          LSRB
+CA97: FF 03 10    STU    $0310
+CA9A: 4C          INCA
+CA9B: 45          LSRA
+CA9C: 46          RORA
+CA9D: 54          LSRB
+CA9E: FF 06 12    STU    $0612
+CAA1: 44          LSRA
+CAA2: 4F          CLRA
+CAA3: 57          ASRB
+CAA4: 4E          XCLRA
+CAA5: FF 07 0E    STU    $070E
+CAA8: 55          LSRB
+CAA9: 50          NEGB
+CAAA: FF 05 0B    STU    $050B
+CAAD: 43          COMA
+CAAE: 4F          CLRA
+CAAF: 49          ROLA
+CAB0: 4E          XCLRA
+CAB1: 31 FF 0D 0B LEAY   [$0D0B]
+CAB5: 43          COMA
+CAB6: 4F          CLRA
+CAB7: 49          ROLA
+CAB8: 4E          XCLRA
+CAB9: 32 FF 05 05 LEAS   [$0505]
+CABD: 44          LSRA
+CABE: 49          ROLA
+CABF: 50          NEGB
+CAC0: 53          COMB
+CAC1: 57          ASRB
+CAC2: FF 0C 05    STU    $0C05
+CAC5: 31 FF 0D 05 LEAY   [$0D05]
+CAC9: 32 FF 0E 05 LEAS   [$0E05]
+CACD: 33 FF 0F 05 LEAU   [$0F05]
+CAD1: 34 FF       PSHS   PC,U,Y,X,DP,D,CC
+CAD3: 10 05 35    LSR    <$35
+CAD6: FF 11 05    STU    $1105
+CAD9: 36 FF       PSHU   PC,S,Y,X,DP,D,CC
+CADB: 12          NOP
+CADC: 05 37       LSR    <$37
+CADE: FF 13 05    STU    $1305
+CAE1: 38 FF       XANDCC #$FF
+CAE3: 05 07       LSR    <$07
+CAE5: 54          LSRB
+CAE6: 45          LSRA
+CAE7: 53          COMB
+CAE8: 54          LSRB
+CAE9: 53          COMB
+CAEA: 57          ASRB
+CAEB: FF 07 00    STU    $0700
+CAEE: 3C 07       CWAI   #$07
+CAF0: 3F          SWI
+CAF1: 80 87       SUBA   #$87
+CAF3: F1 FF 00    CMPB   $FF00
+CAF6: 80 00       SUBA   #$00
+CAF8: 0F E3       CLR    <$E3
+CAFA: 00 F8       NEG    <$F8
+CAFC: 08 00       ASL    <$00
+CAFE: 42          XNCA
+CAFF: 08 30       ASL    <$30
+CB01: 40          NEGA
+CB02: CF F9 99    XSTU   #$F999
+CB05: 00 40       NEG    <$40
+CB07: 00 9F       NEG    <$9F
+CB09: E7 00       STB    $0,X
+CB0B: FC 20 21    LDD    $2021
+CB0E: 11 23 11    BLS    $CB22
+CB11: 25 13       BCS    $CB26
+CB13: 9C 11       CMPX   <$11
+CB15: 29 2A       BVS    $CB41
+CB17: 2B 11       BMI    $CB2A
+CB19: 13          SYNC
+CB1A: 2E 9C       BGT    $CAB8
+CB1C: 14          XHCF
+CB1D: 14          XHCF
+CB1E: A1 14       CMPA   -$C,X
+CB20: 30 24       LEAX   $4,Y
+CB22: CF F9 99    XSTU   #$F999
+CB25: 88 24       EORA   #$24
+CB27: 14          XHCF
+CB28: 98 06       EORA   <$06
+CB2A: 88 0C       EORA   #$0C
+CB2C: 40          NEGA
+CB2D: 41          NEGA
+CB2E: 19          DAA
+CB2F: 43          COMA
+CB30: 29 45       BVS    $CB77
+CB32: B4 22 19    ANDA   $2219
+CB35: 49          ROLA
+CB36: 4A          DECA
+CB37: 4B          XDECA
+CB38: 29 B4       BVS    $CAEE
+CB3A: 4E          XCLRA
+CB3B: 22 13       BHI    $CB50
+CB3D: 63 99 13 30 COM    [$1330,X]
+CB41: 2E CC       BGT    $CB0F
+CB43: 39          RTS
+CB44: 99 08       ADCA   <$08
+CB46: 2E 63       BGT    $CBAB
+CB48: 98 06       EORA   <$06
+CB4A: 08 0C       ASL    <$0C
+CB4C: 60 61       NEG    $1,S
+CB4E: 19          DAA
+CB4F: 63 45       COM    $5,U
+CB51: 65 F4       LSR    [,S]
+CB53: 22 19       BHI    $CB6E
+CB55: 69 6A       ROL    $A,S
+CB57: 6B 45       XDEC   $5,U
+CB59: F4 6E 22    ANDB   $6E22
+CB5C: 70 71 15    NEG    $7115
+CB5F: 73 45 75    COM    $4575
+CB62: 54          LSRB
+CB63: 22 15       BHI    $CB7A
+CB65: 79 7A 7B    ROL    $7A7B
+CB68: 45          LSRA
+CB69: 54          LSRB
+CB6A: 7E 22 80    JMP    $2280
+CB6D: 81 13       CMPA   #$13
+CB6F: 83 7D 85    SUBD   #$7D85
+CB72: 14          XHCF
+CB73: 22 13       BHI    $CB88
+CB75: 89 8A       ADCA   #$8A
+CB77: 8B 7D       ADDA   #$7D
+CB79: 14          XHCF
+CB7A: 8E 22 14    LDX    #$2214
+CB7D: 73 A1 14    COM    $A114
+CB80: 30 24       LEAX   $4,Y
+CB82: C7 F9       XSTB   #$F9
+CB84: 99 08       ADCA   <$08
+CB86: 24 73       BCC    $CBFB
+CB88: 98 06       EORA   <$06
+CB8A: 08 0C       ASL    <$0C
+CB8C: 08 63       ASL    <$63
+CB8E: 42          XNCA
+CB8F: 08 3F       ASL    <$3F
+CB91: 44          LSRA
+CB92: C7 F9       XSTB   #$F9
+CB94: FF 3C 44    STU    $3C44
+CB97: 63 9F E7 3C COM    [$E73C]
+CB9B: FC 13 94    LDD    $1394
+CB9E: 99 13       ADCA   <$13
+CBA0: 30 2C       LEAX   $C,Y
+CBA2: C0 39       SUBB   #$39
+CBA4: 99 A4       ADCA   <$A4
+CBA6: 2C 94       BGE    $CB3C
+CBA8: 98 06       EORA   <$06
+CBAA: A4 0C       ANDA   $C,X
+CBAC: C0 C1       SUBB   #$C1
+CBAE: 13          SYNC
+CBAF: C3 45 C5    ADDD   #$45C5
+CBB2: 14          XHCF
+CBB3: 22 13       BHI    $CBC8
+CBB5: C9 CA       ADCB   #$CA
+CBB7: CB 45       ADDB   #$45
+CBB9: 14          XHCF
+CBBA: CE 22 D0    LDU    #$22D0
+CBBD: D1 11       CMPB   <$11
+CBBF: D3 45       ADDD   <$45
+CBC1: D5 13       BITB   <$13
+CBC3: 9C 11       CMPX   <$11
+CBC5: D9 DA       ADCB   <$DA
+CBC7: DB 45       ADDB   <$45
+CBC9: 13          SYNC
+CBCA: DE 9C       LDU    <$9C
+CBCC: 07 00       ASR    <$00
+CBCE: 3C 07       CWAI   #$07
+CBD0: 30 80       LEAX   ,X+
+CBD2: C7 F9       XSTB   #$F9
+CBD4: 99 00       ADCA   <$00
+CBD6: 80 00       SUBA   #$00
+CBD8: 8F E3 00    XSTX   #$E300
+CBDB: F8 F0 F1    EORB   $F0F1
+CBDE: 00 F3       NEG    <$F3
+CBE0: 00 F5       NEG    <$F5
+CBE2: 00 00       NEG    <$00
+CBE4: 00 F9       NEG    <$F9
+CBE6: FA FB 00    ORB    $FB00
+CBE9: 00 FE       NEG    <$FE
+CBEB: 00 30       NEG    <$30
+CBED: 8C 07 96    CMPX   #$0796
+CBF0: 34 48       PSHS   U,DP
+CBF2: EC 86       LDD    A,X
+CBF4: 6E 8B       JMP    D,X
+CBF6: 00 0C       NEG    <$0C
+CBF8: 00 32       NEG    <$32
+CBFA: 00 72       NEG    <$72
+CBFC: 00 A0       NEG    <$A0
+CBFE: 00 C4       NEG    <$C4
+CC00: 00 EA       NEG    <$EA
+CC02: 0F 4D       CLR    <$4D
+CC04: 17 09 7E    LBSR   $D585
+CC07: 17 05 0A    LBSR   $D114
+CC0A: 17 01 5A    LBSR   $CD67
+CC0D: 17 02 C7    LBSR   $CED7
+CC10: 86 01       LDA    #$01
+CC12: 97 34       STA    <$34
+CC14: 97 35       STA    <$35
+CC16: 0F 36       CLR    <$36
+CC18: 0F 37       CLR    <$37
+CC1A: 0F 38       CLR    <$38
+CC1C: 0F 5B       CLR    <$5B
+CC1E: 0F 59       CLR    <$59
+CC20: 0F 5C       CLR    <$5C
+CC22: 0F 43       CLR    <$43
+CC24: 17 09 70    LBSR   $D597
+CC27: 39          RTS
+CC28: 30 8C 0D    LEAX   $CC38,PCR
+CC2B: 17 00 FA    LBSR   $CD28
+CC2E: 96 2D       LDA    <$2D
+CC30: 9A 2E       ORA    <$2E
+CC32: 27 03       BEQ    $CC37
+CC34: 17 03 C3    LBSR   $CFFA
+CC37: 39          RTS
+CC38: 00 06       NEG    <$06
+CC3A: 00 11       NEG    <$11
+CC3C: 00 20       NEG    <$20
+CC3E: CC 01 05    LDD    #$0105
+CC41: 97 35       STA    <$35
+CC43: D7 34       STB    <$34
+CC45: 17 00 16    LBSR   $CC5E
+CC48: 39          RTS
+CC49: 17 01 24    LBSR   $CD70
+CC4C: 8E CD 8D    LDX    #$CD8D
+CC4F: C6 02       LDB    #$02
+CC51: 17 07 00    LBSR   $D354
+CC54: 17 01 D9    LBSR   $CE30
+CC57: 39          RTS
+CC58: 86 01       LDA    #$01
+CC5A: 97 35       STA    <$35
+CC5C: 0C 34       INC    <$34
+CC5E: 17 09 48    LBSR   $D5A9
+CC61: 17 01 03    LBSR   $CD67
+CC64: 17 03 B5    LBSR   $D01C
+CC67: 39          RTS
+CC68: 30 8C 0D    LEAX   $CC78,PCR
+CC6B: 17 00 BA    LBSR   $CD28
+CC6E: 96 2D       LDA    <$2D
+CC70: 9A 2E       ORA    <$2E
+CC72: 27 03       BEQ    $CC77
+CC74: 17 03 6E    LBSR   $CFE5
+CC77: 39          RTS
+CC78: 00 06       NEG    <$06
+CC7A: 00 10       NEG    <$10
+CC7C: FF E0 86    STU    $E086
+CC7F: 01 97       NEG    <$97
+CC81: 35 0A       PULS   A,DP
+CC83: 34 17       PSHS   X,D,CC
+CC85: FF D7 39    STU    $D739
+CC88: 0F 4D       CLR    <$4D
+CC8A: 8E CD 9E    LDX    #$CD9E
+CC8D: C6 02       LDB    #$02
+CC8F: 17 06 C2    LBSR   $D354
+CC92: 17 01 A9    LBSR   $CE3E
+CC95: 39          RTS
+CC96: 30 8C 0D    LEAX   $CCA6,PCR
+CC99: 17 00 8C    LBSR   $CD28
+CC9C: 96 2D       LDA    <$2D
+CC9E: 9A 2E       ORA    <$2E
+CCA0: 27 03       BEQ    $CCA5
+CCA2: 17 03 2A    LBSR   $CFCF
+CCA5: 39          RTS
+CCA6: FF D8 00    STU    $D800
+CCA9: 06 FF       ROR    <$FF
+CCAB: B2 0F 4D    SBCA   $0F4D
+CCAE: 8E CD AD    LDX    #$CDAD
+CCB1: C6 02       LDB    #$02
+CCB3: 17 06 9E    LBSR   $D354
+CCB6: 17 01 93    LBSR   $CE4C
+CCB9: 39          RTS
+CCBA: 30 8C 0F    LEAX   $CCCC,PCR
+CCBD: 17 00 68    LBSR   $CD28
+CCC0: 96 2D       LDA    <$2D
+CCC2: 9A 2E       ORA    <$2E
+CCC4: 27 05       BEQ    $CCCB
+CCC6: 0F 38       CLR    <$38
+CCC8: 17 02 E1    LBSR   $CFAC
+CCCB: 39          RTS
+CCCC: FF B2 00    STU    $B200
+CCCF: 06 FF       ROR    <$FF
+CCD1: 8C 0F 4D    CMPX   #$0F4D
+CCD4: 8E CD BB    LDX    #$CDBB
+CCD7: C6 01       LDB    #$01
+CCD9: 17 06 78    LBSR   $D354
+CCDC: 17 01 7B    LBSR   $CE5A
+CCDF: 39          RTS
+CCE0: 0F 38       CLR    <$38
+CCE2: 30 8C 04    LEAX   $CCE9,PCR
+CCE5: 17 00 40    LBSR   $CD28
+CCE8: 39          RTS
+CCE9: FF 95 00    STU    $9500
+CCEC: 06 00       ROR    <$00
+CCEE: 35 8E       PULS   D,DP,PC
+CCF0: CD          XHCF
+CCF1: C3 C6 01    ADDD   #$C601
+CCF4: 17 06 5D    LBSR   $D354
+CCF7: FC 18 0E    LDD    $180E
+CCFA: 84 01       ANDA   #$01
+CCFC: 10 83 00 02 CMPD   #$0002
+CD00: 24 F5       BCC    $CCF7
+CD02: 0C 43       INC    <$43
+CD04: 96 43       LDA    <$43
+CD06: 84 01       ANDA   #$01
+CD08: 27 08       BEQ    $CD12
+CD0A: 8E CD ED    LDX    #$CDED
+CD0D: B7 A0 00    STA    $A000
+CD10: 20 06       BRA    $CD18
+CD12: 8E CD F5    LDX    #$CDF5
+CD15: B7 A0 01    STA    $A001
+CD18: C6 01       LDB    #$01
+CD1A: 17 06 37    LBSR   $D354
+CD1D: 39          RTS
+CD1E: 86 01       LDA    #$01
+CD20: 97 35       STA    <$35
+CD22: 97 34       STA    <$34
+CD24: 17 FF 37    LBSR   $CC5E
+CD27: 39          RTS
+CD28: 0D 36       TST    <$36
+CD2A: 26 34       BNE    $CD60
+CD2C: 34 10       PSHS   X
+CD2E: 17 08 78    LBSR   $D5A9
+CD31: 17 01 A3    LBSR   $CED7
+CD34: 0F 4D       CLR    <$4D
+CD36: 35 10       PULS   X
+CD38: C6 05       LDB    #$05
+CD3A: 96 29       LDA    <$29
+CD3C: 9A 2A       ORA    <$2A
+CD3E: 27 20       BEQ    $CD60
+CD40: 81 04       CMPA   #$04
+CD42: 26 0C       BNE    $CD50
+CD44: 0C 35       INC    <$35
+CD46: D1 35       CMPB   <$35
+CD48: 26 12       BNE    $CD5C
+CD4A: 86 00       LDA    #$00
+CD4C: 97 35       STA    <$35
+CD4E: 20 0C       BRA    $CD5C
+CD50: 81 08       CMPA   #$08
+CD52: 26 0C       BNE    $CD60
+CD54: 0A 35       DEC    <$35
+CD56: 2A 04       BPL    $CD5C
+CD58: 86 04       LDA    #$04
+CD5A: 97 35       STA    <$35
+CD5C: 0F 37       CLR    <$37
+CD5E: 0F 60       CLR    <$60
+CD60: 96 35       LDA    <$35
+CD62: 48          ASLA
+CD63: EC 86       LDD    A,X
+CD65: 6E 8B       JMP    D,X
+CD67: 8E CD 80    LDX    #$CD80
+CD6A: C6 0B       LDB    #$0B
+CD6C: 17 05 E5    LBSR   $D354
+CD6F: 39          RTS
+CD70: 0D 37       TST    <$37
+CD72: 26 09       BNE    $CD7D
+CD74: 86 01       LDA    #$01
+CD76: 97 37       STA    <$37
+CD78: 17 08 2E    LBSR   $D5A9
+CD7B: 8D EA       BSR    $CD67
+CD7D: 0F 4D       CLR    <$4D
+CD7F: 39          RTS
+CD80: 07 01       ASR    <$01
+CD82: 53          COMB
+CD83: 4F          CLRA
+CD84: 55          LSRB
+CD85: 4E          XCLRA
+CD86: 44          LSRA
+CD87: 20 54       BRA    $CDDD
+CD89: 45          LSRA
+CD8A: 53          COMB
+CD8B: 54          LSRB
+CD8C: FF 05 04    STU    $0504
+CD8F: 56          RORB
+CD90: 4F          CLRA
+CD91: 49          ROLA
+CD92: 43          COMA
+CD93: 45          LSRA
+CD94: FF 0B 04    STU    $0B04
+CD97: 4E          XCLRA
+CD98: 55          LSRB
+CD99: 4D          TSTA
+CD9A: 42          XNCA
+CD9B: 45          LSRA
+CD9C: 52          XNCB
+CD9D: FF 05 06    STU    $0506
+CDA0: 50          NEGB
+CDA1: 53          COMB
+CDA2: 47          ASRA
+CDA3: FF 0B 06    STU    $0B06
+CDA6: 4E          XCLRA
+CDA7: 55          LSRB
+CDA8: 4D          TSTA
+CDA9: 42          XNCA
+CDAA: 45          LSRA
+CDAB: 52          XNCB
+CDAC: FF 05 08    STU    $0508
+CDAF: 46          RORA
+CDB0: 4D          TSTA
+CDB1: FF 0B 08    STU    $0B08
+CDB4: 4E          XCLRA
+CDB5: 55          LSRB
+CDB6: 4D          TSTA
+CDB7: 42          XNCA
+CDB8: 45          LSRA
+CDB9: 52          XNCB
+CDBA: FF 05 0A    STU    $050A
+CDBD: 41          NEGA
+CDBE: 55          LSRB
+CDBF: 44          LSRA
+CDC0: 49          ROLA
+CDC1: 4F          CLRA
+CDC2: FF 05 0C    STU    $050C
+CDC5: 33 44       LEAU   $4,U
+CDC7: 20 54       BRA    $CE1D
+CDC9: 45          LSRA
+CDCA: 53          COMB
+CDCB: 54          LSRB
+CDCC: FF 0E 0C    STU    $0E0C
+CDCF: 20 20       BRA    $CDF1
+CDD1: 20 20       BRA    $CDF3
+CDD3: 20 FF       BRA    $CDD4
+CDD5: 0B 0A       XDEC   <$0A
+CDD7: 20 20       BRA    $CDF9
+CDD9: 20 20       BRA    $CDFB
+CDDB: 20 FF       BRA    $CDDC
+CDDD: 0B 0A       XDEC   <$0A
+CDDF: 4C          INCA
+CDE0: 45          LSRA
+CDE1: 46          RORA
+CDE2: 54          LSRB
+CDE3: 20 FF       BRA    $CDE4
+CDE5: 0B 0A       XDEC   <$0A
+CDE7: 52          XNCB
+CDE8: 49          ROLA
+CDE9: 47          ASRA
+CDEA: 48          ASLA
+CDEB: 54          LSRB
+CDEC: FF 0E 0C    STU    $0E0C
+CDEF: 52          XNCB
+CDF0: 49          ROLA
+CDF1: 47          ASRA
+CDF2: 48          ASLA
+CDF3: 54          LSRB
+CDF4: FF 0E 0C    STU    $0E0C
+CDF7: 4C          INCA
+CDF8: 45          LSRA
+CDF9: 46          RORA
+CDFA: 54          LSRB
+CDFB: 20 FF       BRA    $CDFC
+CDFD: 34 50       PSHS   U,X
+CDFF: 0F 58       CLR    <$58
+CE01: 96 29       LDA    <$29
+CE03: 9A 2A       ORA    <$2A
+CE05: 27 26       BEQ    $CE2D
+CE07: 81 02       CMPA   #$02
+CE09: 26 0C       BNE    $CE17
+CE0B: 0C 36       INC    <$36
+CE0D: D1 36       CMPB   <$36
+CE0F: 2A 12       BPL    $CE23
+CE11: 86 00       LDA    #$00
+CE13: 97 36       STA    <$36
+CE15: 20 0C       BRA    $CE23
+CE17: 81 01       CMPA   #$01
+CE19: 26 12       BNE    $CE2D
+CE1B: 0A 36       DEC    <$36
+CE1D: 2A 04       BPL    $CE23
+CE1F: 1F 98       TFR    B,A
+CE21: 97 36       STA    <$36
+CE23: 86 01       LDA    #$01
+CE25: 97 58       STA    <$58
+CE27: 17 07 7F    LBSR   $D5A9
+CE2A: 17 00 AA    LBSR   $CED7
+CE2D: 35 50       PULS   X,U
+CE2F: 39          RTS
+CE30: C6 03       LDB    #$03
+CE32: 8E 00 39    LDX    #$0039
+CE35: CE 11 04    LDU    #$1104
+CE38: 8D 52       BSR    $CE8C
+CE3A: 17 02 20    LBSR   $D05D
+CE3D: 39          RTS
+CE3E: C6 02       LDB    #$02
+CE40: 8E 00 3F    LDX    #$003F
+CE43: CE 11 06    LDU    #$1106
+CE46: 8D 44       BSR    $CE8C
+CE48: 17 02 12    LBSR   $D05D
+CE4B: 39          RTS
+CE4C: C6 02       LDB    #$02
+CE4E: 8E 00 41    LDX    #$0041
+CE51: CE 11 08    LDU    #$1108
+CE54: 8D 36       BSR    $CE8C
+CE56: 17 02 04    LBSR   $D05D
+CE59: 39          RTS
+CE5A: B6 31 01    LDA    $3101
+CE5D: 84 80       ANDA   #$80
+CE5F: 27 19       BEQ    $CE7A
+CE61: 7D 31 04    TST    $3104
+CE64: 26 0A       BNE    $CE70
+CE66: 8E CD E5    LDX    #$CDE5
+CE69: C6 01       LDB    #$01
+CE6B: 17 04 E6    LBSR   $D354
+CE6E: 20 1B       BRA    $CE8B
+CE70: 8E CD DD    LDX    #$CDDD
+CE73: C6 01       LDB    #$01
+CE75: 17 04 DC    LBSR   $D354
+CE78: 20 11       BRA    $CE8B
+CE7A: 17 07 2C    LBSR   $D5A9
+CE7D: 8E CD DD    LDX    #$CDDD
+CE80: C6 02       LDB    #$02
+CE82: 17 04 CF    LBSR   $D354
+CE85: 0F 4D       CLR    <$4D
+CE87: 0F 5B       CLR    <$5B
+CE89: 0F 59       CLR    <$59
+CE8B: 39          RTS
+CE8C: 17 FF 6E    LBSR   $CDFD
+CE8F: 0D 36       TST    <$36
+CE91: 27 43       BEQ    $CED6
+CE93: 96 27       LDA    <$27
+CE95: 9A 28       ORA    <$28
+CE97: 84 0C       ANDA   #$0C
+CE99: 26 06       BNE    $CEA1
+CE9B: 0F 5C       CLR    <$5C
+CE9D: 0F 43       CLR    <$43
+CE9F: 20 22       BRA    $CEC3
+CEA1: 96 43       LDA    <$43
+CEA3: 8B 04       ADDA   #$04
+CEA5: 97 43       STA    <$43
+CEA7: 0D 43       TST    <$43
+CEA9: 26 18       BNE    $CEC3
+CEAB: 96 27       LDA    <$27
+CEAD: 9A 28       ORA    <$28
+CEAF: 97 29       STA    <$29
+CEB1: 86 08       LDA    #$08
+CEB3: 9B 5C       ADDA   <$5C
+CEB5: 97 5C       STA    <$5C
+CEB7: 81 E8       CMPA   #$E8
+CEB9: 26 04       BNE    $CEBF
+CEBB: 86 E0       LDA    #$E0
+CEBD: 97 5C       STA    <$5C
+CEBF: 96 5C       LDA    <$5C
+CEC1: 97 43       STA    <$43
+CEC3: 17 00 5D    LBSR   $CF23
+CEC6: 0F 4D       CLR    <$4D
+CEC8: 1F 12       TFR    X,Y
+CECA: 17 00 A2    LBSR   $CF6F
+CECD: 17 06 B5    LBSR   $D585
+CED0: 17 00 04    LBSR   $CED7
+CED3: 17 06 C1    LBSR   $D597
+CED6: 39          RTS
+CED7: 1F 43       TFR    S,U
+CED9: 10 8E 00 39 LDY    #$0039
+CEDD: 17 05 67    LBSR   $D447
+CEE0: 86 FF       LDA    #$FF
+CEE2: 34 02       PSHS   A
+CEE4: DC 50       LDD    <$50
+CEE6: 34 06       PSHS   D
+CEE8: 96 4F       LDA    <$4F
+CEEA: 34 02       PSHS   A
+CEEC: CC 12 04    LDD    #$1204
+CEEF: 34 06       PSHS   D
+CEF1: 10 8E 00 3F LDY    #$003F
+CEF5: 17 05 4F    LBSR   $D447
+CEF8: 86 FF       LDA    #$FF
+CEFA: 34 02       PSHS   A
+CEFC: DC 50       LDD    <$50
+CEFE: 34 06       PSHS   D
+CF00: CC 13 06    LDD    #$1306
+CF03: 34 06       PSHS   D
+CF05: 10 8E 00 41 LDY    #$0041
+CF09: 17 05 3B    LBSR   $D447
+CF0C: 86 FF       LDA    #$FF
+CF0E: 34 02       PSHS   A
+CF10: DC 50       LDD    <$50
+CF12: 34 06       PSHS   D
+CF14: CC 13 08    LDD    #$1308
+CF17: 34 06       PSHS   D
+CF19: 1F 41       TFR    S,X
+CF1B: C6 03       LDB    #$03
+CF1D: 17 04 34    LBSR   $D354
+CF20: 1F 34       TFR    U,S
+CF22: 39          RTS
+CF23: 34 50       PSHS   U,X
+CF25: 17 00 33    LBSR   $CF5B
+CF28: 96 29       LDA    <$29
+CF2A: 9A 2A       ORA    <$2A
+CF2C: 27 22       BEQ    $CF50
+CF2E: 1F 12       TFR    X,Y
+CF30: D6 5D       LDB    <$5D
+CF32: 58          ASLB
+CF33: 8E CF 53    LDX    #$CF53
+CF36: 3A          ABX
+CF37: 81 04       CMPA   #$04
+CF39: 26 06       BNE    $CF41
+CF3B: EC A4       LDD    ,Y
+CF3D: E3 84       ADDD   ,X
+CF3F: 20 08       BRA    $CF49
+CF41: 81 08       CMPA   #$08
+CF43: 26 0B       BNE    $CF50
+CF45: EC A4       LDD    ,Y
+CF47: A3 84       SUBD   ,X
+CF49: ED A4       STD    ,Y
+CF4B: 17 00 CE    LBSR   $D01C
+CF4E: 0F 60       CLR    <$60
+CF50: 35 50       PULS   X,U
+CF52: 39          RTS
+CF53: 10 00 01    NEG    <$01
+CF56: 00 00       NEG    <$00
+CF58: 10 00 01    NEG    <$01
+CF5B: 34 50       PSHS   U,X
+CF5D: 86 04       LDA    #$04
+CF5F: 97 5D       STA    <$5D
+CF61: 4F          CLRA
+CF62: 4C          INCA
+CF63: 0A 5D       DEC    <$5D
+CF65: 91 36       CMPA   <$36
+CF67: 26 F9       BNE    $CF62
+CF69: 96 5D       LDA    <$5D
+CF6B: 44          LSRA
+CF6C: 35 50       PULS   X,U
+CF6E: 39          RTS
+CF6F: 34 50       PSHS   U,X
+CF71: 96 5D       LDA    <$5D
+CF73: 44          LSRA
+CF74: 31 A6       LEAY   A,Y
+CF76: 17 04 CE    LBSR   $D447
+CF79: 1F 41       TFR    S,X
+CF7B: C6 FF       LDB    #$FF
+CF7D: 96 5D       LDA    <$5D
+CF7F: 84 01       ANDA   #$01
+CF81: 27 04       BEQ    $CF87
+CF83: 96 4F       LDA    <$4F
+CF85: 20 02       BRA    $CF89
+CF87: 96 4E       LDA    <$4E
+CF89: 34 06       PSHS   D
+CF8B: 1F 30       TFR    U,D
+CF8D: 9B 5D       ADDA   <$5D
+CF8F: 34 06       PSHS   D
+CF91: 1F 13       TFR    X,U
+CF93: 1F 41       TFR    S,X
+CF95: C6 01       LDB    #$01
+CF97: 17 03 BA    LBSR   $D354
+CF9A: 17 05 E8    LBSR   $D585
+CF9D: 1F 41       TFR    S,X
+CF9F: C6 01       LDB    #$01
+CFA1: 17 03 B0    LBSR   $D354
+CFA4: 17 05 F0    LBSR   $D597
+CFA7: 1F 34       TFR    U,S
+CFA9: 35 50       PULS   X,U
+CFAB: 39          RTS
+CFAC: 96 3A       LDA    <$3A
+CFAE: 81 35       CMPA   #$35
+CFB0: 26 0E       BNE    $CFC0
+CFB2: 96 40       LDA    <$40
+CFB4: 81 04       CMPA   #$04
+CFB6: 26 08       BNE    $CFC0
+CFB8: 96 42       LDA    <$42
+CFBA: 81 18       CMPA   #$18
+CFBC: 26 02       BNE    $CFC0
+CFBE: 97 38       STA    <$38
+CFC0: 17 00 59    LBSR   $D01C
+CFC3: F6 08 55    LDB    $0855
+CFC6: 86 40       LDA    #$40
+CFC8: F7 31 00    STB    $3100
+CFCB: B7 31 01    STA    $3101
+CFCE: 39          RTS
+CFCF: 17 00 4A    LBSR   $D01C
+CFD2: DC 41       LDD    <$41
+CFD4: F1 08 50    CMPB   $0850
+CFD7: 24 08       BCC    $CFE1
+CFD9: 86 40       LDA    #$40
+CFDB: F7 31 00    STB    $3100
+CFDE: B7 31 01    STA    $3101
+CFE1: 17 00 9B    LBSR   $D07F
+CFE4: 39          RTS
+CFE5: 17 00 34    LBSR   $D01C
+CFE8: DC 3F       LDD    <$3F
+CFEA: F1 08 4F    CMPB   $084F
+CFED: 24 07       BCC    $CFF6
+CFEF: 86 01       LDA    #$01
+CFF1: 8E 22 40    LDX    #$2240
+CFF4: A7 85       STA    B,X
+CFF6: 17 00 86    LBSR   $D07F
+CFF9: 39          RTS
+CFFA: 17 00 1F    LBSR   $D01C
+CFFD: 8E 08 57    LDX    #$0857
+D000: DC 39       LDD    <$39
+D002: 84 0F       ANDA   #$0F
+D004: 81 0B       CMPA   #$0B
+D006: 24 11       BCC    $D019
+D008: D7 4E       STB    <$4E
+D00A: 97 4F       STA    <$4F
+D00C: E6 86       LDB    A,X
+D00E: D1 4E       CMPB   <$4E
+D010: 25 07       BCS    $D019
+D012: DC 4E       LDD    <$4E
+D014: CA 40       ORB    #$40
+D016: FD 30 2B    STD    $302B
+D019: 8D 64       BSR    $D07F
+D01B: 39          RTS
+D01C: 34 16       PSHS   X,D
+D01E: 8E 00 40    LDX    #$0040
+D021: BF 30 2B    STX    $302B
+D024: 7F 31 01    CLR    $3101
+D027: 8E 22 40    LDX    #$2240
+D02A: CC 00 00    LDD    #$0000
+D02D: ED 81       STD    ,X++
+D02F: 9C 61       CMPX   <$61
+D031: 26 FA       BNE    $D02D
+D033: 8D 03       BSR    $D038
+D035: 35 16       PULS   D,X
+D037: 39          RTS
+D038: CC 00 01    LDD    #$0001
+D03B: FD 30 30    STD    $3030
+D03E: 4F          CLRA
+D03F: 5F          CLRB
+D040: FD 30 32    STD    $3032
+D043: FD 30 34    STD    $3034
+D046: FD 30 36    STD    $3036
+D049: 86 08       LDA    #$08
+D04B: B7 30 2F    STA    $302F
+D04E: B6 30 2F    LDA    $302F
+D051: B7 F2 00    STA    $F200
+D054: 26 F8       BNE    $D04E
+D056: 7F 30 13    CLR    $3013
+D059: 7F 30 38    CLR    $3038
+D05C: 39          RTS
+D05D: 96 06       LDA    <$06
+D05F: 81 06       CMPA   #$06
+D061: 26 12       BNE    $D075
+D063: 96 07       LDA    <$07
+D065: 81 05       CMPA   #$05
+D067: 26 0C       BNE    $D075
+D069: 96 08       LDA    <$08
+D06B: 81 04       CMPA   #$04
+D06D: 26 06       BNE    $D075
+D06F: 96 38       LDA    <$38
+D071: 81 18       CMPA   #$18
+D073: 27 09       BEQ    $D07E
+D075: B6 30 13    LDA    $3013
+D078: 81 06       CMPA   #$06
+D07A: 25 02       BCS    $D07E
+D07C: 8D 9E       BSR    $D01C
+D07E: 39          RTS
+D07F: 86 01       LDA    #$01
+D081: B7 30 38    STA    $3038
+D084: 39          RTS
+D085: CC 01 78    LDD    #$0178
+D088: FD E4 00    STD    $E400
+D08B: 17 00 86    LBSR   $D114
+D08E: CC 01 79    LDD    #$0179
+D091: FD E4 00    STD    $E400
+D094: 17 00 7D    LBSR   $D114
+D097: CC 01 7A    LDD    #$017A
+D09A: FD E4 00    STD    $E400
+D09D: 17 00 74    LBSR   $D114
+D0A0: CC 01 7B    LDD    #$017B
+D0A3: FD E4 00    STD    $E400
+D0A6: 17 00 6B    LBSR   $D114
+D0A9: 8E 70 00    LDX    #$7000
+D0AC: 10 8E D0 E2 LDY    #$D0E2
+D0B0: 8D 23       BSR    $D0D5
+D0B2: 8E 70 10    LDX    #$7010
+D0B5: 10 8E D1 06 LDY    #$D106
+D0B9: A6 A0       LDA    ,Y+
+D0BB: 81 FF       CMPA   #$FF
+D0BD: 27 04       BEQ    $D0C3
+D0BF: A7 80       STA    ,X+
+D0C1: 20 F6       BRA    $D0B9
+D0C3: 8E 70 18    LDX    #$7018
+D0C6: 10 8E D1 0D LDY    #$D10D
+D0CA: A6 A0       LDA    ,Y+
+D0CC: 81 FF       CMPA   #$FF
+D0CE: 27 04       BEQ    $D0D4
+D0D0: A7 80       STA    ,X+
+D0D2: 20 F6       BRA    $D0CA
+D0D4: 39          RTS
+D0D5: EC A1       LDD    ,Y++
+D0D7: 10 83 FF FF CMPD   #$FFFF
+D0DB: 27 04       BEQ    $D0E1
+D0DD: ED 81       STD    ,X++
+D0DF: 20 F4       BRA    $D0D5
+D0E1: 39          RTS
+D0E2: 01 D0       NEG    <$D0
+D0E4: 01 E8       NEG    <$E8
+D0E6: 01 D2       NEG    <$D2
+D0E8: 01 E8       NEG    <$E8
+D0EA: 01 D3       NEG    <$D3
+D0EC: 01 E8       NEG    <$E8
+D0EE: 01 D4       NEG    <$D4
+D0F0: 00 E8       NEG    <$E8
+D0F2: FF FF 00    STU    $FF00
+D0F5: B0 01 08    SUBA   $0108
+D0F8: 00 B2       NEG    <$B2
+D0FA: 01 08       NEG    <$08
+D0FC: 00 B3       NEG    <$B3
+D0FE: 01 08       NEG    <$08
+D100: 00 B4       NEG    <$B4
+D102: 00 08       NEG    <$08
+D104: FF FF 0F    STU    $FF0F
+D107: 0F 0F       CLR    <$0F
+D109: 0F 00       CLR    <$00
+D10B: 00 FF       NEG    <$FF
+D10D: 00 03       NEG    <$03
+D10F: 04 05       LSR    <$05
+D111: 01 00       NEG    <$00
+D113: FF B6 08    STU    $B608
+D116: 53          COMB
+D117: C6 20       LDB    #$20
+D119: 8E 40 00    LDX    #$4000
+D11C: B7 F2 00    STA    $F200
+D11F: ED 81       STD    ,X++
+D121: 8C 60 00    CMPX   #$6000
+D124: 25 F6       BCS    $D11C
+D126: 39          RTS
+D127: 8E 68 00    LDX    #$6800
+D12A: CC 00 00    LDD    #$0000
+D12D: B7 F2 00    STA    $F200
+D130: ED 81       STD    ,X++
+D132: 8C 80 00    CMPX   #$8000
+D135: 25 F6       BCS    $D12D
+D137: 39          RTS
+D138: 8E 98 00    LDX    #$9800
+D13B: 10 8E D1 4C LDY    #$D14C
+D13F: EC A1       LDD    ,Y++
+D141: 10 83 FF FF CMPD   #$FFFF
+D145: 27 04       BEQ    $D14B
+D147: ED 81       STD    ,X++
+D149: 20 F4       BRA    $D13F
+D14B: 39          RTS
+D14C: 00 4A       NEG    <$4A
+D14E: 01 6A       NEG    <$6A
+D150: 00 21       NEG    <$21
+D152: 01 01       NEG    <$01
+D154: FF FF 07    STU    $FF07
+D157: 04 45       LSR    <$45
+D159: 45          LSRA
+D15A: 50          NEGB
+D15B: 52          XNCB
+D15C: 4F          CLRA
+D15D: 4D          TSTA
+D15E: 20 45       BRA    $D1A5
+D160: 52          XNCB
+D161: 52          XNCB
+D162: 4F          CLRA
+D163: 52          XNCB
+D164: FF 17 04    STU    $1704
+D167: 1D          SEX
+D168: 0F 4D       CLR    <$4D
+D16A: 4F          CLRA
+D16B: B7 30 3D    STA    $303D
+D16E: 86 02       LDA    #$02
+D170: B7 30 3C    STA    $303C
+D173: B7 F2 00    STA    $F200
+D176: 7D 30 3C    TST    $303C
+D179: 26 F8       BNE    $D173
+D17B: B6 30 3E    LDA    $303E
+D17E: 27 6D       BEQ    $D1ED
+D180: 81 05       CMPA   #$05
+D182: 26 5D       BNE    $D1E1
+D184: 8E D2 70    LDX    #$D270
+D187: C6 02       LDB    #$02
+D189: 17 01 C8    LBSR   $D354
+D18C: FC 30 3E    LDD    $303E
+D18F: DD 66       STD    <$66
+D191: CC 10 12    LDD    #$1012
+D194: 10 8E 00 66 LDY    #$0066
+D198: 17 02 84    LBSR   $D41F
+D19B: 8E D2 4A    LDX    #$D24A
+D19E: C6 01       LDB    #$01
+D1A0: 17 01 B1    LBSR   $D354
+D1A3: B7 F2 00    STA    $F200
+D1A6: B6 30 2A    LDA    $302A
+D1A9: 84 20       ANDA   #$20
+D1AB: BA 30 28    ORA    $3028
+D1AE: 84 28       ANDA   #$28
+D1B0: 27 F1       BEQ    $D1A3
+D1B2: 8E D2 5D    LDX    #$D25D
+D1B5: C6 01       LDB    #$01
+D1B7: 17 01 9A    LBSR   $D354
+D1BA: B7 F2 00    STA    $F200
+D1BD: B6 30 26    LDA    $3026
+D1C0: BA 30 27    ORA    $3027
+D1C3: 27 F5       BEQ    $D1BA
+D1C5: 8E D2 92    LDX    #$D292
+D1C8: C6 01       LDB    #$01
+D1CA: 17 01 87    LBSR   $D354
+D1CD: CC 00 00    LDD    #$0000
+D1D0: C3 00 01    ADDD   #$0001
+D1D3: B7 F2 00    STA    $F200
+D1D6: 10 83 00 00 CMPD   #$0000
+D1DA: 26 F4       BNE    $D1D0
+D1DC: FD 30 3F    STD    $303F
+D1DF: 20 18       BRA    $D1F9
+D1E1: 10 BE 30 3E LDY    $303E
+D1E5: 8E D1 56    LDX    #$D156
+D1E8: C6 01       LDB    #$01
+D1EA: 16 03 07    LBRA   $D4F4
+D1ED: FC 30 3F    LDD    $303F
+D1F0: 10 B3 08 4D CMPD   $084D
+D1F4: 27 1B       BEQ    $D211
+D1F6: 17 00 AC    LBSR   $D2A5
+D1F9: BE 08 03    LDX    $0803
+D1FC: 10 8E 00 05 LDY    #$0005
+D200: F6 08 00    LDB    $0800
+D203: EE 81       LDU    ,X++
+D205: 33 41       LEAU   $1,U
+D207: A6 C4       LDA    ,U
+D209: 4A          DECA
+D20A: A7 A0       STA    ,Y+
+D20C: 5A          DECB
+D20D: 26 F4       BNE    $D203
+D20F: 20 2A       BRA    $D23B
+D211: 8E 00 05    LDX    #$0005
+D214: 10 8E 30 41 LDY    #$3041
+D218: F6 08 00    LDB    $0800
+D21B: A6 A0       LDA    ,Y+
+D21D: A7 80       STA    ,X+
+D21F: 5A          DECB
+D220: 26 F9       BNE    $D21B
+D222: 8E 00 05    LDX    #$0005
+D225: FE 08 03    LDU    $0803
+D228: F6 08 00    LDB    $0800
+D22B: A6 80       LDA    ,X+
+D22D: 10 AE C1    LDY    ,U++
+D230: A1 A4       CMPA   ,Y
+D232: 10 24 FF 4E LBCC   $D184
+D236: 5A          DECB
+D237: 26 F2       BNE    $D22B
+D239: 0F 4E       CLR    <$4E
+D23B: 17 03 A9    LBSR   $D5E7
+D23E: 86 02       LDA    #$02
+D240: F6 08 4F    LDB    $084F
+D243: 3D          MUL
+D244: C3 22 40    ADDD   #$2240
+D247: DD 61       STD    <$61
+D249: 39          RTS
+D24A: 07 0A       ASR    <$0A
+D24C: 47          ASRA
+D24D: 4F          CLRA
+D24E: 20 54       BRA    $D2A4
+D250: 4F          CLRA
+D251: 20 54       BRA    $D2A7
+D253: 45          LSRA
+D254: 53          COMB
+D255: 54          LSRB
+D256: 20 4D       BRA    $D2A5
+D258: 4F          CLRA
+D259: 44          LSRA
+D25A: 45          LSRA
+D25B: 2E FF       BGT    $D25C
+D25D: 07 0A       ASR    <$0A
+D25F: 50          NEGB
+D260: 55          LSRB
+D261: 53          COMB
+D262: 48          ASLA
+D263: 20 54       BRA    $D2B9
+D265: 48          ASLA
+D266: 45          LSRA
+D267: 20 42       BRA    $D2AB
+D269: 55          LSRB
+D26A: 54          LSRB
+D26B: 54          LSRB
+D26C: 4F          CLRA
+D26D: 4E          XCLRA
+D26E: 2E FF       BGT    $D26F
+D270: 04 04       LSR    <$04
+D272: 54          LSRB
+D273: 45          LSRA
+D274: 53          COMB
+D275: 54          LSRB
+D276: 20 50       BRA    $D2C8
+D278: 52          XNCB
+D279: 4F          CLRA
+D27A: 47          ASRA
+D27B: 52          XNCB
+D27C: 41          NEGA
+D27D: 4D          TSTA
+D27E: FF 07 05    STU    $0705
+D281: 49          ROLA
+D282: 4E          XCLRA
+D283: 49          ROLA
+D284: 54          LSRB
+D285: 49          ROLA
+D286: 41          NEGA
+D287: 4C          INCA
+D288: 49          ROLA
+D289: 5A          DECB
+D28A: 45          LSRA
+D28B: 20 45       BRA    $D2D2
+D28D: 52          XNCB
+D28E: 52          XNCB
+D28F: 4F          CLRA
+D290: 52          XNCB
+D291: FF 07 0A    STU    $070A
+D294: 54          LSRB
+D295: 48          ASLA
+D296: 41          NEGA
+D297: 4E          XCLRA
+D298: 4B          XDECA
+D299: 20 59       BRA    $D2F4
+D29B: 4F          CLRA
+D29C: 55          LSRB
+D29D: 20 21       BRA    $D2C0
+D29F: 21 20       BRN    $D2C1
+D2A1: 20 20       BRA    $D2C3
+D2A3: 20 FF       BRA    $D2A4
+D2A5: 86 0E       LDA    #$0E
+D2A7: B7 30 2F    STA    $302F
+D2AA: B7 F2 00    STA    $F200
+D2AD: B6 30 2F    LDA    $302F
+D2B0: 26 F8       BNE    $D2AA
+D2B2: B6 30 30    LDA    $3030
+D2B5: 26 01       BNE    $D2B8
+D2B7: 39          RTS
+D2B8: 86 FF       LDA    #$FF
+D2BA: 1F 02       TFR    D,Y
+D2BC: 8E D2 C4    LDX    #$D2C4
+D2BF: C6 01       LDB    #$01
+D2C1: 16 02 30    LBRA   $D4F4
+D2C4: 07 08       ASR    <$08
+D2C6: 45          LSRA
+D2C7: 45          LSRA
+D2C8: 50          NEGB
+D2C9: 52          XNCB
+D2CA: 4F          CLRA
+D2CB: 4D          TSTA
+D2CC: 20 49       BRA    $D317
+D2CE: 4E          XCLRA
+D2CF: 49          ROLA
+D2D0: 54          LSRB
+D2D1: 49          ROLA
+D2D2: 41          NEGA
+D2D3: 4C          INCA
+D2D4: 49          ROLA
+D2D5: 5A          DECB
+D2D6: 45          LSRA
+D2D7: 20 45       BRA    $D31E
+D2D9: 52          XNCB
+D2DA: 52          XNCB
+D2DB: 4F          CLRA
+D2DC: 52          XNCB
+D2DD: FF 7F 30    STU    $7F30
+D2E0: 38 17       XANDCC #$17
+D2E2: FD 54 FC    STD    $54FC
+D2E5: 08 4D       ASL    <$4D
+D2E7: 10 B3 30 3F CMPD   $303F
+D2EB: 26 15       BNE    $D302
+D2ED: 8E 00 05    LDX    #$0005
+D2F0: 10 8E 30 41 LDY    #$3041
+D2F4: F6 08 00    LDB    $0800
+D2F7: A6 A0       LDA    ,Y+
+D2F9: A1 80       CMPA   ,X+
+D2FB: 26 05       BNE    $D302
+D2FD: 5A          DECB
+D2FE: 26 F7       BNE    $D2F7
+D300: 20 39       BRA    $D33B
+D302: 8E 00 05    LDX    #$0005
+D305: 10 8E 30 41 LDY    #$3041
+D309: F6 08 00    LDB    $0800
+D30C: A6 80       LDA    ,X+
+D30E: A7 A0       STA    ,Y+
+D310: 5A          DECB
+D311: 26 F9       BNE    $D30C
+D313: FC 08 4D    LDD    $084D
+D316: FD 30 3F    STD    $303F
+D319: 4F          CLRA
+D31A: B7 30 3D    STA    $303D
+D31D: 86 01       LDA    #$01
+D31F: B7 30 3C    STA    $303C
+D322: B7 F2 00    STA    $F200
+D325: 7D 30 3C    TST    $303C
+D328: 26 F8       BNE    $D322
+D32A: 7D 30 3E    TST    $303E
+D32D: 27 0C       BEQ    $D33B
+D32F: 10 BE 30 3E LDY    $303E
+D333: 8E D1 56    LDX    #$D156
+D336: C6 01       LDB    #$01
+D338: 16 01 B9    LBRA   $D4F4
+D33B: 8E 00 13    LDX    #$0013
+D33E: 96 14       LDA    <$14
+D340: 6F 80       CLR    ,X+
+D342: 8C 00 33    CMPX   #$0033
+D345: 26 F9       BNE    $D340
+D347: 97 14       STA    <$14
+D349: 7F F0 00    CLR    $F000
+D34C: 86 A6       LDA    #$A6
+D34E: 97 00       STA    <$00
+D350: B7 20 00    STA    $2000
+D353: 39          RTS
+D354: B7 F2 00    STA    $F200
+D357: 8D 04       BSR    $D35D
+D359: 5A          DECB
+D35A: 26 F8       BNE    $D354
+D35C: 39          RTS
+D35D: A6 80       LDA    ,X+
+D35F: 97 44       STA    <$44
+D361: A6 80       LDA    ,X+
+D363: 97 45       STA    <$45
+D365: A6 80       LDA    ,X+
+D367: 81 FF       CMPA   #$FF
+D369: 27 0E       BEQ    $D379
+D36B: 0D 4D       TST    <$4D
+D36D: 27 02       BEQ    $D371
+D36F: 86 20       LDA    #$20
+D371: 97 47       STA    <$47
+D373: 8D 75       BSR    $D3EA
+D375: 0C 44       INC    <$44
+D377: 20 EC       BRA    $D365
+D379: 39          RTS
+D37A: 8E 80 00    LDX    #$8000
+D37D: CC 00 00    LDD    #$0000
+D380: ED 81       STD    ,X++
+D382: 8C 98 00    CMPX   #$9800
+D385: 25 F9       BCS    $D380
+D387: 86 FF       LDA    #$FF
+D389: F6 08 54    LDB    $0854
+D38C: 8E 81 00    LDX    #$8100
+D38F: 3A          ABX
+D390: A7 84       STA    ,X
+D392: 30 89 08 00 LEAX   $0800,X
+D396: A7 84       STA    ,X
+D398: 30 89 08 00 LEAX   $0800,X
+D39C: A7 84       STA    ,X
+D39E: 8E 80 00    LDX    #$8000
+D3A1: 3A          ABX
+D3A2: A7 84       STA    ,X
+D3A4: 86 01       LDA    #$01
+D3A6: 97 86       STA    <$86
+D3A8: 0F 4F       CLR    <$4F
+D3AA: 8E 82 00    LDX    #$8200
+D3AD: 8D 12       BSR    $D3C1
+D3AF: 0C 4F       INC    <$4F
+D3B1: 8E 83 00    LDX    #$8300
+D3B4: 8D 0B       BSR    $D3C1
+D3B6: 8E 8C 00    LDX    #$8C00
+D3B9: 8D 06       BSR    $D3C1
+D3BB: 8E 95 00    LDX    #$9500
+D3BE: 8D 01       BSR    $D3C1
+D3C0: 39          RTS
+D3C1: 10 8E 00 00 LDY    #$0000
+D3C5: 96 86       LDA    <$86
+D3C7: C6 FF       LDB    #$FF
+D3C9: 0D 4F       TST    <$4F
+D3CB: 26 08       BNE    $D3D5
+D3CD: E7 89 08 00 STB    $0800,X
+D3D1: E7 89 10 00 STB    $1000,X
+D3D5: E7 80       STB    ,X+
+D3D7: F7 F2 00    STB    $F200
+D3DA: 31 21       LEAY   $1,Y
+D3DC: 4A          DECA
+D3DD: 26 EA       BNE    $D3C9
+D3DF: 96 86       LDA    <$86
+D3E1: D0 86       SUBB   <$86
+D3E3: 10 8C 01 00 CMPY   #$0100
+D3E7: 26 E0       BNE    $D3C9
+D3E9: 39          RTS
+D3EA: 7D 08 51    TST    $0851
+D3ED: 26 16       BNE    $D405
+D3EF: 34 16       PSHS   X,D
+D3F1: 96 45       LDA    <$45
+D3F3: C6 48       LDB    #$48
+D3F5: 3D          MUL
+D3F6: D3 48       ADDD   <$48
+D3F8: 1F 01       TFR    D,X
+D3FA: D6 44       LDB    <$44
+D3FC: 58          ASLB
+D3FD: 3A          ABX
+D3FE: DC 46       LDD    <$46
+D400: ED 84       STD    ,X
+D402: 35 16       PULS   D,X
+D404: 39          RTS
+D405: 34 16       PSHS   X,D
+D407: 96 44       LDA    <$44
+D409: C6 48       LDB    #$48
+D40B: 3D          MUL
+D40C: DD 5E       STD    <$5E
+D40E: D6 45       LDB    <$45
+D410: 58          ASLB
+D411: 4F          CLRA
+D412: D3 48       ADDD   <$48
+D414: 93 5E       SUBD   <$5E
+D416: 1F 01       TFR    D,X
+D418: DC 46       LDD    <$46
+D41A: ED 84       STD    ,X
+D41C: 35 16       PULS   D,X
+D41E: 39          RTS
+D41F: ED 22       STD    $2,Y
+D421: 8D 24       BSR    $D447
+D423: DC 4E       LDD    <$4E
+D425: ED 24       STD    $4,Y
+D427: DC 50       LDD    <$50
+D429: ED 26       STD    $6,Y
+D42B: 86 FF       LDA    #$FF
+D42D: A7 28       STA    $8,Y
+D42F: 30 22       LEAX   $2,Y
+D431: C6 01       LDB    #$01
+D433: 17 FF 1E    LBSR   $D354
+D436: 39          RTS
+D437: 30 31       LEAX   -$F,Y
+D439: 32 33       LEAS   -$D,Y
+D43B: 34 35       PSHS   Y,X,B,CC
+D43D: 36 37       PSHU   Y,X,D,CC
+D43F: 38 39       XANDCC #$39
+D441: 41          NEGA
+D442: 42          XNCA
+D443: 43          COMA
+D444: 44          LSRA
+D445: 45          LSRA
+D446: 46          RORA
+D447: E6 A4       LDB    ,Y
+D449: 54          LSRB
+D44A: 54          LSRB
+D44B: 54          LSRB
+D44C: 54          LSRB
+D44D: 4F          CLRA
+D44E: C3 D4 37    ADDD   #$D437
+D451: 1F 01       TFR    D,X
+D453: A6 84       LDA    ,X
+D455: 97 4E       STA    <$4E
+D457: E6 A4       LDB    ,Y
+D459: C4 0F       ANDB   #$0F
+D45B: 4F          CLRA
+D45C: C3 D4 37    ADDD   #$D437
+D45F: 1F 01       TFR    D,X
+D461: A6 84       LDA    ,X
+D463: 97 4F       STA    <$4F
+D465: E6 21       LDB    $1,Y
+D467: 54          LSRB
+D468: 54          LSRB
+D469: 54          LSRB
+D46A: 54          LSRB
+D46B: 4F          CLRA
+D46C: C3 D4 37    ADDD   #$D437
+D46F: 1F 01       TFR    D,X
+D471: A6 84       LDA    ,X
+D473: 97 50       STA    <$50
+D475: E6 21       LDB    $1,Y
+D477: C4 0F       ANDB   #$0F
+D479: 4F          CLRA
+D47A: C3 D4 37    ADDD   #$D437
+D47D: 1F 01       TFR    D,X
+D47F: A6 84       LDA    ,X
+D481: 97 51       STA    <$51
+D483: 39          RTS
+D484: 8E 30 26    LDX    #$3026
+D487: 10 8E 00 1B LDY    #$001B
+D48B: A6 A4       LDA    ,Y
+D48D: E6 80       LDB    ,X+
+D48F: E7 A4       STB    ,Y
+D491: 43          COMA
+D492: A4 A4       ANDA   ,Y
+D494: A7 21       STA    $1,Y
+D496: 31 22       LEAY   $2,Y
+D498: 8C 30 2B    CMPX   #$302B
+D49B: 26 EE       BNE    $D48B
+D49D: 8E 00 27    LDX    #$0027
+D4A0: 4F          CLRA
+D4A1: 5F          CLRB
+D4A2: ED 81       STD    ,X++
+D4A4: 8C 00 33    CMPX   #$0033
+D4A7: 26 F9       BNE    $D4A2
+D4A9: 8D 01       BSR    $D4AC
+D4AB: 39          RTS
+D4AC: 96 1B       LDA    <$1B
+D4AE: D6 1D       LDB    <$1D
+D4B0: 97 27       STA    <$27
+D4B2: D7 28       STB    <$28
+D4B4: 58          ASLB
+D4B5: 09 30       ROL    <$30
+D4B7: 58          ASLB
+D4B8: 09 2C       ROL    <$2C
+D4BA: 58          ASLB
+D4BB: 09 2C       ROL    <$2C
+D4BD: 58          ASLB
+D4BE: 09 2C       ROL    <$2C
+D4C0: 48          ASLA
+D4C1: 09 2F       ROL    <$2F
+D4C3: 48          ASLA
+D4C4: 09 2B       ROL    <$2B
+D4C6: 48          ASLA
+D4C7: 09 2B       ROL    <$2B
+D4C9: 48          ASLA
+D4CA: 09 2B       ROL    <$2B
+D4CC: 96 1C       LDA    <$1C
+D4CE: D6 1E       LDB    <$1E
+D4D0: 97 29       STA    <$29
+D4D2: D7 2A       STB    <$2A
+D4D4: 58          ASLB
+D4D5: 09 32       ROL    <$32
+D4D7: 58          ASLB
+D4D8: 09 2E       ROL    <$2E
+D4DA: 58          ASLB
+D4DB: 09 2E       ROL    <$2E
+D4DD: 58          ASLB
+D4DE: 09 2E       ROL    <$2E
+D4E0: 48          ASLA
+D4E1: 09 31       ROL    <$31
+D4E3: 48          ASLA
+D4E4: 09 2D       ROL    <$2D
+D4E6: 48          ASLA
+D4E7: 09 2D       ROL    <$2D
+D4E9: 48          ASLA
+D4EA: 09 2D       ROL    <$2D
+D4EC: 39          RTS
+D4ED: 39          RTS
+D4EE: 10 CE 18 00 LDS    #$1800
+D4F2: 20 04       BRA    $D4F8
+D4F4: 10 CE 68 00 LDS    #$6800
+D4F8: 7F F0 00    CLR    $F000
+D4FB: CE 01 73    LDU    #$0173
+D4FE: FF E0 00    STU    $E000
+D501: CE 01 7E    LDU    #$017E
+D504: FF E6 00    STU    $E600
+D507: 34 36       PSHS   Y,X,D
+D509: CC 01 73    LDD    #$0173
+D50C: FD E0 00    STD    $E000
+D50F: CC 01 7F    LDD    #$017F
+D512: FD E2 00    STD    $E200
+D515: CC 01 7B    LDD    #$017B
+D518: FD E4 00    STD    $E400
+D51B: CC 01 7E    LDD    #$017E
+D51E: FD E6 00    STD    $E600
+D521: CC 01 71    LDD    #$0171
+D524: FD E8 00    STD    $E800
+D527: 17 01 F1    LBSR   $D71B
+D52A: 17 FB FA    LBSR   $D127
+D52D: 17 FB 55    LBSR   $D085
+D530: 17 FC 05    LBSR   $D138
+D533: 17 FE 44    LBSR   $D37A
+D536: B6 08 53    LDA    $0853
+D539: 97 46       STA    <$46
+D53B: 0F 4D       CLR    <$4D
+D53D: 17 00 45    LBSR   $D585
+D540: 35 36       PULS   D,X,Y
+D542: 10 9F 66    STY    <$66
+D545: 17 FE 0C    LBSR   $D354
+D548: CC 10 10    LDD    #$1010
+D54B: 10 8E 00 66 LDY    #$0066
+D54F: 17 FE CD    LBSR   $D41F
+D552: FC 30 05    LDD    $3005
+D555: DD 66       STD    <$66
+D557: CC 10 12    LDD    #$1012
+D55A: 10 8E 00 66 LDY    #$0066
+D55E: 17 FE BE    LBSR   $D41F
+D561: FC 30 07    LDD    $3007
+D564: DD 66       STD    <$66
+D566: CC 10 13    LDD    #$1013
+D569: 10 8E 00 66 LDY    #$0066
+D56D: 17 FE AF    LBSR   $D41F
+D570: FC 30 09    LDD    $3009
+D573: DD 66       STD    <$66
+D575: CC 10 14    LDD    #$1014
+D578: 10 8E 00 66 LDY    #$0066
+D57C: 17 FE A0    LBSR   $D41F
+D57F: 12          NOP
+D580: B7 F2 00    STA    $F200
+D583: 20 FA       BRA    $D57F
+D585: 34 06       PSHS   D
+D587: CC 57 A8    LDD    #$57A8
+D58A: 7D 08 51    TST    $0851
+D58D: 26 03       BNE    $D592
+D58F: CC 50 10    LDD    #$5010
+D592: DD 48       STD    <$48
+D594: 35 06       PULS   D
+D596: 39          RTS
+D597: 34 06       PSHS   D
+D599: CC 5F A8    LDD    #$5FA8
+D59C: 7D 08 51    TST    $0851
+D59F: 26 03       BNE    $D5A4
+D5A1: CC 58 10    LDD    #$5810
+D5A4: DD 48       STD    <$48
+D5A6: 35 06       PULS   D
+D5A8: 39          RTS
+D5A9: 34 02       PSHS   A
+D5AB: 86 01       LDA    #$01
+D5AD: 97 4D       STA    <$4D
+D5AF: 35 02       PULS   A
+D5B1: 39          RTS
+D5B2: CC 01 73    LDD    #$0173
+D5B5: FD E0 00    STD    $E000
+D5B8: CC 01 7F    LDD    #$017F
+D5BB: FD E2 00    STD    $E200
+D5BE: CC 01 7B    LDD    #$017B
+D5C1: FD E4 00    STD    $E400
+D5C4: CC 01 7E    LDD    #$017E
+D5C7: FD E6 00    STD    $E600
+D5CA: CC 01 71    LDD    #$0171
+D5CD: FD E8 00    STD    $E800
+D5D0: 17 01 48    LBSR   $D71B
+D5D3: 17 FA CA    LBSR   $D0A0
+D5D6: 17 FB 5F    LBSR   $D138
+D5D9: 17 FD 9E    LBSR   $D37A
+D5DC: B6 08 53    LDA    $0853
+D5DF: 97 46       STA    <$46
+D5E1: 0F 4D       CLR    <$4D
+D5E3: 17 FF 9F    LBSR   $D585
+D5E6: 39          RTS
+D5E7: 5F          CLRB
+D5E8: 7D 08 51    TST    $0851
+D5EB: 26 07       BNE    $D5F4
+D5ED: 96 0A       LDA    <$0A
+D5EF: 81 02       CMPA   #$02
+D5F1: 27 01       BEQ    $D5F4
+D5F3: 5C          INCB
+D5F4: D8 0B       EORB   <$0B
+D5F6: F7 6F F6    STB    $6FF6
+D5F9: 8E 70 00    LDX    #$7000
+D5FC: 10 8E D0 E2 LDY    #$D0E2
+D600: 5D          TSTB
+D601: 27 04       BEQ    $D607
+D603: 10 8E D0 F4 LDY    #$D0F4
+D607: 17 FA CB    LBSR   $D0D5
+D60A: 39          RTS
+D60B: 12          NOP
+D60C: 0F 4D       CLR    <$4D
+D60E: 96 34       LDA    <$34
+D610: 26 6C       BNE    $D67E
+D612: 86 01       LDA    #$01
+D614: 97 34       STA    <$34
+D616: 17 FA 03    LBSR   $D01C
+D619: 17 FA F8    LBSR   $D114
+D61C: 86 0F       LDA    #$0F
+D61E: B7 70 14    STA    $7014
+D621: B7 70 15    STA    $7015
+D624: 8E 50 10    LDX    #$5010
+D627: 10 8E 00 00 LDY    #$0000
+D62B: B6 08 53    LDA    $0853
+D62E: C6 5D       LDB    #$5D
+D630: 7D 08 51    TST    $0851
+D633: 27 02       BEQ    $D637
+D635: C6 5E       LDB    #$5E
+D637: ED 81       STD    ,X++
+D639: C6 5E       LDB    #$5E
+D63B: 7D 08 51    TST    $0851
+D63E: 27 02       BEQ    $D642
+D640: C6 5C       LDB    #$5C
+D642: ED 81       STD    ,X++
+D644: 31 22       LEAY   $2,Y
+D646: 10 8C 00 24 CMPY   #$0024
+D64A: 26 DF       BNE    $D62B
+D64C: 10 8E 00 00 LDY    #$0000
+D650: B6 08 53    LDA    $0853
+D653: C6 5B       LDB    #$5B
+D655: 7D 08 51    TST    $0851
+D658: 27 02       BEQ    $D65C
+D65A: C6 5D       LDB    #$5D
+D65C: ED 81       STD    ,X++
+D65E: C6 5C       LDB    #$5C
+D660: 7D 08 51    TST    $0851
+D663: 27 02       BEQ    $D667
+D665: C6 5B       LDB    #$5B
+D667: ED 81       STD    ,X++
+D669: 31 22       LEAY   $2,Y
+D66B: 10 8C 00 24 CMPY   #$0024
+D66F: 26 DF       BNE    $D650
+D671: 8C 57 F0    CMPX   #$57F0
+D674: 26 B1       BNE    $D627
+D676: 86 00       LDA    #$00
+D678: B7 70 14    STA    $7014
+D67B: B7 70 15    STA    $7015
+D67E: 4F          CLRA
+D67F: 4C          INCA
+D680: 26 FD       BNE    $D67F
+D682: 39          RTS
+D683: CC 01 73    LDD    #$0173
+D686: FD E0 00    STD    $E000
+D689: CC 01 7F    LDD    #$017F
+D68C: FD E2 00    STD    $E200
+D68F: B7 F2 00    STA    $F200
+D692: 96 00       LDA    <$00
+D694: 81 0A       CMPA   #$0A
+D696: 27 17       BEQ    $D6AF
+D698: 81 0B       CMPA   #$0B
+D69A: 27 18       BEQ    $D6B4
+D69C: 81 0C       CMPA   #$0C
+D69E: 27 1E       BEQ    $D6BE
+D6A0: 81 0D       CMPA   #$0D
+D6A2: 27 15       BEQ    $D6B9
+D6A4: 81 90       CMPA   #$90
+D6A6: 27 1B       BEQ    $D6C3
+D6A8: 81 A0       CMPA   #$A0
+D6AA: 26 E3       BNE    $D68F
+D6AC: 16 E9 FF    LBRA   $C0AE
+D6AF: 8E D6 EB    LDX    #$D6EB
+D6B2: 20 12       BRA    $D6C6
+D6B4: 8E D7 0E    LDX    #$D70E
+D6B7: 20 0D       BRA    $D6C6
+D6B9: 8E D6 DE    LDX    #$D6DE
+D6BC: 20 08       BRA    $D6C6
+D6BE: 8E D6 D1    LDX    #$D6D1
+D6C1: 20 03       BRA    $D6C6
+D6C3: 8E D6 F8    LDX    #$D6F8
+D6C6: 7F F0 00    CLR    $F000
+D6C9: 10 9E 01    LDY    <$01
+D6CC: C6 01       LDB    #$01
+D6CE: 16 FE 1D    LBRA   $D4EE
+D6D1: 07 08       ASR    <$08
+D6D3: 52          XNCB
+D6D4: 41          NEGA
+D6D5: 4D          TSTA
+D6D6: 32 20       LEAS   $0,Y
+D6D8: 45          LSRA
+D6D9: 52          XNCB
+D6DA: 52          XNCB
+D6DB: 4F          CLRA
+D6DC: 52          XNCB
+D6DD: FF 07 08    STU    $0708
+D6E0: 52          XNCB
+D6E1: 41          NEGA
+D6E2: 4D          TSTA
+D6E3: 33 20       LEAU   $0,Y
+D6E5: 45          LSRA
+D6E6: 52          XNCB
+D6E7: 52          XNCB
+D6E8: 4F          CLRA
+D6E9: 52          XNCB
+D6EA: FF 07 08    STU    $0708
+D6ED: 52          XNCB
+D6EE: 41          NEGA
+D6EF: 4D          TSTA
+D6F0: 35 20       PULS   Y
+D6F2: 45          LSRA
+D6F3: 52          XNCB
+D6F4: 52          XNCB
+D6F5: 4F          CLRA
+D6F6: 52          XNCB
+D6F7: FF 07 08    STU    $0708
+D6FA: 53          COMB
+D6FB: 55          LSRB
+D6FC: 42          XNCA
+D6FD: 20 43       BRA    $D742
+D6FF: 50          NEGB
+D700: 55          LSRB
+D701: 20 4E       BRA    $D751
+D703: 4F          CLRA
+D704: 54          LSRB
+D705: 20 52       BRA    $D759
+D707: 55          LSRB
+D708: 4E          XCLRA
+D709: 4E          XCLRA
+D70A: 49          ROLA
+D70B: 4E          XCLRA
+D70C: 47          ASRA
+D70D: FF 07 08    STU    $0708
+D710: 52          XNCB
+D711: 41          NEGA
+D712: 4D          TSTA
+D713: 37 20       PULU   Y
+D715: 45          LSRA
+D716: 52          XNCB
+D717: 52          XNCB
+D718: 4F          CLRA
+D719: 52          XNCB
+D71A: FF CC 01    STU    $CC01
+D71D: 73 FD E0    COM    $FDE0
+D720: 00 BE       NEG    <$BE
+D722: D7 9E       STB    <$9E
+D724: A6 84       LDA    ,X
+D726: B7 08 00    STA    $0800
+D729: BE FF F0    LDX    $FFF0
+D72C: A6 84       LDA    ,X
+D72E: BB 08 00    ADDA   $0800
+D731: B7 08 00    STA    $0800
+D734: CC 08 05    LDD    #$0805
+D737: FD 08 01    STD    $0801
+D73A: CC 08 25    LDD    #$0825
+D73D: FD 08 03    STD    $0803
+D740: C6 01       LDB    #$01
+D742: 10 8E 08 05 LDY    #$0805
+D746: BE D7 9E    LDX    $D79E
+D749: 8D 3F       BSR    $D78A
+D74B: C6 03       LDB    #$03
+D74D: 10 8E 08 25 LDY    #$0825
+D751: BE D7 9E    LDX    $D79E
+D754: 8D 34       BSR    $D78A
+D756: C6 01       LDB    #$01
+D758: 10 8E 08 13 LDY    #$0813
+D75C: BE FF F0    LDX    $FFF0
+D75F: 8D 29       BSR    $D78A
+D761: C6 03       LDB    #$03
+D763: 10 8E 08 33 LDY    #$0833
+D767: BE FF F0    LDX    $FFF0
+D76A: 8D 1E       BSR    $D78A
+D76C: BE FF EE    LDX    $FFEE
+D76F: 10 8E 08 45 LDY    #$0845
+D773: C6 12       LDB    #$12
+D775: A6 80       LDA    ,X+
+D777: A7 A0       STA    ,Y+
+D779: 5A          DECB
+D77A: 26 F9       BNE    $D775
+D77C: 10 8E 08 57 LDY    #$0857
+D780: 86 FF       LDA    #$FF
+D782: C6 0C       LDB    #$0C
+D784: A7 A0       STA    ,Y+
+D786: 5A          DECB
+D787: 26 FB       BNE    $D784
+D789: 39          RTS
+D78A: A6 84       LDA    ,X
+D78C: 97 58       STA    <$58
+D78E: 3A          ABX
+D78F: AE 84       LDX    ,X
+D791: 0D 58       TST    <$58
+D793: 27 08       BEQ    $D79D
+D795: EC 81       LDD    ,X++
+D797: ED A1       STD    ,Y++
+D799: 0A 58       DEC    <$58
+D79B: 20 F4       BRA    $D791
+D79D: 39          RTS
+D79E: D7 A0       STB    <$A0
+D7A0: 07 D7       ASR    <$D7
+D7A2: A5 D7       BITA   [E,U]
+D7A4: B3 D8 1F    SUBD   $D81F
+D7A7: D8 1F       EORB   <$1F
+D7A9: D8 25       EORB   <$25
+D7AB: D8 25       EORB   <$25
+D7AD: D8 2B       EORB   <$2B
+D7AF: D8 33       EORB   <$33
+D7B1: D8 38       EORB   <$38
+D7B3: D7 C1       STB    <$C1
+D7B5: D7 C5       STB    <$C5
+D7B7: D7 C1       STB    <$C1
+D7B9: D7 C5       STB    <$C5
+D7BB: D7 C9       STB    <$C9
+D7BD: D7 CD       STB    <$CD
+D7BF: D7 D1       STB    <$D1
+D7C1: 09 01       ROL    <$01
+D7C3: D7 D5       STB    <$D5
+D7C5: 09 01       ROL    <$01
+D7C7: D7 E7       STB    <$E7
+D7C9: 02 02       XNC    <$02
+D7CB: D8 1B       EORB   <$1B
+D7CD: 03 03       COM    <$03
+D7CF: D8 0F       EORB   <$0F
+D7D1: 02 02       XNC    <$02
+D7D3: D8 0B       EORB   <$0B
+D7D5: D8 45       EORB   <$45
+D7D7: D8 4D       EORB   <$4D
+D7D9: D8 55       EORB   <$55
+D7DB: D8 5D       EORB   <$5D
+D7DD: D8 65       EORB   <$65
+D7DF: D8 6D       EORB   <$6D
+D7E1: D8 75       EORB   <$75
+D7E3: D8 7D       EORB   <$7D
+D7E5: D8 85       EORB   <$85
+D7E7: D8 8D       EORB   <$8D
+D7E9: D8 97       EORB   <$97
+D7EB: D8 A1       EORB   <$A1
+D7ED: D8 AB       EORB   <$AB
+D7EF: D8 B5       EORB   <$B5
+D7F1: D8 BF       EORB   <$BF
+D7F3: D8 C9       EORB   <$C9
+D7F5: D8 D3       EORB   <$D3
+D7F7: D8 DD       EORB   <$DD
+D7F9: D8 E7       EORB   <$E7
+D7FB: D8 E9       EORB   <$E9
+D7FD: D8 EB       EORB   <$EB
+D7FF: D8 ED       EORB   <$ED
+D801: D8 EF       EORB   <$EF
+D803: D8 F1       EORB   <$F1
+D805: D8 F3       EORB   <$F3
+D807: D8 F5       EORB   <$F5
+D809: D8 F7       EORB   <$F7
+D80B: D9 09       ADCB   <$09
+D80D: D9 05       ADCB   <$05
+D80F: D8 F9       EORB   <$F9
+D811: D8 FB       EORB   <$FB
+D813: D8 FD       EORB   <$FD
+D815: D8 FF       EORB   <$FF
+D817: D9 01       ADCB   <$01
+D819: D9 03       ADCB   <$03
+D81B: D9 13       ADCB   <$13
+D81D: D9 0D       ADCB   <$0D
+D81F: 43          COMA
+D820: 4F          CLRA
+D821: 49          ROLA
+D822: 4E          XCLRA
+D823: 31 FF 43 4F LEAY   [$434F]
+D827: 49          ROLA
+D828: 4E          XCLRA
+D829: 32 FF 41 54 LEAS   [$4154]
+D82D: 54          LSRB
+D82E: 52          XNCB
+D82F: 41          NEGA
+D830: 43          COMA
+D831: 54          LSRB
+D832: FF 54 59    STU    $5459
+D835: 50          NEGB
+D836: 45          LSRA
+D837: FF 46 4C    STU    $464C
+D83A: 49          ROLA
+D83B: 50          NEGB
+D83C: FF 33 44    STU    $3344
+D83F: 20 54       BRA    $D895
+D841: 45          LSRA
+D842: 53          COMB
+D843: 54          LSRB
+D844: FF 31 20    STU    $3120
+D847: 43          COMA
+D848: 4F          CLRA
+D849: 49          ROLA
+D84A: 4E          XCLRA
+D84B: 20 FF       BRA    $D84C
+D84D: 32 20       LEAS   $0,Y
+D84F: 43          COMA
+D850: 4F          CLRA
+D851: 49          ROLA
+D852: 4E          XCLRA
+D853: 53          COMB
+D854: FF 33 20    STU    $3320
+D857: 43          COMA
+D858: 4F          CLRA
+D859: 49          ROLA
+D85A: 4E          XCLRA
+D85B: 53          COMB
+D85C: FF 34 20    STU    $3420
+D85F: 43          COMA
+D860: 4F          CLRA
+D861: 49          ROLA
+D862: 4E          XCLRA
+D863: 53          COMB
+D864: FF 35 20    STU    $3520
+D867: 43          COMA
+D868: 4F          CLRA
+D869: 49          ROLA
+D86A: 4E          XCLRA
+D86B: 53          COMB
+D86C: FF 36 20    STU    $3620
+D86F: 43          COMA
+D870: 4F          CLRA
+D871: 49          ROLA
+D872: 4E          XCLRA
+D873: 53          COMB
+D874: FF 37 20    STU    $3720
+D877: 43          COMA
+D878: 4F          CLRA
+D879: 49          ROLA
+D87A: 4E          XCLRA
+D87B: 53          COMB
+D87C: FF 38 20    STU    $3820
+D87F: 43          COMA
+D880: 4F          CLRA
+D881: 49          ROLA
+D882: 4E          XCLRA
+D883: 53          COMB
+D884: FF 39 20    STU    $3920
+D887: 43          COMA
+D888: 4F          CLRA
+D889: 49          ROLA
+D88A: 4E          XCLRA
+D88B: 53          COMB
+D88C: FF 31 20    STU    $3120
+D88F: 43          COMA
+D890: 52          XNCB
+D891: 45          LSRA
+D892: 44          LSRA
+D893: 49          ROLA
+D894: 54          LSRB
+D895: 20 FF       BRA    $D896
+D897: 32 20       LEAS   $0,Y
+D899: 43          COMA
+D89A: 52          XNCB
+D89B: 45          LSRA
+D89C: 44          LSRA
+D89D: 49          ROLA
+D89E: 54          LSRB
+D89F: 53          COMB
+D8A0: FF 33 20    STU    $3320
+D8A3: 43          COMA
+D8A4: 52          XNCB
+D8A5: 45          LSRA
+D8A6: 44          LSRA
+D8A7: 49          ROLA
+D8A8: 54          LSRB
+D8A9: 53          COMB
+D8AA: FF 34 20    STU    $3420
+D8AD: 43          COMA
+D8AE: 52          XNCB
+D8AF: 45          LSRA
+D8B0: 44          LSRA
+D8B1: 49          ROLA
+D8B2: 54          LSRB
+D8B3: 53          COMB
+D8B4: FF 35 20    STU    $3520
+D8B7: 43          COMA
+D8B8: 52          XNCB
+D8B9: 45          LSRA
+D8BA: 44          LSRA
+D8BB: 49          ROLA
+D8BC: 54          LSRB
+D8BD: 53          COMB
+D8BE: FF 36 20    STU    $3620
+D8C1: 43          COMA
+D8C2: 52          XNCB
+D8C3: 45          LSRA
+D8C4: 44          LSRA
+D8C5: 49          ROLA
+D8C6: 54          LSRB
+D8C7: 53          COMB
+D8C8: FF 37 20    STU    $3720
+D8CB: 43          COMA
+D8CC: 52          XNCB
+D8CD: 45          LSRA
+D8CE: 44          LSRA
+D8CF: 49          ROLA
+D8D0: 54          LSRB
+D8D1: 53          COMB
+D8D2: FF 38 20    STU    $3820
+D8D5: 43          COMA
+D8D6: 52          XNCB
+D8D7: 45          LSRA
+D8D8: 44          LSRA
+D8D9: 49          ROLA
+D8DA: 54          LSRB
+D8DB: 53          COMB
+D8DC: FF 39 20    STU    $3920
+D8DF: 43          COMA
+D8E0: 52          XNCB
+D8E1: 45          LSRA
+D8E2: 44          LSRA
+D8E3: 49          ROLA
+D8E4: 54          LSRB
+D8E5: 53          COMB
+D8E6: FF 31 FF    STU    $31FF
+D8E9: 32 FF 33 FF LEAS   [$33FF]
+D8ED: 34 FF       PSHS   PC,U,Y,X,DP,D,CC
+D8EF: 35 FF       PULS   CC,D,DP,X,Y,U,PC
+D8F1: 36 FF       PSHU   PC,S,Y,X,DP,D,CC
+D8F3: 37 FF       PULU   CC,D,DP,X,Y,S,PC
+D8F5: 38 FF       XANDCC #$FF
+D8F7: 39          RTS
+D8F8: FF 41 FF    STU    $41FF
+D8FB: 42          XNCA
+D8FC: FF 43 FF    STU    $43FF
+D8FF: 44          LSRA
+D900: FF 45 FF    STU    $45FF
+D903: 46          RORA
+D904: FF 4F 4E    STU    $4F4E
+D907: 20 FF       BRA    $D908
+D909: 4F          CLRA
+D90A: 46          RORA
+D90B: 46          RORA
+D90C: FF 53 4F    STU    $534F
+D90F: 55          LSRB
+D910: 4E          XCLRA
+D911: 44          LSRA
+D912: FF 4F 46    STU    $4F46
+D915: 46          RORA
+D916: 20 20       BRA    $D938
+D918: FF 0D 34    STU    $0D34
+D91B: 26 38       BNE    $D955
+D91D: 0C 34       INC    <$34
+D91F: 17 F7 F2    LBSR   $D114
+D922: CC 01 79    LDD    #$0179
+D925: 8E 41 00    LDX    #$4100
+D928: 1F 13       TFR    X,U
+D92A: FD E4 00    STD    $E400
+D92D: 34 06       PSHS   D
+D92F: 8D 34       BSR    $D965
+D931: 35 06       PULS   D
+D933: C1 7B       CMPB   #$7B
+D935: 27 03       BEQ    $D93A
+D937: 5C          INCB
+D938: 20 F0       BRA    $D92A
+D93A: 8E 55 B0    LDX    #$55B0
+D93D: 1F 13       TFR    X,U
+D93F: 8D 41       BSR    $D982
+D941: 8E 70 10    LDX    #$7010
+D944: 4F          CLRA
+D945: C6 04       LDB    #$04
+D947: A7 80       STA    ,X+
+D949: 5A          DECB
+D94A: 26 FB       BNE    $D947
+D94C: 8E 70 18    LDX    #$7018
+D94F: 30 04       LEAX   $4,X
+D951: 86 02       LDA    #$02
+D953: A7 84       STA    ,X
+D955: 96 2D       LDA    <$2D
+D957: 27 0B       BEQ    $D964
+D959: 08 86       ASL    <$86
+D95B: 2A 04       BPL    $D961
+D95D: 86 01       LDA    #$01
+D95F: 97 86       STA    <$86
+D961: 17 FA 44    LBSR   $D3A8
+D964: 39          RTS
+D965: 10 8E 00 06 LDY    #$0006
+D969: B6 08 53    LDA    $0853
+D96C: C6 60       LDB    #$60
+D96E: 30 04       LEAX   $4,X
+D970: ED 81       STD    ,X++
+D972: 5C          INCB
+D973: C1 80       CMPB   #$80
+D975: 26 F9       BNE    $D970
+D977: 33 C9 00 80 LEAU   $0080,U
+D97B: 1F 31       TFR    U,X
+D97D: 31 3F       LEAY   -$1,Y
+D97F: 26 E8       BNE    $D969
+D981: 39          RTS
+D982: 10 8E 00 06 LDY    #$0006
+D986: B6 08 53    LDA    $0853
+D989: C6 60       LDB    #$60
+D98B: 30 04       LEAX   $4,X
+D98D: ED 81       STD    ,X++
+D98F: 5C          INCB
+D990: C1 80       CMPB   #$80
+D992: 26 F9       BNE    $D98D
+D994: 33 C8 48    LEAU   $48,U
+D997: 1F 31       TFR    U,X
+D999: 31 3F       LEAY   -$1,Y
+D99B: 26 E9       BNE    $D986
+D99D: 39          RTS
+D99E: 1A FF       ORCC   #$FF
+D9A0: 5F          CLRB
+D9A1: 1F 9B       TFR    B,DP
+D9A3: CC 01 73    LDD    #$0173
+D9A6: FD E0 00    STD    $E000
+D9A9: B7 F2 00    STA    $F200
+D9AC: 96 00       LDA    <$00
+D9AE: 81 A6       CMPA   #$A6
+D9B0: 10 27 00 F8 LBEQ   $DAAC
+D9B4: 81 90       CMPA   #$90
+D9B6: 27 02       BEQ    $D9BA
+D9B8: 20 E9       BRA    $D9A3
+D9BA: 0F 00       CLR    <$00
+D9BC: CC 01 73    LDD    #$0173
+D9BF: FD EA 00    STD    $EA00
+D9C2: CC 01 78    LDD    #$0178
+D9C5: FD E6 00    STD    $E600
+D9C8: 5C          INCB
+D9C9: FD E4 00    STD    $E400
+D9CC: 5C          INCB
+D9CD: FD E2 00    STD    $E200
+D9D0: 5C          INCB
+D9D1: FD E0 00    STD    $E000
+D9D4: 8E 00 00    LDX    #$0000
+D9D7: A6 84       LDA    ,X
+D9D9: 10 26 00 B8 LBNE   $DA95
+D9DD: C6 FF       LDB    #$FF
+D9DF: B7 F2 00    STA    $F200
+D9E2: 58          ASLB
+D9E3: 49          ROLA
+D9E4: A7 84       STA    ,X
+D9E6: 27 08       BEQ    $D9F0
+D9E8: A1 84       CMPA   ,X
+D9EA: 10 26 00 A7 LBNE   $DA95
+D9EE: 20 F2       BRA    $D9E2
+D9F0: 6A 84       DEC    ,X
+D9F2: 30 01       LEAX   $1,X
+D9F4: 8C 80 00    CMPX   #$8000
+D9F7: 26 DE       BNE    $D9D7
+D9F9: CC 01 7E    LDD    #$017E
+D9FC: FD E0 00    STD    $E000
+D9FF: 8E 00 00    LDX    #$0000
+DA02: A6 84       LDA    ,X
+DA04: 10 26 00 95 LBNE   $DA9D
+DA08: C6 FF       LDB    #$FF
+DA0A: B7 F2 00    STA    $F200
+DA0D: 58          ASLB
+DA0E: 49          ROLA
+DA0F: A7 84       STA    ,X
+DA11: 27 08       BEQ    $DA1B
+DA13: A1 84       CMPA   ,X
+DA15: 10 26 00 84 LBNE   $DA9D
+DA19: 20 F2       BRA    $DA0D
+DA1B: 6A 84       DEC    ,X
+DA1D: 30 01       LEAX   $1,X
+DA1F: 8C 08 00    CMPX   #$0800
+DA22: 26 DE       BNE    $DA02
+DA24: CC 01 7E    LDD    #$017E
+DA27: FD E0 00    STD    $E000
+DA2A: 8E 08 00    LDX    #$0800
+DA2D: A6 84       LDA    ,X
+DA2F: 26 68       BNE    $DA99
+DA31: C6 FF       LDB    #$FF
+DA33: B7 F2 00    STA    $F200
+DA36: 58          ASLB
+DA37: 49          ROLA
+DA38: A7 84       STA    ,X
+DA3A: 27 06       BEQ    $DA42
+DA3C: A1 84       CMPA   ,X
+DA3E: 26 59       BNE    $DA99
+DA40: 20 F4       BRA    $DA36
+DA42: 6A 84       DEC    ,X
+DA44: 30 01       LEAX   $1,X
+DA46: 1F 10       TFR    X,D
+DA48: C4 0F       ANDB   #$0F
+DA4A: C1 0A       CMPB   #$0A
+DA4C: 26 DF       BNE    $DA2D
+DA4E: 30 06       LEAX   $6,X
+DA50: 8C 10 00    CMPX   #$1000
+DA53: 26 D8       BNE    $DA2D
+DA55: CC 01 80    LDD    #$0180
+DA58: FD E0 00    STD    $E000
+DA5B: 5C          INCB
+DA5C: FD E2 00    STD    $E200
+DA5F: 5C          INCB
+DA60: FD E4 00    STD    $E400
+DA63: 5C          INCB
+DA64: FD E6 00    STD    $E600
+DA67: 8E 00 00    LDX    #$0000
+DA6A: A6 84       LDA    ,X
+DA6C: 26 33       BNE    $DAA1
+DA6E: C6 FF       LDB    #$FF
+DA70: B7 F2 00    STA    $F200
+DA73: 58          ASLB
+DA74: 49          ROLA
+DA75: A7 84       STA    ,X
+DA77: 27 06       BEQ    $DA7F
+DA79: A1 84       CMPA   ,X
+DA7B: 26 24       BNE    $DAA1
+DA7D: 20 F4       BRA    $DA73
+DA7F: 6A 84       DEC    ,X
+DA81: 30 01       LEAX   $1,X
+DA83: 8C 80 00    CMPX   #$8000
+DA86: 26 E2       BNE    $DA6A
+DA88: CC 01 73    LDD    #$0173
+DA8B: FD E0 00    STD    $E000
+DA8E: 86 A0       LDA    #$A0
+DA90: 97 00       STA    <$00
+DA92: 16 FF 23    LBRA   $D9B8
+DA95: 86 0A       LDA    #$0A
+DA97: 20 0A       BRA    $DAA3
+DA99: 86 0B       LDA    #$0B
+DA9B: 20 06       BRA    $DAA3
+DA9D: 86 0C       LDA    #$0C
+DA9F: 20 02       BRA    $DAA3
+DAA1: 86 0D       LDA    #$0D
+DAA3: B7 A0 00    STA    $A000
+DAA6: BF A0 01    STX    $A001
+DAA9: 16 FF 0C    LBRA   $D9B8
+DAAC: FC FF EC    LDD    $FFEC
+DAAF: 1F 05       TFR    D,PC
+DAB1: CC 01 73    LDD    #$0173
+DAB4: FD E0 00    STD    $E000
+DAB7: CC 01 7C    LDD    #$017C
+DABA: FD E2 00    STD    $E200
+DABD: 86 4B       LDA    #$4B
+DABF: B7 20 04    STA    $2004
+DAC2: B6 20 04    LDA    $2004
+DAC5: 84 37       ANDA   #$37
+DAC7: 81 12       CMPA   #$12
+DAC9: 10 26 00 2B LBNE   $DAF8
+DACD: 8E DB 2A    LDX    #$DB2A
+DAD0: 86 0A       LDA    #$0A
+DAD2: 10 AE 81    LDY    ,X++
+DAD5: 10 BF 20 00 STY    $2000
+DAD9: 10 AE 81    LDY    ,X++
+DADC: 10 BF 20 02 STY    $2002
+DAE0: 10 BE 20 00 LDY    $2000
+DAE4: 10 AC 81    CMPY   ,X++
+DAE7: 26 14       BNE    $DAFD
+DAE9: 10 BE 20 02 LDY    $2002
+DAED: 10 AC 81    CMPY   ,X++
+DAF0: 26 0B       BNE    $DAFD
+DAF2: 4A          DECA
+DAF3: 26 DD       BNE    $DAD2
+DAF5: 16 E5 2B    LBRA   $C023
+DAF8: 8E DB 07    LDX    #$DB07
+DAFB: 20 03       BRA    $DB00
+DAFD: 8E DB 17    LDX    #$DB17
+DB00: 1F 02       TFR    D,Y
+DB02: C6 01       LDB    #$01
+DB04: 16 F9 ED    LBRA   $D4F4
+DB07: 07 08       ASR    <$08
+DB09: 4B          XDECA
+DB0A: 45          LSRA
+DB0B: 59          ROLB
+DB0C: 20 4E       BRA    $DB5C
+DB0E: 4F          CLRA
+DB0F: 2E 20       BGT    $DB31
+DB11: 45          LSRA
+DB12: 52          XNCB
+DB13: 52          XNCB
+DB14: 4F          CLRA
+DB15: 52          XNCB
+DB16: FF 07 08    STU    $0708
+DB19: 4B          XDECA
+DB1A: 45          LSRA
+DB1B: 59          ROLB
+DB1C: 20 43       BRA    $DB61
+DB1E: 55          LSRB
+DB1F: 53          COMB
+DB20: 54          LSRB
+DB21: 4F          CLRA
+DB22: 4D          TSTA
+DB23: 20 45       BRA    $DB6A
+DB25: 52          XNCB
+DB26: 52          XNCB
+DB27: 4F          CLRA
+DB28: 52          XNCB
+DB29: FF 02 14    STU    $0214
+DB2C: 2C 78       BGE    $DBA6
+DB2E: 00 D4       NEG    <$D4
+DB30: 00 15       NEG    <$15
+DB32: 01 37       NEG    <$37
+DB34: B5 B9 00    BITA   $B900
+DB37: B6 00 95    LDA    >$0095
+DB3A: 00 00       NEG    <$00
+DB3C: 00 00       NEG    <$00
+DB3E: 00 00       NEG    <$00
+DB40: FF FF FF    STU    $FFFF
+DB43: FF 00 01    STU    >$0001
+DB46: 00 01       NEG    <$01
+DB48: 00 00       NEG    <$00
+DB4A: 7D 6F CC    TST    $6FCC
+DB4D: F5 4F 86    BITB   $4F86
+DB50: 00 01       NEG    <$01
+DB52: 00 01       NEG    <$01
+DB54: F2 C9 00    SBCB   $C900
+DB57: 00 F2       NEG    <$F2
+DB59: C9 00       ADCB   #$00
+DB5B: 02 08       XNC    <$08
+DB5D: 67 00       ASR    $0,X
+DB5F: 01 04       NEG    <$04
+DB61: 33 00       LEAU   $0,X
+DB63: 04 22       LSR    <$22
+DB65: B8 00 00    EORA   >$0000
+DB68: 08 AE       ASL    <$AE
+DB6A: 00 2D       NEG    <$2D
+DB6C: 4E          XCLRA
+DB6D: 21 00       BRN    $DB6F
+DB6F: 15          XHCF
+DB70: 01 BC       NEG    <$BC
+DB72: 00 6A       NEG    <$6A
+DB74: 4C          INCA
+DB75: E4 00       ANDB   $0,X
+DB77: 4A          DECA
+DB78: 00 B9       NEG    <$B9
+DB7A: FF FF FF    STU    $FFFF
+DB7D: FF 00 00    STU    >$0000
+DB80: 00 01       NEG    <$01
+DB82: CC 01 7F    LDD    #$017F
+DB85: FD E2 00    STD    $E200
+DB88: 4F          CLRA
+DB89: C6 A6       LDB    #$A6
+DB8B: F7 20 01    STB    $2001
+DB8E: 8E 00 00    LDX    #$0000
+DB91: B7 F2 00    STA    $F200
+DB94: 30 01       LEAX   $1,X
+DB96: 26 F9       BNE    $DB91
+DB98: F7 F2 00    STB    $F200
+DB9B: F1 20 01    CMPB   $2001
+DB9E: 27 0D       BEQ    $DBAD
+DBA0: F1 20 02    CMPB   $2002
+DBA3: 26 F3       BNE    $DB98
+DBA5: B6 20 03    LDA    $2003
+DBA8: 26 03       BNE    $DBAD
+DBAA: 16 E4 CF    LBRA   $C07C
+DBAD: 7F F0 00    CLR    $F000
+DBB0: 8E DB C3    LDX    #$DBC3
+DBB3: 48          ASLA
+DBB4: 30 86       LEAX   A,X
+DBB6: EC 84       LDD    ,X
+DBB8: 1F 01       TFR    D,X
+DBBA: 10 BE 20 04 LDY    $2004
+DBBE: C6 01       LDB    #$01
+DBC0: 16 F9 31    LBRA   $D4F4
+DBC3: DB CF       ADDB   <$CF
+DBC5: DB E7       ADDB   <$E7
+DBC7: DB FA       ADDB   <$FA
+DBC9: DC 0D       LDD    <$0D
+DBCB: DC 20       LDD    <$20
+DBCD: DC 33       LDD    <$33
+DBCF: 07 08       ASR    <$08
+DBD1: 53          COMB
+DBD2: 4F          CLRA
+DBD3: 55          LSRB
+DBD4: 4E          XCLRA
+DBD5: 44          LSRA
+DBD6: 20 43       BRA    $DC1B
+DBD8: 50          NEGB
+DBD9: 55          LSRB
+DBDA: 20 4E       BRA    $DC2A
+DBDC: 4F          CLRA
+DBDD: 54          LSRB
+DBDE: 20 52       BRA    $DC32
+DBE0: 55          LSRB
+DBE1: 4E          XCLRA
+DBE2: 4E          XCLRA
+DBE3: 49          ROLA
+DBE4: 4E          XCLRA
+DBE5: 47          ASRA
+DBE6: FF 07 08    STU    $0708
+DBE9: 53          COMB
+DBEA: 4F          CLRA
+DBEB: 55          LSRB
+DBEC: 4E          XCLRA
+DBED: 44          LSRA
+DBEE: 20 52       BRA    $DC42
+DBF0: 41          NEGA
+DBF1: 4D          TSTA
+DBF2: 31 20       LEAY   $0,Y
+DBF4: 45          LSRA
+DBF5: 52          XNCB
+DBF6: 52          XNCB
+DBF7: 4F          CLRA
+DBF8: 52          XNCB
+DBF9: FF 07 08    STU    $0708
+DBFC: 53          COMB
+DBFD: 4F          CLRA
+DBFE: 55          LSRB
+DBFF: 4E          XCLRA
+DC00: 44          LSRA
+DC01: 20 52       BRA    $DC55
+DC03: 41          NEGA
+DC04: 4D          TSTA
+DC05: 32 20       LEAS   $0,Y
+DC07: 45          LSRA
+DC08: 52          XNCB
+DC09: 52          XNCB
+DC0A: 4F          CLRA
+DC0B: 52          XNCB
+DC0C: FF 07 08    STU    $0708
+DC0F: 53          COMB
+DC10: 4F          CLRA
+DC11: 55          LSRB
+DC12: 4E          XCLRA
+DC13: 44          LSRA
+DC14: 20 52       BRA    $DC68
+DC16: 41          NEGA
+DC17: 4D          TSTA
+DC18: 33 20       LEAU   $0,Y
+DC1A: 45          LSRA
+DC1B: 52          XNCB
+DC1C: 52          XNCB
+DC1D: 4F          CLRA
+DC1E: 52          XNCB
+DC1F: FF 07 08    STU    $0708
+DC22: 53          COMB
+DC23: 4F          CLRA
+DC24: 55          LSRB
+DC25: 4E          XCLRA
+DC26: 44          LSRA
+DC27: 20 52       BRA    $DC7B
+DC29: 4F          CLRA
+DC2A: 4D          TSTA
+DC2B: 31 20       LEAY   $0,Y
+DC2D: 45          LSRA
+DC2E: 52          XNCB
+DC2F: 52          XNCB
+DC30: 4F          CLRA
+DC31: 52          XNCB
+DC32: FF 07 08    STU    $0708
+DC35: 53          COMB
+DC36: 4F          CLRA
+DC37: 55          LSRB
+DC38: 4E          XCLRA
+DC39: 44          LSRA
+DC3A: 20 52       BRA    $DC8E
+DC3C: 4F          CLRA
+DC3D: 4D          TSTA
+DC3E: 32 20       LEAS   $0,Y
+DC40: 45          LSRA
+DC41: 52          XNCB
+DC42: 52          XNCB
+DC43: 4F          CLRA
+DC44: 52          XNCB
+DC45: FF 0F 96    STU    $0F96
+DC48: BE FF F0    LDX    $FFF0
+DC4B: 30 05       LEAX   $5,X
+DC4D: AE 84       LDX    ,X
+DC4F: 27 12       BEQ    $DC63
+DC51: A6 80       LDA    ,X+
+DC53: 4A          DECA
+DC54: 97 97       STA    <$97
+DC56: 9F 98       STX    <$98
+DC58: AE 84       LDX    ,X
+DC5A: E6 80       LDB    ,X+
+DC5C: 17 F6 F5    LBSR   $D354
+DC5F: 0C 96       INC    <$96
+DC61: 8D 01       BSR    $DC64
+DC63: 39          RTS
+DC64: 0D 96       TST    <$96
+DC66: 27 24       BEQ    $DC8C
+DC68: 17 F9 1A    LBSR   $D585
+DC6B: BE FF F0    LDX    $FFF0
+DC6E: 30 05       LEAX   $5,X
+DC70: AE 84       LDX    ,X
+DC72: 30 03       LEAX   $3,X
+DC74: 34 10       PSHS   X
+DC76: 8E 00 0C    LDX    #$000C
+DC79: D6 97       LDB    <$97
+DC7B: 3A          ABX
+DC7C: E6 84       LDB    ,X
+DC7E: 35 10       PULS   X
+DC80: 58          ASLB
+DC81: 3A          ABX
+DC82: AE 84       LDX    ,X
+DC84: E6 80       LDB    ,X+
+DC86: 17 F6 CB    LBSR   $D354
+DC89: 17 F9 0B    LBSR   $D597
+DC8C: 39          RTS
+DC8D: FF FF FF    STU    $FFFF
+DC90: FF FF FF    STU    $FFFF
+DC93: FF FF FF    STU    $FFFF
+DC96: FF FF FF    STU    $FFFF
+DC99: FF FF FF    STU    $FFFF
+DC9C: FF FF FF    STU    $FFFF
+DC9F: FF FF FF    STU    $FFFF
+DCA2: FF FF FF    STU    $FFFF
+DCA5: FF FF FF    STU    $FFFF
+DCA8: FF FF FF    STU    $FFFF
+DCAB: FF FF FF    STU    $FFFF
+DCAE: FF FF FF    STU    $FFFF
+DCB1: FF FF FF    STU    $FFFF
+DCB4: FF FF FF    STU    $FFFF
+DCB7: FF FF FF    STU    $FFFF
+DCBA: FF FF FF    STU    $FFFF
+DCBD: FF FF FF    STU    $FFFF
+DCC0: FF FF FF    STU    $FFFF
+DCC3: FF FF FF    STU    $FFFF
+DCC6: FF FF FF    STU    $FFFF
+DCC9: FF FF FF    STU    $FFFF
+DCCC: FF FF FF    STU    $FFFF
+DCCF: FF FF FF    STU    $FFFF
+DCD2: FF FF FF    STU    $FFFF
+DCD5: FF FF FF    STU    $FFFF
+DCD8: FF FF FF    STU    $FFFF
+DCDB: FF FF FF    STU    $FFFF
+DCDE: FF FF FF    STU    $FFFF
+DCE1: FF FF FF    STU    $FFFF
+DCE4: FF FF FF    STU    $FFFF
+DCE7: FF FF FF    STU    $FFFF
+DCEA: FF FF FF    STU    $FFFF
+DCED: FF FF FF    STU    $FFFF
+DCF0: FF FF FF    STU    $FFFF
+DCF3: FF FF FF    STU    $FFFF
+DCF6: FF FF FF    STU    $FFFF
+DCF9: FF FF FF    STU    $FFFF
+DCFC: FF FF FF    STU    $FFFF
+DCFF: FF FF FF    STU    $FFFF
+DD02: FF FF FF    STU    $FFFF
+DD05: FF FF FF    STU    $FFFF
+DD08: FF FF FF    STU    $FFFF
+DD0B: FF FF FF    STU    $FFFF
+DD0E: FF FF FF    STU    $FFFF
+DD11: FF FF FF    STU    $FFFF
+DD14: FF FF FF    STU    $FFFF
+DD17: FF FF FF    STU    $FFFF
+DD1A: FF FF FF    STU    $FFFF
+DD1D: FF FF FF    STU    $FFFF
+DD20: FF FF FF    STU    $FFFF
+DD23: FF FF FF    STU    $FFFF
+DD26: FF FF FF    STU    $FFFF
+DD29: FF FF FF    STU    $FFFF
+DD2C: FF FF FF    STU    $FFFF
+DD2F: FF FF FF    STU    $FFFF
+DD32: FF FF FF    STU    $FFFF
+DD35: FF FF FF    STU    $FFFF
+DD38: FF FF FF    STU    $FFFF
+DD3B: FF FF FF    STU    $FFFF
+DD3E: FF FF FF    STU    $FFFF
+DD41: FF FF FF    STU    $FFFF
+DD44: FF FF FF    STU    $FFFF
+DD47: FF FF FF    STU    $FFFF
+DD4A: FF FF FF    STU    $FFFF
+DD4D: FF FF FF    STU    $FFFF
+DD50: FF FF FF    STU    $FFFF
+DD53: FF FF FF    STU    $FFFF
+DD56: FF FF FF    STU    $FFFF
+DD59: FF FF FF    STU    $FFFF
+DD5C: FF FF FF    STU    $FFFF
+DD5F: FF FF FF    STU    $FFFF
+DD62: FF FF FF    STU    $FFFF
+DD65: FF FF FF    STU    $FFFF
+DD68: FF FF FF    STU    $FFFF
+DD6B: FF FF FF    STU    $FFFF
+DD6E: FF FF FF    STU    $FFFF
+DD71: FF FF FF    STU    $FFFF
+DD74: FF FF FF    STU    $FFFF
+DD77: FF FF FF    STU    $FFFF
+DD7A: FF FF FF    STU    $FFFF
+DD7D: FF FF FF    STU    $FFFF
+DD80: FF FF FF    STU    $FFFF
+DD83: FF FF FF    STU    $FFFF
+DD86: FF FF FF    STU    $FFFF
+DD89: FF FF FF    STU    $FFFF
+DD8C: FF FF FF    STU    $FFFF
+DD8F: FF FF FF    STU    $FFFF
+DD92: FF FF FF    STU    $FFFF
+DD95: FF FF FF    STU    $FFFF
+DD98: FF FF FF    STU    $FFFF
+DD9B: FF FF FF    STU    $FFFF
+DD9E: FF FF FF    STU    $FFFF
+DDA1: FF FF FF    STU    $FFFF
+DDA4: FF FF FF    STU    $FFFF
+DDA7: FF FF FF    STU    $FFFF
+DDAA: FF FF FF    STU    $FFFF
+DDAD: FF FF FF    STU    $FFFF
+DDB0: FF FF FF    STU    $FFFF
+DDB3: FF FF FF    STU    $FFFF
+DDB6: FF FF FF    STU    $FFFF
+DDB9: FF FF FF    STU    $FFFF
+DDBC: FF FF FF    STU    $FFFF
+DDBF: FF FF FF    STU    $FFFF
+DDC2: FF FF FF    STU    $FFFF
+DDC5: FF FF FF    STU    $FFFF
+DDC8: FF FF FF    STU    $FFFF
+DDCB: FF FF FF    STU    $FFFF
+DDCE: FF FF FF    STU    $FFFF
+DDD1: FF FF FF    STU    $FFFF
+DDD4: FF FF FF    STU    $FFFF
+DDD7: FF FF FF    STU    $FFFF
+DDDA: FF FF FF    STU    $FFFF
+DDDD: FF FF FF    STU    $FFFF
+DDE0: FF FF FF    STU    $FFFF
+DDE3: FF FF FF    STU    $FFFF
+DDE6: FF FF FF    STU    $FFFF
+DDE9: FF FF FF    STU    $FFFF
+DDEC: FF FF FF    STU    $FFFF
+DDEF: FF FF FF    STU    $FFFF
+DDF2: FF FF FF    STU    $FFFF
+DDF5: FF FF FF    STU    $FFFF
+DDF8: FF FF FF    STU    $FFFF
+DDFB: FF FF FF    STU    $FFFF
+DDFE: FF FF FF    STU    $FFFF
+DE01: FF FF FF    STU    $FFFF
+DE04: FF FF FF    STU    $FFFF
+DE07: FF FF FF    STU    $FFFF
+DE0A: FF FF FF    STU    $FFFF
+DE0D: FF FF FF    STU    $FFFF
+DE10: FF FF FF    STU    $FFFF
+DE13: FF FF FF    STU    $FFFF
+DE16: FF FF FF    STU    $FFFF
+DE19: FF FF FF    STU    $FFFF
+DE1C: FF FF FF    STU    $FFFF
+DE1F: FF FF FF    STU    $FFFF
+DE22: FF FF FF    STU    $FFFF
+DE25: FF FF FF    STU    $FFFF
+DE28: FF FF FF    STU    $FFFF
+DE2B: FF FF FF    STU    $FFFF
+DE2E: FF FF FF    STU    $FFFF
+DE31: FF FF FF    STU    $FFFF
+DE34: FF FF FF    STU    $FFFF
+DE37: FF FF FF    STU    $FFFF
+DE3A: FF FF FF    STU    $FFFF
+DE3D: FF FF FF    STU    $FFFF
+DE40: FF FF FF    STU    $FFFF
+DE43: FF FF FF    STU    $FFFF
+DE46: FF FF FF    STU    $FFFF
+DE49: FF FF FF    STU    $FFFF
+DE4C: FF FF FF    STU    $FFFF
+DE4F: FF FF FF    STU    $FFFF
+DE52: FF FF FF    STU    $FFFF
+DE55: FF FF FF    STU    $FFFF
+DE58: FF FF FF    STU    $FFFF
+DE5B: FF FF FF    STU    $FFFF
+DE5E: FF FF FF    STU    $FFFF
+DE61: FF FF FF    STU    $FFFF
+DE64: FF FF FF    STU    $FFFF
+DE67: FF FF FF    STU    $FFFF
+DE6A: FF FF FF    STU    $FFFF
+DE6D: FF FF FF    STU    $FFFF
+DE70: FF FF FF    STU    $FFFF
+DE73: FF FF FF    STU    $FFFF
+DE76: FF FF FF    STU    $FFFF
+DE79: FF FF FF    STU    $FFFF
+DE7C: FF FF FF    STU    $FFFF
+DE7F: FF FF FF    STU    $FFFF
+DE82: FF FF FF    STU    $FFFF
+DE85: FF FF FF    STU    $FFFF
+DE88: FF FF FF    STU    $FFFF
+DE8B: FF FF FF    STU    $FFFF
+DE8E: FF FF FF    STU    $FFFF
+DE91: FF FF FF    STU    $FFFF
+DE94: FF FF FF    STU    $FFFF
+DE97: FF FF FF    STU    $FFFF
+DE9A: FF FF FF    STU    $FFFF
+DE9D: FF FF FF    STU    $FFFF
+DEA0: FF FF FF    STU    $FFFF
+DEA3: FF FF FF    STU    $FFFF
+DEA6: FF FF FF    STU    $FFFF
+DEA9: FF FF FF    STU    $FFFF
+DEAC: FF FF FF    STU    $FFFF
+DEAF: FF FF FF    STU    $FFFF
+DEB2: FF FF FF    STU    $FFFF
+DEB5: FF FF FF    STU    $FFFF
+DEB8: FF FF FF    STU    $FFFF
+DEBB: FF FF FF    STU    $FFFF
+DEBE: FF FF FF    STU    $FFFF
+DEC1: FF FF FF    STU    $FFFF
+DEC4: FF FF FF    STU    $FFFF
+DEC7: FF FF FF    STU    $FFFF
+DECA: FF FF FF    STU    $FFFF
+DECD: FF FF FF    STU    $FFFF
+DED0: FF FF FF    STU    $FFFF
+DED3: FF FF FF    STU    $FFFF
+DED6: FF FF FF    STU    $FFFF
+DED9: FF FF FF    STU    $FFFF
+DEDC: FF FF FF    STU    $FFFF
+DEDF: FF FF FF    STU    $FFFF
+DEE2: FF FF FF    STU    $FFFF
+DEE5: FF FF FF    STU    $FFFF
+DEE8: FF FF FF    STU    $FFFF
+DEEB: FF FF FF    STU    $FFFF
+DEEE: FF FF FF    STU    $FFFF
+DEF1: FF FF FF    STU    $FFFF
+DEF4: FF FF FF    STU    $FFFF
+DEF7: FF FF FF    STU    $FFFF
+DEFA: FF FF FF    STU    $FFFF
+DEFD: FF FF FF    STU    $FFFF
+DF00: FF FF FF    STU    $FFFF
+DF03: FF FF FF    STU    $FFFF
+DF06: FF FF FF    STU    $FFFF
+DF09: FF FF FF    STU    $FFFF
+DF0C: FF FF FF    STU    $FFFF
+DF0F: FF FF FF    STU    $FFFF
+DF12: FF FF FF    STU    $FFFF
+DF15: FF FF FF    STU    $FFFF
+DF18: FF FF FF    STU    $FFFF
+DF1B: FF FF FF    STU    $FFFF
+DF1E: FF FF FF    STU    $FFFF
+DF21: FF FF FF    STU    $FFFF
+DF24: FF FF FF    STU    $FFFF
+DF27: FF FF FF    STU    $FFFF
+DF2A: FF FF FF    STU    $FFFF
+DF2D: FF FF FF    STU    $FFFF
+DF30: FF FF FF    STU    $FFFF
+DF33: FF FF FF    STU    $FFFF
+DF36: FF FF FF    STU    $FFFF
+DF39: FF FF FF    STU    $FFFF
+DF3C: FF FF FF    STU    $FFFF
+DF3F: FF FF FF    STU    $FFFF
+DF42: FF FF FF    STU    $FFFF
+DF45: FF FF FF    STU    $FFFF
+DF48: FF FF FF    STU    $FFFF
+DF4B: FF FF FF    STU    $FFFF
+DF4E: FF FF FF    STU    $FFFF
+DF51: FF FF FF    STU    $FFFF
+DF54: FF FF FF    STU    $FFFF
+DF57: FF FF FF    STU    $FFFF
+DF5A: FF FF FF    STU    $FFFF
+DF5D: FF FF FF    STU    $FFFF
+DF60: FF FF FF    STU    $FFFF
+DF63: FF FF FF    STU    $FFFF
+DF66: FF FF FF    STU    $FFFF
+DF69: FF FF FF    STU    $FFFF
+DF6C: FF FF FF    STU    $FFFF
+DF6F: FF FF FF    STU    $FFFF
+DF72: FF FF FF    STU    $FFFF
+DF75: FF FF FF    STU    $FFFF
+DF78: FF FF FF    STU    $FFFF
+DF7B: FF FF FF    STU    $FFFF
+DF7E: FF FF FF    STU    $FFFF
+DF81: FF FF FF    STU    $FFFF
+DF84: FF FF FF    STU    $FFFF
+DF87: FF FF FF    STU    $FFFF
+DF8A: FF FF FF    STU    $FFFF
+DF8D: FF FF FF    STU    $FFFF
+DF90: FF FF FF    STU    $FFFF
+DF93: FF FF FF    STU    $FFFF
+DF96: FF FF FF    STU    $FFFF
+DF99: FF FF FF    STU    $FFFF
+DF9C: FF FF FF    STU    $FFFF
+DF9F: FF FF FF    STU    $FFFF
+DFA2: FF FF FF    STU    $FFFF
+DFA5: FF FF FF    STU    $FFFF
+DFA8: FF FF FF    STU    $FFFF
+DFAB: FF FF FF    STU    $FFFF
+DFAE: FF FF FF    STU    $FFFF
+DFB1: FF FF FF    STU    $FFFF
+DFB4: FF FF FF    STU    $FFFF
+DFB7: FF FF FF    STU    $FFFF
+DFBA: FF FF FF    STU    $FFFF
+DFBD: FF FF FF    STU    $FFFF
+DFC0: FF FF FF    STU    $FFFF
+DFC3: FF FF FF    STU    $FFFF
+DFC6: FF FF FF    STU    $FFFF
+DFC9: FF FF FF    STU    $FFFF
+DFCC: FF FF FF    STU    $FFFF
+DFCF: FF FF FF    STU    $FFFF
+DFD2: FF FF FF    STU    $FFFF
+DFD5: FF FF FF    STU    $FFFF
+DFD8: FF FF FF    STU    $FFFF
+DFDB: FF FF FF    STU    $FFFF
+DFDE: FF FF FF    STU    $FFFF
+DFE1: FF FF FF    STU    $FFFF
+DFE4: FF FF FF    STU    $FFFF
+DFE7: FF FF FF    STU    $FFFF
+DFEA: FF FF FF    STU    $FFFF
+DFED: FF FF FF    STU    $FFFF
+DFF0: FF FF FF    STU    $FFFF
+DFF3: FF FF FF    STU    $FFFF
+DFF6: FF FF FF    STU    $FFFF
+DFF9: FF FF FF    STU    $FFFF
+DFFC: FF FF FF    STU    $FFFF
+DFFF: FF FF FF    STU    $FFFF

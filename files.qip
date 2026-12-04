@@ -1,0 +1,55 @@
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/chip_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_pool_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-NamcoSystem1.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/namcosystem1_dispatcher.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/testcard/testcard_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/rom_rows.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/rom_cache.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dispatcher/rom_l2.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/namcos1/namcos1_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/namcos86/namcos86_63701x.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/boards/namcos86/namcos86_board.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6809sv/m6809sv_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6809sv/m6809sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6800.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6801.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_seq_6301.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_mcu.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/m6800sv/m6800sv.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_c116/namco_c116.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_c123/namco_c123.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namcos1_sprite/namcos1_sprite.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_cus4xtmap/namco_cus4xtmap.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_cus30/namco_cus30.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_c117/namco_c117.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/namco_s1_key/namco_s1_key.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_tables.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_rate.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_eg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_op.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/fmsv/fmsv_fp.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_tables.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_lfo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_pg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/rodimus/ym2151sv/ym2151sv_fleet.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/artwork.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/art_resample.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/png_decode.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/art/inflate.sv
+
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/pause.v
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/nvram.v
+set_global_assignment -name VERILOG_FILE rtl/mister_custom/hiscore.v
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/mister_custom/controllers.sv
+
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/dpram_dc.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/ddr_rom.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram_rom/ddr_arb.sv

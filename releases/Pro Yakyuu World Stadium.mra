@@ -1,0 +1,119 @@
+<misterromdescription>
+    <name>Pro Yakyuu World Stadium</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Pro Yakyuu World Stadium</series>
+    <year>1988</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>ws</setname>
+    <parent>ws</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="ws.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">07</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="d1897b9b" name="ws_chr-8.bin"/>
+        <part crc="45a87810" name="ws1_snd0.bin"/>
+        <part crc="31bf74c1" name="ws1_snd1.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="f6949199" name="ws1_voi0.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="210e2af9" name="ws_voi-1.bin"/>
+        <part repeat="0x140000">00</part>
+        <part crc="3e3e96b4" name="ws_chr-0.bin"/>
+        <part crc="897dfbc1" name="ws_chr-1.bin"/>
+        <part crc="e142527c" name="ws_chr-2.bin"/>
+        <part crc="907d4dc8" name="ws_chr-3.bin"/>
+        <part crc="afb11e17" name="ws_chr-4.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="a16a17c2" name="ws_chr-6.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="12dc83a6" name="ws_obj-0.bin"/>
+        <part crc="68290a46" name="ws_obj-1.bin"/>
+        <part crc="cd5ba55d" name="ws_obj-2.bin"/>
+        <part crc="f2ed5309" name="ws1_obj3.bin"/>
+        <part repeat="0x90000">00</part>
+        <part crc="b0234298" name="ws1_prg0.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="dfd72bed" name="ws1_prg1.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="bb09fa9b" name="ws1_prg2.bin"/>
+        <part repeat="0x270000">00</part>
+        <part crc="28712eba" name="ws1_prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 01 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2048"></nvram>
+
+    <remark>Pro Yakyuu World Stadium (Japan) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

@@ -1,0 +1,118 @@
+<misterromdescription>
+    <name>Pro Tennis World Court</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Pro Tennis World Court</series>
+    <year>1988</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>wldcourt</setname>
+    <parent>wldcourt</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Draw Debug Lines (step1of6)" bits="1" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Draw Debug Lines (step2of6)" bits="2" ids="No (off),Yes (on)" values="1,0"/>
+        <dip name="Draw Debug Lines (step3of6)" bits="3" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Draw Debug Lines (step4of6)" bits="4" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Draw Debug Lines (step5of6)" bits="5" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Draw Debug Lines (step6of6)" bits="6" ids="No (off),Yes (on)" values="1,0"/>
+        <dip name="Freeze" bits="7" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="wldcourt.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">35</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="23e1c399" name="wc1_chr8.bin"/>
+        <part crc="17a6505d" name="wc1_snd0.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="b57919f7" name="wc1_voi0.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="97974b4b" name="wc1_voi1.bin"/>
+        <part repeat="0x140000">00</part>
+        <part crc="9fb07b9b" name="wc1_chr0.bin"/>
+        <part crc="01bfbf60" name="wc1_chr1.bin"/>
+        <part crc="7e8acf45" name="wc1_chr2.bin"/>
+        <part crc="924e9c81" name="wc1_chr3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="70d562f8" name="wc1_obj0.bin"/>
+        <part crc="ba8b034a" name="wc1_obj1.bin"/>
+        <part crc="c2bd5f0f" name="wc1_obj2.bin"/>
+        <part crc="1aa2dbc8" name="wc1_obj3.bin"/>
+        <part repeat="0x390000">00</part>
+        <part crc="e9216b9e" name="wc1_prg6.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="8a7c6cac" name="wc1_prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 01 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2048"></nvram>
+
+    <remark>Pro Tennis World Court (Japan) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

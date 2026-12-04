@@ -1,0 +1,230 @@
+<misterromdescription>
+    <name>Dragon Spirit (Old Version (DS1))</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Dragon Spirit</series>
+    <year>1987</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>dspirit1</setname>
+    <parent>dspirit</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Open 3rd Life (step1of7)" bits="1" ids="No (off),Yes (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step2of7)" bits="2" ids="No (off),Yes (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step3of7)" bits="3" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step4of7)" bits="4" ids="No (off),Yes (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step5of7)" bits="5" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step6of7)" bits="6" ids="Yes (off),No (on)" values="1,0"/>
+        <dip name="Open 3rd Life (step7of7)" bits="7" ids="No (off),Yes (on)" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="dspirit1.zip|dspirit.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">36</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="946eb242" name="ds_chr-8.bin"/>
+        <part crc="27100065" name="ds1_s0.bin"/>
+        <part crc="b398645f" name="ds1_s1.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="313b3508" name="ds1_v0.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="54790d4e" name="ds_voi-1.bin"/>
+        <part crc="05298534" name="ds_voi-2.bin"/>
+        <part crc="13e84c7e" name="ds_voi-3.bin"/>
+        <part crc="34fbb8cd" name="ds_voi-4.bin"/>
+        <part repeat="0xE0000">00</part>
+        <part crc="7bf28ac3" name="ds_chr-0.bin"/>
+        <part crc="03582fea" name="ds_chr-1.bin"/>
+        <part crc="5e05f4f9" name="ds_chr-2.bin"/>
+        <part crc="dc540791" name="ds_chr-3.bin"/>
+        <part crc="ffd1f35c" name="ds_chr-4.bin"/>
+        <part crc="8472e0a3" name="ds_chr-5.bin"/>
+        <part crc="a799665a" name="ds_chr-6.bin"/>
+        <part crc="a51724af" name="ds_chr-7.bin"/>
+        <part crc="03ec3076" name="ds_obj-0.bin"/>
+        <part crc="e67a8fa4" name="ds_obj-1.bin"/>
+        <part crc="061cd763" name="ds_obj-2.bin"/>
+        <part crc="63225a09" name="ds_obj-3.bin"/>
+        <part crc="a6246fcb" name="ds1_o4.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="b22a2856" name="ds1_p0.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="f7e3298a" name="ds1_p1.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="3c9b0100" name="ds1_p2.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="c6e5954b" name="ds1_p3.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="f3307870" name="ds1_p4.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="9a3a1028" name="ds1_p5.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="a82737b4" name="ds1_p6.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="f4c0d75e" name="ds1_p7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            07 F9 E0 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 00 92 00 32 00 01
+            00 30 00 D0 00 03 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2101"></nvram>
+
+    <!-- Index 5: Artwork -->
+    <rom index="5" md5="none" zip="/mame-artwork/dspirit.zip">
+        <part>
+            41 57 04 00 07 00 20 01 E0 00 02 00 00 00 00 00 C4 03 1E 02 22 01 0E 00 80 01 00 02 00 16 02 00
+            EA 02 30 02 B4 00 16 00 80 01 00 02 02 1D 02 00 68 04 7A 02 74 01 3C 00 80 01 00 02 04 1D 02 00
+            68 04 7A 02 74 01 3C 00 80 01 00 02 06 1D 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            04 00 08 FF 00 00 FF FF C4 03 1E 02 00 00 00 00 02 01 0A FF 00 00 FF FF C4 03 1E 02 00 00 00 00
+            04 02 08 FF 00 00 FF FF E9 02 2F 02 00 00 00 00 02 03 0A FF 00 00 FF FF E9 02 2F 02 00 00 00 00
+            04 04 08 FF 00 00 FF FF 67 04 7A 02 00 00 00 00 02 05 0A FF 00 00 FF FF 67 04 7A 02 00 00 00 00
+            04 04 08 FF 00 00 FF FF 67 04 7A 02 00 00 00 00 02 06 0A FF 00 00 FF FF 67 04 7A 02 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+        <part>41 57 49 00</part>
+        <part name="mask_1280_720_vertical.png"/>
+        <part>41 57 49 01</part>
+        <part name="dspirit_nmva_ws.png"/>
+        <part>41 57 49 02</part>
+        <part name="mask_1280_960_vertical.png"/>
+        <part>41 57 49 03</part>
+        <part name="dspirit_nmva_fs.png"/>
+        <part>41 57 49 04</part>
+        <part name="nme_mask.png"/>
+        <part>41 57 49 05</part>
+        <part name="draspi_nme.png"/>
+        <part>41 57 49 06</part>
+        <part name="draspi_nme_cocktail.png"/>
+    </rom>
+
+    <remark>Dragon Spirit (Old Version (DS1)) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

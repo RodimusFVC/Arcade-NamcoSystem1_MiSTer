@@ -1,0 +1,129 @@
+<misterromdescription>
+    <name>Marchen Maze (Japan, Hack?)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>yes</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Marchen Maze</series>
+    <year>1988</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>mmaze2</setname>
+    <parent>mmaze</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Level Select" bits="7" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="mmaze2.zip|mmaze.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part crc="73e62b56" name="mmaze.nv"/>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">02</part>
+        <part repeat="0x1">25</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="a3784dfe" name="mm_chr-8.bin"/>
+        <part crc="25d25e07" name="mm_snd-0.bin"/>
+        <part crc="2c5849c8" name="mm_snd-1.bin"/>
+        <part repeat="0x20000">00</part>
+        <part crc="ee974cff" name="mm_voi-0.bin"/>
+        <part crc="d09b5830" name="mm_voi-1.bin"/>
+        <part repeat="0x140000">00</part>
+        <part crc="43ff2dfc" name="mm_chr-0.bin"/>
+        <part crc="b9b4b72d" name="mm_chr-1.bin"/>
+        <part crc="bee28425" name="mm_chr-2.bin"/>
+        <part crc="d9f41e5c" name="mm_chr-3.bin"/>
+        <part crc="3484f4ae" name="mm_chr-4.bin"/>
+        <part crc="c863deba" name="mm_chr-5.bin"/>
+        <part repeat="0x40000">00</part>
+        <part crc="d4b7e698" name="mm_obj-0.bin"/>
+        <part crc="1ce49e04" name="mm_obj-1.bin"/>
+        <part crc="3d3d5de3" name="mm_obj-2.bin"/>
+        <part crc="dac57358" name="mm_obj-3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="e169a911" name="mm_prg-0.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="6ba14e41" name="mm_prg-1.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="91bde09f" name="mm_prg-2.bin"/>
+        <part repeat="0x1E0000">00</part>
+        <part crc="eaf530d8" name="mm1_p6.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="463d8c95" name="prg7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 01 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            08 2B 60 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 12 C1 00 03 00 00
+            00 30 12 41 00 27 00 01
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2090"></nvram>
+
+    <remark>Marchen Maze (Japan, Hack?) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

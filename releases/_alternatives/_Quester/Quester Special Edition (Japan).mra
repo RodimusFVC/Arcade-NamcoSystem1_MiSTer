@@ -1,0 +1,114 @@
+<misterromdescription>
+    <name>Quester Special Edition (Japan)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Quester</series>
+    <year>1987</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>questers</setname>
+    <parent>quester</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>1</num_buttons>
+    <buttons names="Fire,-,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,Select,Start,R,L"/>
+
+    <switches default="DF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Unk 1" bits="1" ids="Off,On" values="1,0"/>
+        <dip name="Freeze" bits="3" ids="Off,On" values="1,0"/>
+        <dip name="Brightness" bits="5" ids="Low,Normal" values="1,0"/>
+        <dip name="Level Select" bits="7" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="questers.zip|quester.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="06730d54" name="qs1_c8.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="c2ef3af9" name="qs1_s0.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="6a2f3038" name="qs1_v0.bin"/>
+        <part repeat="0x170000">00</part>
+        <part crc="ca69bd7a" name="qs1_c0.bin"/>
+        <part crc="d660ba71" name="qs1_c1.bin"/>
+        <part crc="4686f656" name="qs1_c2.bin"/>
+        <part repeat="0xA0000">00</part>
+        <part crc="e24f0bf1" name="qs1_o0.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="e4aab0ca" name="qs1_o1.bin"/>
+        <part repeat="0x350000">00</part>
+        <part crc="15661fe7" name="qs2_p5.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="19e0fc20" name="qs2_p6.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="4f6ad716" name="qs2_p7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF DF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 00 00 00 00 05 00 00 13 00 00 00 00
+            0D 00 00 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2048"></nvram>
+
+    <remark>Quester Special Edition (Japan) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

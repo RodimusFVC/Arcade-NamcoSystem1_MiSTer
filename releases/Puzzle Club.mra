@@ -1,0 +1,117 @@
+<misterromdescription>
+    <name>Puzzle Club</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Puzzle Club</series>
+    <year>1990</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>puzlclub</setname>
+    <parent>puzlclub</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Auto Data Sampling" bits="1" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="puzlclub.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">35</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="4e196bcd" name="pc1-c8.bin"/>
+        <part crc="44737c02" name="pc1_s0.bin"/>
+        <part repeat="0x1B0000">00</part>
+        <part crc="ad7b134e" name="pc1-c0.bin"/>
+        <part crc="10cb3207" name="pc1-c1.bin"/>
+        <part crc="d98d2c8f" name="pc1-c2.bin"/>
+        <part crc="91a61d96" name="pc1-c3.bin"/>
+        <part crc="f1c95296" name="pc1-c4.bin"/>
+        <part crc="bc443c27" name="pc1-c5.bin"/>
+        <part crc="ec0a3dc5" name="pc1-c6.bin"/>
+        <part repeat="0x20000">FF</part>
+        <part repeat="0x100000">00</part>
+        <part crc="2db477c8" name="pc1_p0.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="dfd9108a" name="pc1_p1.bin"/>
+        <part repeat="0x2F0000">00</part>
+        <part crc="f0638260" name="pc1_p7.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            22 A8 E0 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 2F C4 FC 00 7C 0F 2E
+            00 2F C6 3F 00 BF 0D 45
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2363"></nvram>
+
+    <remark>Puzzle Club (Japan Prototype) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

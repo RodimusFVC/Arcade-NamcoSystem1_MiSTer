@@ -1,0 +1,127 @@
+<misterromdescription>
+    <name>Rompers</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Rompers</series>
+    <year>1989</year>
+    <manufacturer>Namco</manufacturer>
+    <category>Maze</category>
+
+    <setname>rompers</setname>
+    <parent>rompers</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NamcoSystem1</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>vertical (cw)</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-,Service,Service Coin" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="rompers.zip">
+        <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
+        <part repeat="0x800">00</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">01</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">FF</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">03</part>
+        <part repeat="0x1">B6</part>
+        <part repeat="0x1">07</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">0F</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1">00</part>
+        <part repeat="0x1E7E0">00</part>
+        <part crc="69cfe46a" name="rp1_chr8.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="c7c8d649" name="rp1_snd0.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="11caef7e" name="rp_voi-0.bin"/>
+        <part repeat="0x160000">00</part>
+        <part crc="41b10ef3" name="rp_chr-0.bin"/>
+        <part crc="c18cd24e" name="rp_chr-1.bin"/>
+        <part crc="6c9a3c79" name="rp_chr-2.bin"/>
+        <part crc="473aa788" name="rp_chr-3.bin"/>
+        <part repeat="0x80000">00</part>
+        <part crc="1dcbf8bb" name="rp_obj-0.bin"/>
+        <part crc="cb98e273" name="rp_obj-1.bin"/>
+        <part crc="6ebd191e" name="rp_obj-2.bin"/>
+        <part crc="7c9828a1" name="rp_obj-3.bin"/>
+        <part crc="0348220b" name="rp_obj-4.bin"/>
+        <part crc="9e2ba243" name="rp1_obj5.bin"/>
+        <part repeat="0x10000">00</part>
+        <part crc="6bf2aca6" name="rp1_obj6.bin"/>
+        <part repeat="0x230000">00</part>
+        <part crc="0918f06d" name="rp1_prg4.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="98bd4133" name="rp1_prg5.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="80821065" name="rp1prg6b.bin"/>
+        <part repeat="0x70000">00</part>
+        <part crc="49d057e2" name="rp1prg7b.bin"/>
+    </rom>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            22 5E A0 00 00 FF 00 02 00 02 00 01 11 11 80 00
+            00 30 04 01 00 4F 00 01
+            00 30 01 43 00 03 00 88
+            00 30 01 3A 00 08 00 00
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="2138"></nvram>
+
+    <remark>Rompers (Japan, New Version (Rev B)) (Namco)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>
