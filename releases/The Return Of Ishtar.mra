@@ -36,6 +36,18 @@
         <dip name="Coin B" bits="8,10" ids="3C/1C,2C/1C,1C/1C,2C/3C,1C/2C,1C/3C,1C/5C,1C/6C" values="0,2,7,1,6,5,4,3"/>
     </switches>
 
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 00 00 00 FF FF FF FF BF FF FF FF 80 80 80 00
+            01 80 80 80 00 06 02 28 26 11 13 32 00 00 01 29
+            33 12 14 00 00 00 00 05 03 04 00 27 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
     <!-- Index 0: ROM -->
     <rom index="0" md5="none" zip="roishtar.zip">
         <part crc="076ea82a" name="cus60-60a1.mcu"/>
@@ -99,18 +111,6 @@
         <part crc="f3de3c2a" name="ri1_9.12p"/>
         <part crc="6dacc70d" name="ri1_10.12r"/>
         <part crc="fb6bc533" name="ri1_11.12t"/>
-    </rom>
-
-    <!-- Index 1: Config -->
-    <rom index="1">
-        <part>
-            02 00 00 00 FF FF FF FF BF FF FF FF 80 80 80 00
-            01 80 80 80 00 06 02 28 26 11 13 32 00 00 01 29
-            33 12 14 00 00 00 00 05 03 04 00 27 00 00 00 00
-            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00
-        </part>
     </rom>
 
     <remark>The Return Of Ishtar (Namco)</remark>

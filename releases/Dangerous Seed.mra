@@ -34,6 +34,18 @@
         <dip name="Auto Data Sampling" bits="5" ids="Off,On" values="1,0"/>
     </switches>
 
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
+            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
+            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
+            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
     <!-- Index 0: ROM -->
     <rom index="0" md5="none" zip="dangseed.zip">
         <part crc="ffb5c0bd" name="cus64-64a1.mcu"/>
@@ -93,18 +105,6 @@
         <part crc="cc68262b" name="dr1_prg6.bin"/>
         <part repeat="0x70000">00</part>
         <part crc="d7d2f653" name="dr1_prg7.bin"/>
-    </rom>
-
-    <!-- Index 1: Config -->
-    <rom index="1">
-        <part>
-            01 90 00 00 FF FF FF F8 FF FF FF FF 80 80 00 80
-            80 80 80 80 04 03 02 01 05 06 07 13 0C 0B 0A 09
-            0D 0E 0F 14 00 00 00 00 00 00 00 00 00 00 00 12
-            11 32 33 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00
-        </part>
     </rom>
 
     <!-- Index 3: Hiscore -->

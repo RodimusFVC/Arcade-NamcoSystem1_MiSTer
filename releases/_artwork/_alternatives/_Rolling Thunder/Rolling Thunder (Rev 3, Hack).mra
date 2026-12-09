@@ -40,6 +40,18 @@
         <dip name="Flip Screen" bits="8" ids="Off,On"/>
     </switches>
 
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            02 01 00 00 FF FF FF FF F8 FF FF FF 80 80 80 00
+            01 80 80 80 00 06 02 0A 0C 11 13 32 00 0E 01 09
+            33 12 14 00 00 00 00 05 03 04 0D 0B 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00
+        </part>
+    </rom>
+
     <!-- Index 0: ROM -->
     <rom index="0" md5="none" zip="rthundera.zip|rthunder.zip">
         <part crc="076ea82a" name="cus60-60a1.mcu"/>
@@ -110,18 +122,6 @@
         <part crc="689e56a8" name="rt1_14.12r"/>
         <part crc="1d8bf2ca" name="rt1_15.12t"/>
         <part crc="1bbcf37b" name="rt1_16.12u"/>
-    </rom>
-
-    <!-- Index 1: Config -->
-    <rom index="1">
-        <part>
-            02 01 00 00 FF FF FF FF F8 FF FF FF 80 80 80 00
-            01 80 80 80 00 06 02 0A 0C 11 13 32 00 0E 01 09
-            33 12 14 00 00 00 00 05 03 04 0D 0B 00 00 00 00
-            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-            00 00 00 00
-        </part>
     </rom>
 
     <!-- Index 3: Hiscore -->
