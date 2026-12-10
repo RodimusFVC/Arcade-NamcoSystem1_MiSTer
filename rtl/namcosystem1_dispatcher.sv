@@ -12,6 +12,7 @@ module namcosystem1_dispatcher
 
     input  logic [63:0] in_ports,
     input  logic [15:0] dial,
+    output logic        dial_game,
     input  logic [31:0] trig,
 
     input  logic [24:0] ioctl_addr,
@@ -379,6 +380,7 @@ namcos1_board namcos1
     .ce_pix(ns1_ce),
     .in_ports(in_ports),
     .dial(dial),
+    .dial_game(dial_game),
     .trig(trig),
     .btab(btab),
     .m6809_0_i(ns1_m6809_0_i), .m6809_0_o(m6809_0_o),

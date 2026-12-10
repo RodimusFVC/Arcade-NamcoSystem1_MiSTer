@@ -118,6 +118,7 @@ wire        nv_pause;
 localparam  NV_BYTES = 25'd2048;
 wire        sv_ns1  = game_var == 8'd1;
 wire        sv_ns86 = game_var == 8'd2;
+wire        dial_game;                   // board: this game reads the dials (OSD Dial Speed, H8)
 wire  [7:0] nv_din, hs_din;
 wire        nv_upreq, hs_upreq;
 wire        sv_split = sv_ns1 && ioctl_index == 8'd4;
@@ -170,6 +171,7 @@ localparam CONF_STR = {
 	"P1OGI,Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;",
 	"-;",
 	"H1P2,Game Options;",
+	"H8P2O[63:60],Dial Speed,1.0x,0.75x,0.5x,0.25x,0.125x,1.25x,1.5x,2.0x,2.5x,3.0x,3.5x,4.0x,5.0x,6.0x,7.0x,8.0x;",
 	"H3P2-,Artwork (MAME layout views);",
 	"H3P2O[52:49],View,Off,View 1,View 2,View 3,View 4,View 5,View 6,View 7,View 8,View 9,View 10,View 11,View 12,View 13,View 14,View 15;",
 	"H3P2O[53],Backdrop,On,Off;",
@@ -208,7 +210,7 @@ hps_io #(.CONF_STR(CONF_STR)) hps_io
 
 	.buttons(buttons),
 	.status(status),
-	.status_menumask({~sv_ns86, sv_ns86, game_vert, ~game_vert, ~art_avail, 1'b1, ~art_avail, direct_video}),
+	.status_menumask({~dial_game, ~sv_ns86, sv_ns86, game_vert, ~game_vert, ~art_avail, 1'b1, ~(art_avail | dial_game), direct_video}),   // H1 = Game Options page: artwork or dial game
 
 	.ioctl_download(ioctl_download),
 	.ioctl_upload(ioctl_upload),
@@ -340,6 +342,7 @@ wire [7:0] dial1, dial2;
 ctl_trackball #(.CW(12), .OUT_W(8)) dial_1
 (
 	.clk(CLK_SYS), .reset(reset), .pause(pause_cpu), .rev(2'b00), .unit_sh(2'd0), .base_sh(4'd0), .speed(2'd0),
+	.osd_sens(status[62:60]), .sens_fast(status[63]),
 	.mouse_ev(mouse_ev), .mouse_dx(mouse_dx), .mouse_dy(10'd0), .spinner(spinner_0), .quad_ce(2'b00), .quad_dir(2'b00),
 	.tick(dial_tick), .stick_en(1'b1), .stick(joystick_l_analog_0), .dpad({2'b00, joystick_0[1], joystick_0[0]}),
 	.x(dial1), .y(), .dir()
@@ -347,6 +350,7 @@ ctl_trackball #(.CW(12), .OUT_W(8)) dial_1
 ctl_trackball #(.CW(12), .OUT_W(8)) dial_2
 (
 	.clk(CLK_SYS), .reset(reset), .pause(pause_cpu), .rev(2'b00), .unit_sh(2'd0), .base_sh(4'd0), .speed(2'd0),
+	.osd_sens(status[62:60]), .sens_fast(status[63]),
 	.mouse_ev(1'b0), .mouse_dx(10'd0), .mouse_dy(10'd0), .spinner(spinner_1), .quad_ce(2'b00), .quad_dir(2'b00),
 	.tick(dial_tick), .stick_en(1'b1), .stick(joystick_l_analog_1), .dpad({2'b00, joystick_1[1], joystick_1[0]}),
 	.x(dial2), .y(), .dir()
@@ -524,6 +528,7 @@ namcosystem1_dispatcher board
 
 	.in_ports(in_ports),
 	.dial({dial2, dial1}),
+	.dial_game(dial_game),
 	.trig(trig_lvl),
 
 	.ioctl_addr(ioctl_addr),

@@ -18,6 +18,7 @@ module namcos1_board
 
     input  logic [63:0] in_ports,
     input  logic [15:0] dial,
+    output logic        dial_game,      // this game's input board reads the dials (type 1): OSD Dial Speed
     input  logic [31:0] trig,
     input  logic  [7:0] btab [32],
 
@@ -348,6 +349,7 @@ wire m_tri   = ma[15:11] == 5'b11000;
 wire m_nv    = ma[15:11] == 5'b11001;
 
 wire [1:0] ib_type = btab[24][1:0];
+assign dial_game = ib_type == 2'd1;
 logic [2:0] ib_lines, ib_slot;
 logic       ib_strobe;
 always_ff @(posedge clk) begin
